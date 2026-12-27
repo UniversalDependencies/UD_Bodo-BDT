@@ -14,7 +14,7 @@ This treebank was built to give Bodo a syntactically annotated resource that fol
 
 IN22 is an n-way parallel benchmark translated from English: the IN22-Gen sentences were selected from English sources, and the IN22-Conv dialogues were written in English by annotators from topic prompts (they are not transcribed speech). All Bodo text in this treebank is therefore professional human translation from English.
 
-**Annotation.** Every sentence was first pre-annotated automatically: by a rule-based pass that uses a Bodo lexicon and morphological analyser, and in later rounds by a UDPipe model trained on the gold data available at the time. Each sentence was then reviewed and manually corrected by me, in rounds, and a written log of decisions was kept so that the same construction is annotated the same way throughout. Lemmas follow the main-entry spelling of the Bodo lexicon, never a variant spelling.
+**Annotation.** Every sentence was first pre-annotated automatically: by a rule-based pass that uses a Bodo lexicon and morphological analyser, and in later rounds by a UDPipe model trained on the gold data available at the time. Each sentence was then reviewed and manually corrected by me, in rounds, and a written log of decisions was kept so that the same construction is annotated the same way throughout. Most lemmas follow the main-entry spelling of the Bodo lexicon; some keep a variant spelling used in the text.
 
 **Main annotation choices.**
 
