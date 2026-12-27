@@ -3279,7 +3279,7 @@
 22	दोन्नायजों	दोन	VERB	_	Case=Ins|VerbForm=Vnoun	26	obl	_	LTranslit=dwn|Translit=dwnnayjwng
 23	एसे	एसे	ADJ	_	_	25	amod	_	LTranslit=ese|Translit=ese
 24	एथलेटिक	एथलेटिक	ADJ	_	_	25	amod	_	LTranslit=athletic|Translit=athletic
-25	नाजानायखौ	नाजा	VERB	_	Case=Acc|VerbForm=Vnoun	26	obj	_	LTranslit=naja|Translit=nnajanaikou
+25	नाजानायखौ	नाजानाय	NOUN	_	Case=Acc	26	obj	_	LTranslit=najanai|Translit=nnajanaikou
 26	लाखिनो	लाखि	VERB	_	VerbForm=Inf	27	xcomp	_	LTranslit=laki|Translit=lakhinw
 27	हायो	हा	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	LTranslit=ha|SpaceAfter=No|Translit=hayw
 28	।	।	PUNCT	_	_	16	punct	_	Translit=।

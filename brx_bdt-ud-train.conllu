@@ -140,9 +140,9 @@
 1	बे	बे	DET	_	PronType=Dem	2	det	_	LTranslit=be|Translit=be
 2	सानखौ	सान	NOUN	_	Case=Acc	8	obj	_	LTranslit=san|Translit=sankou
 3	बोसोरफ्रोमबो	बोसोर	NOUN	_	Case=Dis|Clitic=Bw	8	obl	_	LTranslit=bwswr|Translit=bwswrphrwmbw
-4	डक्टर	डाक्टार	NOUN	_	_	7	obj	_	LTranslit=doctor|Translit=dktr
-5	बि.आर.	बि.आर.	PROPN	_	Abbr=Yes	4	flat	_	Translit=bi.ar.
-6	आम्बेदकारखौ	आम्बेदकार	PROPN	_	Case=Acc	4	flat	_	LTranslit=ambedkar|Translit=ambedkarkhou
+4	डक्टर	डाक्टार	NOUN	_	_	5	compound	_	LTranslit=doctor|Translit=dktr
+5	बि.आर.	बि.आर.	PROPN	_	Abbr=Yes	7	obj	_	Translit=bi.ar.
+6	आम्बेदकारखौ	आम्बेदकार	PROPN	_	Case=Acc	5	flat	_	LTranslit=ambedkar|Translit=ambedkarkhou
 7	गोसोखांनो	गोसोखां	VERB	_	VerbForm=Inf	8	xcomp	_	LTranslit=gwswkang|Translit=gwswkangnw
 8	फालिनाय	फालि	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=pali|Translit=palinai
 9	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	8	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
@@ -213,7 +213,7 @@
 1	बिथांखौ	बि	PRON	_	Case=Acc|Number=Sing|Person=3|Polite=Elev|PronType=Prs	6	obj	_	LTranslit=bi|Translit=bhitangkou
 2	भारत	भारत	PROPN	_	_	3	nmod	_	LTranslit=bharat|Translit=bhart
 3	संबिजिदनि	संबिजिर	NOUN	_	Case=Gen	4	nmod	_	LTranslit=songbijir|Translit=songbijidni
-4	बिफा	बिफा	NOUN	_	_	5	obj	_	LTranslit=bipa|Translit=bipa
+4	बिफा	बिफा	NOUN	_	_	5	xcomp	_	LTranslit=bipa|Translit=bipa
 5	होनना	होन	VERB	_	VerbForm=Conv	6	advcl	_	LTranslit=hwn|Translit=hwnna
 6	मिथिनाय	मिथि	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=miti|Translit=mitinai
 7	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	6	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
@@ -417,12 +417,12 @@
 1	बिनिखाय	बिनिखाय	ADV	_	_	11	advmod	_	LTranslit=binikai|SpaceAfter=No|Translit=binikai
 2	,	,	PUNCT	_	_	11	punct	_	Translit=,
 3	दुलाराय	दुलाराय	ADJ	_	_	4	amod	_	LTranslit=dularai|Translit=dularai
-4	हादोरमा	हादोरमा	NOUN	_	_	11	obl	_	LTranslit=hadwrma|Translit=hadwrma
-5	नाङै	नाङै	ADP	_	_	4	case	_	LTranslit=nangwi|Translit=nangwi
+4	हादोरमा	हादोरमा	NOUN	_	_	5	obj	_	LTranslit=hadwrma|Translit=hadwrma
+5	नाङै	नां	VERB	_	VerbForm=Conv	11	advcl	_	LTranslit=nang|Translit=nangwi
 6	बे	बे	DET	_	PronType=Dem	7	det	_	LTranslit=be|Translit=be
 7	सानखौ	सान	NOUN	_	Case=Acc	11	obj	_	LTranslit=san|Translit=sankou
 8	समानथिनि	समान्थि	NOUN	_	Case=Gen	9	nmod	_	LTranslit=somanti|Translit=smanthini
-9	सान	सान	NOUN	_	_	10	obj	_	LTranslit=san|Translit=san
+9	सान	सान	NOUN	_	_	10	xcomp	_	LTranslit=san|Translit=san
 10	होननाबो	होन	VERB	_	Clitic=Bw|VerbForm=Conv	11	advcl	_	LTranslit=hwn|Translit=hwnnabw
 11	फालिनाय	फालि	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=pali|Translit=palinai
 12	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	11	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
@@ -459,7 +459,7 @@
 3	,	,	PUNCT	_	_	6	punct	_	Translit=,
 4	आं	आं	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	LTranslit=ang|Translit=ang
 5	नेना	ने	VERB	_	VerbForm=Conv	6	advcl	_	LTranslit=ne|Translit=nena
-6	हालायला	हा	VERB	_	Mood=Ind|Polarity=Neg|VerbForm=Fin	1	parataxis	_	LTranslit=ha|SpaceAfter=No|Translit=halayla
+6	हालायला	हा	VERB	_	Cess=Yes|Mood=Ind|Polarity=Neg|VerbForm=Fin	1	parataxis	_	LTranslit=ha|SpaceAfter=No|Translit=halayla
 7	।	।	PUNCT	_	_	1	punct	_	Translit=।
 
 # sent_id = conv-d01-s029
@@ -947,7 +947,7 @@
 6	बंगनि	बेंगल	PROPN	_	Case=Gen	10	nmod	_	LTranslit=bengal|Translit=bonggni
 7	गामियारि	गामियारि	ADJ	_	_	10	amod	_	LTranslit=gamiari|Translit=gamiari
 8	सुबुं	सुबुं	NOUN	_	_	9	compound	_	LTranslit=subung|Translit=subung
-9	मोसानाय	मोसा	VERB	_	VerbForm=Part	10	acl	_	LTranslit=mwsa|Translit=mwsanai
+9	मोसानाय	मोसानाय	NOUN	_	_	10	compound	_	LTranslit=mwsanai|Translit=mwsanai
 10	महरखौ	महर	NOUN	_	Case=Acc	11	obj	_	LTranslit=mohor|Translit=mohorkou
 11	दिन्थिफुंदोंमोन	दिन्थिफुं	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	3	parataxis	_	LTranslit=dinthiphung|SpaceAfter=No|Translit=dinthiphungdwngmwn
 12	।	।	PUNCT	_	_	3	punct	_	Translit=।
@@ -1009,7 +1009,7 @@
 # text_en = Are you prepared for that?
 # speaker = 2
 # in22_sent_id = 29
-1	मा	मा	PART	_	_	5	discourse	_	LTranslit=ma|Translit=ma
+1	मा	मा	PRON	_	PronType=Int	5	discourse	_	LTranslit=ma|Translit=ma
 2	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	5	nsubj	_	LTranslit=nwng|Translit=nwng
 3	बेनि	बे	PRON	_	Case=Gen|PronType=Dem	5	obl	_	LTranslit=be|Translit=beni
 4	थाखाय	थाखाय	ADP	_	_	3	case	_	LTranslit=takai|Translit=takai
@@ -1540,7 +1540,7 @@
 13	फरायसाफोरनि	फरायसा	NOUN	_	Case=Gen|Number=Plur	17	obl	_	LTranslit=poraisa|Translit=phraysaphwrni
 14	थाखाय	थाखाय	ADP	_	_	13	case	_	LTranslit=takai|Translit=takai
 15	30%	30%	NUM	_	_	16	nummod	_	Translit=30%
-16	स्कʼलारसिप	स्कʼलारसिप	NOUN	_	_	17	nsubj:pass	_	Translit=skolarsip
+16	स्कʼलारसिप	स्कʼलारसिप	NOUN	_	_	17	obj	_	Translit=skolarsip
 17	थिखानाय	थि	VERB	_	VerbForm=Vnoun	4	conj	_	LTranslit=ti|Translit=thikhanay
 18	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	17	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 19	।	।	PUNCT	_	_	4	punct	_	Translit=।
@@ -1567,7 +1567,7 @@
 1	बे	बे	DET	_	PronType=Dem	2	det	_	LTranslit=be|Translit=be
 2	स्कʼलारसिपा	स्कʼलारसिप	NOUN	_	Case=Nom	5	nsubj	_	LTranslit=skolarsip|Translit=skolarsipa
 3	बेसे	बेसे	ADV	_	_	4	advmod	_	LTranslit=bese|Translit=bese
-4	गोबाव	गोबाव	ADJ	_	_	5	xcomp	_	LTranslit=gwbao|Translit=gwbao
+4	गोबाव	गोबाव	ADV	_	_	5	advmod	_	LTranslit=gwbao|Translit=gwbao
 5	थागोन	था	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=ta|SpaceAfter=No|Translit=thagwn
 6	?	?	PUNCT	_	_	5	punct	_	Translit=?
 
@@ -1612,7 +1612,7 @@
 18	रां	रां	NOUN	_	_	12	conj	_	LTranslit=rang|Translit=rang
 19	थि	थि	ADJ	_	_	21	amod	_	LTranslit=ti|Translit=ti
 20	लाम-साम	लाम-साम	NOUN	_	_	21	compound	_	Translit=lam-sam
-21	बिबां	बिबां	NOUN	_	_	22	nsubj:pass	_	LTranslit=bibang|Translit=bibang
+21	बिबां	बिबां	NOUN	_	_	22	obj	_	LTranslit=bibang|Translit=bibang
 22	होनाय	हो	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=hw|Translit=hwnai
 23	जागोन	जा	AUX	_	Mood=Ind|Tense=Fut|VerbForm=Fin	22	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jagwn
 24	।	।	PUNCT	_	_	22	punct	_	Translit=।
@@ -2100,7 +2100,7 @@
 # speaker = 1
 # in22_sent_id = 26
 1	बिगियानारि	बिगियानारि	ADJ	_	_	2	amod	_	LTranslit=bigianari|Translit=bigianari
-2	फरायसंनायनि	फरायसं	VERB	_	Case=Gen|VerbForm=Vnoun	7	obl	_	Translit=phraysongnayni
+2	फरायसंनायनि	फराय	VERB	_	Case=Gen|VerbForm=Vnoun	7	obl	_	Translit=phraysongnayni
 3	थाखाय	थाखाय	ADP	_	_	2	case	_	LTranslit=takai|Translit=takai
 4	बबे	बबे	DET	_	PronType=Int	5	det	_	LTranslit=bobe|Translit=bobe
 5	रावफोरा	राव	NOUN	_	Case=Nom|Number=Plur	7	nsubj	_	LTranslit=rao|Translit=rawphwra
@@ -2304,9 +2304,9 @@
 # in22_sent_id = 5
 1	गोजिन	गोजोन	ADJ	_	Typo=Yes	2	amod	_	LTranslit=gwjwn|Translit=gwjin
 2	फुंबिलि	फुंबिलि	NOUN	_	_	0	root	_	LTranslit=pungbili|SpaceAfter=No|Translit=pungbili
-3	,	,	PUNCT	_	_	4	punct	_	Translit=,
-4	मिस	मिस	NOUN	_	_	2	vocative	_	LTranslit=miss|Translit=miss
-5	लि	लि	PROPN	_	_	4	flat	_	LTranslit=li|SpaceAfter=No|Translit=li
+3	,	,	PUNCT	_	_	5	punct	_	Translit=,
+4	मिस	मिस	NOUN	_	_	5	compound	_	LTranslit=miss|Translit=miss
+5	लि	लि	PROPN	_	_	2	vocative	_	LTranslit=li|SpaceAfter=No|Translit=li
 6	!	!	PUNCT	_	_	2	punct	_	Translit=!
 
 # sent_id = conv-d08-s006
@@ -3232,7 +3232,7 @@
 4	गेजेरावनो	गेजेर	NOUN	_	Case=Loc|Clitic=Nw	8	obl	_	LTranslit=gejer|Translit=gejerawnw
 5	बोसोर	बोसोर	NOUN	_	_	7	nmod	_	LTranslit=bwswr|Translit=bwswr
 6	बोसोरनि	बोसोर	NOUN	_	Case=Gen	5	compound:redup	_	LTranslit=bwswr|Translit=bwswrni
-7	नाजानायखौ	नाजा	VERB	_	Case=Acc|VerbForm=Vnoun	8	obj	_	LTranslit=naja|Translit=nnajanaikou
+7	नाजानायखौ	नाजानाय	NOUN	_	Case=Acc	8	obj	_	LTranslit=najanai|Translit=nnajanaikou
 8	खोमानांनाया	खोमा	VERB	_	Case=Nom|Mood=Nec|VerbForm=Vnoun	10	csubj	_	LTranslit=kwma|Translit=khwmanangnaya
 9	जोबोद	जोबोद	ADV	_	_	10	advmod	_	LTranslit=jwbwd|Translit=jwbwd
 10	गिलु-बालु	गिलु-बालु	ADJ	_	_	0	root	_	SpaceAfter=No|Translit=gilu-balu
@@ -3580,7 +3580,7 @@
 # in22_sent_id = 33
 1	गोबांथार	गोबांथार	ADJ	_	_	2	amod	_	LTranslit=gwbangtar|Translit=gwbangtar
 2	ओनसोलफोराव	ओनसोल	NOUN	_	Case=Loc|Number=Plur	4	obl	_	LTranslit=wnswl|Translit=wnswlphwraw
-3	दोलोफोर	दोलो	NOUN	_	Number=Plur	4	nsubj:pass	_	LTranslit=dwlw|Translit=dwlwphwr
+3	दोलोफोर	दोलो	NOUN	_	Number=Plur	4	obj	_	LTranslit=dwlw|Translit=dwlwphwr
 4	बानायनाय	बानाय	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=banai|Translit=banainai
 5	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	4	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 6	,	,	PUNCT	_	_	13	punct	_	Translit=,
@@ -3718,7 +3718,7 @@
 4	खेबसे	खेबसे	NUM	_	_	3	nummod	_	LTranslit=kebse|Translit=kebse
 5	नʼ	नʼ	NOUN	_	_	6	nmod	_	LTranslit=no|Translit=no
 6	सिङाव	सिं	NOUN	_	Case=Loc	7	obl	_	LTranslit=sing|Translit=singao
-7	थाबावनांगौमोनब्ला	था	VERB	_	Aspect=Iter|Mood=Cnd,Nec|Tense=Past|VerbForm=Fin	12	advcl	_	LTranslit=ta|SpaceAfter=No|Translit=thabawnanggoumwnbla
+7	थाबावनांगौमोनब्ला	था	VERB	_	Aspect=Iter|Mood=Cnd,Nec|Tense=Past|VerbForm=Conv	12	advcl	_	LTranslit=ta|SpaceAfter=No|Translit=thabawnanggoumwnbla
 8	,	,	PUNCT	_	_	12	punct	_	Translit=,
 9	आंनि	आं	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	10	nmod	_	LTranslit=ang|Translit=angni
 10	खरʼआ	खरʼ	NOUN	_	Case=Nom	12	nsubj	_	LTranslit=koro|Translit=koroa
@@ -3770,7 +3770,7 @@
 2	मोनानि	मोना	NOUN	_	Case=Gen	3	nmod	_	LTranslit=mwna|Translit=mwnani
 3	कारफिउफोरा	कार्फिउ	NOUN	_	Case=Nom|Number=Plur	5	nsubj	_	LTranslit=curfew|Translit=karphiuphwra
 4	दासिमबो	दा	ADV	_	Case=Ter|Clitic=Bw	5	advmod	_	LTranslit=da|Translit=dasimbw
-5	थाबाय	था	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=ta|Translit=tabai
+5	थाबाय	था	VERB	_	Aspect=Perf	0	root	_	LTranslit=ta|Translit=tabai
 6	थागोन	था	AUX	_	Mood=Ind|Tense=Fut|VerbForm=Fin	5	aux	_	LTranslit=ta|SpaceAfter=No|Translit=thagwn
 7	।	।	PUNCT	_	_	5	punct	_	Translit=।
 
@@ -3830,7 +3830,7 @@
 # in22_sent_id = 10
 1	सिगाङाव	सिगां	NOUN	_	Case=Loc	4	obl	_	LTranslit=sigang|Translit=sigangaw
 2	खेबसे	खेबसे	NUM	_	_	4	obl	_	LTranslit=kebse|Translit=kebse
-3	कʼविड	कभिड	NOUN	_	_	4	compound:lvc	_	LTranslit=covid|Translit=kowid
+3	कʼविड	कभिड	NOUN	_	_	4	nsubj	_	LTranslit=covid|Translit=kowid
 4	जाखांनाय	जा	VERB	_	VerbForm=Vnoun	9	obl	_	LTranslit=ja|Translit=jakangnai
 5	लोगो-लोगो	लोगो-लोगो	ADP	_	_	4	case	_	Translit=lwgw-lwgw
 6	सासे	सासे	NUM	_	_	7	nummod	_	LTranslit=sase|Translit=sase
@@ -4028,14 +4028,14 @@
 # text_en_note = English is on conv-d10-s019a (IN22 row split)
 # speaker = 1
 # in22_sent_id = 19
-1	आं	आं	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	LTranslit=ang|Translit=ang
+1	आं	आं	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	LTranslit=ang|Translit=ang
 2	बेखौ	बे	PRON	_	Case=Acc|PronType=Dem	5	obj	_	LTranslit=be|Translit=bekou
-3	माबोरै	माबोरै	ADV	_	_	6	advmod	_	LTranslit=mabwrwi|Translit=mabwrwi
+3	माबोरै	माबोरै	ADV	_	_	7	advmod	_	LTranslit=mabwrwi|Translit=mabwrwi
 4	इसेबो	इसे	ADV	_	Clitic=Bw	5	advmod	_	LTranslit=ise|Translit=isebw
 5	मोनथियै	मोनथि	VERB	_	Polarity=Neg|VerbForm=Part	6	xcomp	_	LTranslit=mwnti|Translit=mwntiwi
-6	जानांगौ	जा	VERB	_	Mood=Cnd,Nec|VerbForm=Fin	0	root	_	LTranslit=ja|Translit=janangou
-7	जाखौ	जाखौ	PART	_	_	6	discourse	_	SpaceAfter=No|Translit=jakhou
-8	।	।	PUNCT	_	_	6	punct	_	Translit=।
+6	जानांगौ	जा	VERB	_	Mood=Cnd,Nec|VerbForm=Fin	7	xcomp	_	LTranslit=ja|Translit=janangou
+7	जाखौ	जा	VERB	_	Mood=Int|Tense=Past|Typo=Yes|VerbForm=Fin	0	root	_	SpaceAfter=No|Translit=jakhou
+8	।	।	PUNCT	_	_	7	punct	_	Translit=।
 
 # sent_id = conv-d10-s020
 # text = आसलाव बे गोलोम बोथोराव आं आंनि फेमिलिजों बेरायनो थांनोसो सानदोंमोन।
@@ -4437,7 +4437,7 @@
 4	बागै	बागै	ADP	_	_	3	case	_	LTranslit=bagwi|Translit=bagwi
 5	आंनो	आं	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	8	obl	_	LTranslit=ang|Translit=angnw
 6	रोखा	रोखा	ADV	_	_	8	advmod	_	LTranslit=rwka|Translit=rwka
-7	रोखा	रोखा	ADJ	_	_	6	compound:redup	_	LTranslit=rwka|Translit=rwka
+7	रोखा	रोखा	ADV	_	_	6	compound:redup	_	LTranslit=rwka|Translit=rwka
 8	खोन्था	खोन्था	VERB	_	Mood=Imp|VerbForm=Fin	0	root	_	LTranslit=kwnta|SpaceAfter=No|Translit=kwnta
 9	।	।	PUNCT	_	_	8	punct	_	Translit=।
 
@@ -4669,11 +4669,11 @@
 # speaker = 1
 # in22_sent_id = 25
 1	बैयाव	बै	PRON	_	Case=Loc|PronType=Dem	7	obl	_	LTranslit=bwi|Translit=bwiao
-2	दैया	दै	NOUN	_	Case=Nom	7	nsubj	_	LTranslit=dwi|Translit=dwia
+2	दैया	दै	NOUN	_	Case=Nom	7	obl	_	LTranslit=dwi|Translit=dwia
 3	जोबोद	जोबोद	ADV	_	_	4	advmod	_	LTranslit=jwbwd|Translit=jwbwd
 4	बारा	बारा	ADJ	_	_	5	amod	_	LTranslit=bara|Translit=bara
 5	बिबाङाव	बिबां	NOUN	_	Case=Loc	7	obl	_	LTranslit=bibang|Translit=bibangaw
-6	आइरन	आइरन	NOUN	_	_	7	obj	_	LTranslit=iron|Translit=iron
+6	आइरन	आइरन	NOUN	_	_	7	nsubj	_	LTranslit=iron|Translit=iron
 7	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dong
 8	।	।	PUNCT	_	_	7	punct	_	Translit=।
 
@@ -4764,8 +4764,8 @@
 2	गामिनि	गामि	NOUN	_	Case=Gen	3	nmod	_	LTranslit=gami|Translit=gamini
 3	मानसिफोरनाव	मानसि	NOUN	_	Case=Loc|Number=Plur	6	obl	_	LTranslit=mansi|Translit=mansiphwrnaw
 4	बिगुरनि	बिगुर	NOUN	_	Case=Gen	5	nmod	_	LTranslit=bigur|Translit=bigurni
-5	एलार्जिखौ	एलार्जि	NOUN	_	Case=Acc	6	nsubj	_	LTranslit=allergy|Translit=allergykou
-6	जानाय	जा	VERB	_	VerbForm=Vnoun	7	ccomp	_	LTranslit=ja|Translit=janai
+5	एलार्जिखौ	एलार्जि	NOUN	_	Case=Acc	7	obj	_	LTranslit=allergy|Translit=allergykou
+6	जानाय	जा	VERB	_	VerbForm=Vnoun	7	xcomp	_	LTranslit=ja|Translit=janai
 7	नुनानै	नु	VERB	_	VerbForm=Conv	13	advcl	_	LTranslit=nu|SpaceAfter=No|Translit=nunanwi
 8	,	,	PUNCT	_	_	7	punct	_	Translit=,
 9	जों	जों	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	_	LTranslit=jwng|Translit=jwng
@@ -4781,7 +4781,7 @@
 # text_en = Otherwise, it could've easily caused us stomach ache and diarrhea-like diseases.
 # speaker = 1
 # in22_sent_id = 31
-1	नङामोनब्ला	नं	VERB	_	Mood=Cnd|Polarity=Neg|Tense=Past|VerbForm=Fin	11	advcl	_	LTranslit=nong|SpaceAfter=No|Translit=nngamwnbla
+1	नङामोनब्ला	नं	VERB	_	Mood=Cnd|Polarity=Neg|Tense=Past|VerbForm=Conv	11	advcl	_	LTranslit=nong|SpaceAfter=No|Translit=nngamwnbla
 2	,	,	PUNCT	_	_	1	punct	_	Translit=,
 3	बेयो	बे	PRON	_	Case=Nom|PronType=Dem	11	nsubj	_	LTranslit=be|Translit=beyw
 4	गोरलैयैनो	गोरलैयै	ADV	_	Clitic=Nw	11	advmod	_	LTranslit=gwrlwiywi|Translit=gwrlwiywinw
@@ -4939,7 +4939,7 @@
 # speaker = 1
 # in22_sent_id = 7
 1	गस्लानि	गसला	NOUN	_	Case=Gen	2	nmod	_	LTranslit=gosla|Translit=gslani
-2	खोथा	खोथा	NOUN	_	_	3	compound:lvc	_	LTranslit=kwta|Translit=kwta
+2	खोथा	खोथा	NOUN	_	_	3	obj	_	LTranslit=kwta|Translit=kwta
 3	रायलायदोंबा	राय	VERB	_	Aspect=Prog|Mood=Cnd|VerbForm=Conv|Voice=Rcp	10	advcl	_	LTranslit=rai|SpaceAfter=No|Translit=raylaydwngba
 4	,	,	PUNCT	_	_	3	punct	_	Translit=,
 5	नोंनिखौ	नों	PRON	_	Case=Acc|Number=Sing|Person=2|PronType=Prs	10	obj	_	LTranslit=nwng|Translit=nwngnikou
@@ -5064,7 +5064,7 @@
 # in22_sent_id = 15
 1	बावैसोनि	बावै	ADV	_	Case=Gen|Clitic=Sw	3	advmod	_	Translit=bawwiswni
 2	अखा	अखा	NOUN	_	_	3	nsubj	_	LTranslit=oka|Translit=oka
-3	हानायफोरा	हा	VERB	_	Case=Nom|Number=Plur|VerbForm=Vnoun	7	nsubj	_	LTranslit=ha|Translit=hanayphwra
+3	हानायफोरा	हा	VERB	_	Case=Nom|Number=Plur|VerbForm=Vnoun	7	csubj	_	LTranslit=ha|Translit=hanayphwra
 4	बे	बे	DET	_	PronType=Dem	6	det	_	LTranslit=be|Translit=be
 5	बाहायजाथाव	बाहायजाथाव	ADJ	_	_	6	amod	_	LTranslit=bahayjathaw|Translit=bahayjathaw
 6	लामाखौ	लामा	NOUN	_	Case=Acc	7	obj	_	LTranslit=lama|Translit=lamakou
@@ -5099,7 +5099,7 @@
 2	माबा	माबा	DET	_	PronType=Ind	3	det	_	LTranslit=maba|Translit=maba
 3	खामानियाव	खामानि	NOUN	_	Case=Loc	5	obl	_	LTranslit=kamani|Translit=kamaniao
 4	मदद	मदद	NOUN	_	_	5	nsubj	_	LTranslit=modod|Translit=modod
-5	नांगौमोनबा	नां	VERB	_	Mood=Cnd|Tense=Past|VerbForm=Fin	9	advcl	_	LTranslit=nang|Translit=nanggoumwnba
+5	नांगौमोनबा	नां	VERB	_	Mood=Cnd|Tense=Past|VerbForm=Conv	9	advcl	_	LTranslit=nang|Translit=nanggoumwnba
 6	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	9	nsubj	_	LTranslit=nwng|Translit=nwng
 7	आंनाव	आं	PRON	_	Case=Loc|Number=Sing|Person=1|PronType=Prs	9	obl	_	LTranslit=ang|Translit=angnao
 8	बिनो	बि	VERB	_	VerbForm=Inf	9	xcomp	_	LTranslit=bi|Translit=binw
@@ -5392,7 +5392,7 @@
 6	बेयाव	बे	PRON	_	Case=Loc|PronType=Dem	9	obl	_	LTranslit=be|Translit=beyao
 7	नांगौ	नांगौ	ADJ	_	_	8	amod	_	LTranslit=nangou|Translit=nangou
 8	जिनिसफ्रानो	जिनिस	NOUN	_	Case=Nom|Clitic=Nw|Number=Plur	9	nsubj	_	LTranslit=jinis|Translit=jinisphranw
-9	गौया	गैया	VERB	_	Mood=Ind|Polarity=Neg|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=gwiya|SpaceAfter=No|Translit=gouya
+9	गौया	गैया	VERB	_	Mood=Ind|Polarity=Neg|Tense=Pres|Typo=Yes|VerbForm=Fin	0	root	_	LTranslit=gwiya|SpaceAfter=No|Translit=gouya
 10	।	।	PUNCT	_	_	9	punct	_	Translit=।
 
 # sent_id = conv-d12-s035
@@ -5468,8 +5468,8 @@
 # speaker = 1
 # in22_sent_id = 2
 1	जों	जों	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	LTranslit=jwng|Translit=jwng
-2	रायज्लायलायैआ	राय	VERB	_	Case=Nom|Polarity=Neg|VerbForm=Part|Voice=Rcp	5	csubj	_	LTranslit=rai|Translit=rayjlaylaywia
-3	बेसेबा	बेसे	ADV	_	Clitic=Ba	5	advmod	_	LTranslit=bese|Translit=beseba
+2	रायज्लायलायैआ	रायज्लाय	VERB	_	Case=Nom|Polarity=Neg|VerbForm=Part|Voice=Rcp	5	csubj	_	LTranslit=raijlai|Translit=rayjlaylaywia
+3	बेसेबा	बेसे	ADV	_	Clitic=Ba	4	advmod	_	LTranslit=bese|Translit=beseba
 4	गोबाव	गोबाव	ADJ	_	_	5	xcomp	_	LTranslit=gwbao|Translit=gwbao
 5	जाबायमोन	जा	VERB	_	Mood=Ind|Tense=Pqp|VerbForm=Fin	0	root	_	LTranslit=ja|SpaceAfter=No|Translit=jabaimwn
 6	।	।	PUNCT	_	_	5	punct	_	Translit=।
@@ -5611,7 +5611,7 @@
 4	खरसाया	खरसा	NOUN	_	Case=Nom	7	nsubj	_	LTranslit=korsa|Translit=khrsaya
 5	हेल्थ	हेल्थ	NOUN	_	_	6	compound	_	LTranslit=health|Translit=health
 6	इन्सुरेन्सजों	इन्सुरेन्स	NOUN	_	Case=Ins	7	obl	_	LTranslit=insurance|Translit=insurensjwng
-7	जाजोब्बाय	जाजोब	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	2	ccomp	_	LTranslit=jajwb|SpaceAfter=No|Translit=jajwbbay
+7	जाजोब्बाय	जा	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	2	ccomp	_	LTranslit=ja|SpaceAfter=No|Translit=jajwbbay
 8	।	।	PUNCT	_	_	2	punct	_	Translit=।
 
 # sent_id = conv-d14-s013
@@ -5713,7 +5713,7 @@
 # in22_sent_id = 20
 1	जों	जों	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	LTranslit=jwng|Translit=jwng
 2	बेखौ	बे	PRON	_	Case=Acc|PronType=Dem	5	obj	_	LTranslit=be|Translit=bekou
-3	दानमोनफ्रोमबो	दान	NOUN	_	Clitic=Bw	5	obl	_	LTranslit=dan|Translit=danmwnphrwmbw
+3	दानमोनफ्रोमबो	दान	NOUN	_	Case=Dis|Clitic=Bw	5	obl	_	LTranslit=dan|Translit=danmwnphrwmbw
 4	रिनिउ	रिनिउ	NOUN	_	_	5	compound:lvc	_	LTranslit=renew|Translit=riniu
 5	खालामनांगोन	खालाम	VERB	_	Mood=Nec|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=kalam|Translit=khalamnanggwn
 6	नामा	ना	PART	_	Clitic=Ma	5	discourse	_	LTranslit=na|SpaceAfter=No|Translit=nama
@@ -6609,7 +6609,7 @@
 # speaker = 1
 # in22_sent_id = 1
 1	नोंहा	नों	PRON	_	Case=Com|Number=Sing|Person=2|PronType=Prs	4	obl	_	LTranslit=nwng|Translit=nwngha
-2	गामोन	गाबोन	ADV	_	_	4	advmod	_	LTranslit=gabwn|Translit=gamwn
+2	गामोन	गाबोन	ADV	_	Typo=Yes	4	advmod	_	LTranslit=gabwn|Translit=gamwn
 3	बन्द	बन्द	NOUN	_	_	4	nsubj	_	LTranslit=band (closed)|Translit=bnd
 4	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|Translit=dong
 5	नामा	ना	PART	_	Clitic=Ma	4	discourse	_	LTranslit=na|SpaceAfter=No|Translit=nama
@@ -6689,7 +6689,7 @@
 2	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	5	nsubj	_	LTranslit=nwng|Translit=nwng
 3	गाबोन	गाबोन	ADV	_	_	5	advmod	_	LTranslit=gabwn|Translit=gabwn
 4	बन्द	बन्द	NOUN	_	_	5	obj	_	LTranslit=band (closed)|Translit=bnd
-5	लायोब्ला	ला	VERB	_	Mood=Cnd|Tense=Pres|VerbForm=Fin	7	advcl	_	LTranslit=la|Translit=laywbla
+5	लायोब्ला	ला	VERB	_	Mood=Cnd|Tense=Pres|VerbForm=Conv	7	advcl	_	LTranslit=la|Translit=laywbla
 6	साबसिन	साबसिन	ADJ	_	_	7	xcomp	_	LTranslit=sabsin|Translit=sabsin
 7	जागोन	जा	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=ja|SpaceAfter=No|Translit=jagwn
 8	।	।	PUNCT	_	_	7	punct	_	Translit=।
@@ -6716,7 +6716,7 @@
 1	जेब्लाबो	जेब्ला	ADV	_	Clitic=Bw	4	advmod	_	LTranslit=jebla|Translit=jeblabw
 2	गोबां	गोबां	ADJ	_	_	3	amod	_	LTranslit=gwbang|Translit=gwbang
 3	रेलिफोर	रेलि	NOUN	_	Number=Plur	4	nsubj	_	LTranslit=rally|Translit=rallyfwr
-4	जाबाय	जा	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=ja|Translit=jabai
+4	जाबाय	जा	VERB	_	Aspect=Perf	0	root	_	LTranslit=ja|Translit=jabai
 5	थायो	था	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	4	aux	_	LTranslit=ta|SpaceAfter=No|Translit=thayw
 6	।	।	PUNCT	_	_	4	punct	_	Translit=।
 
@@ -6742,7 +6742,7 @@
 2	गासिबो	गासि	DET	_	Clitic=Bw|PronType=Tot	4	det	_	LTranslit=gasi|Translit=gasibw
 3	गाहाय	गाहाय	ADJ	_	_	4	amod	_	LTranslit=gahai|Translit=gahai
 4	दोलोफोर	दोलो	NOUN	_	Number=Plur	15	nsubj	_	LTranslit=dwlw|Translit=dwlwphwr
-5	बि.जे.पि	बिजेपि	PROPN	_	_	4	appos	_	LTranslit=bjp|SpaceAfter=No|Translit=bi.je.pi
+5	बि.जे.पि	बिजेपि	PROPN	_	Abbr=Yes	4	appos	_	LTranslit=bjp|SpaceAfter=No|Translit=bi.je.pi
 6	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No|Translit=.
 7	,	,	PUNCT	_	_	8	punct	_	Translit=,
 8	ट्रिनमुल	ट्रिनामुल	PROPN	_	_	5	conj	_	LTranslit=trinamool|Translit=trinmul
@@ -6803,7 +6803,7 @@
 # speaker = 2
 # in22_sent_id = 15
 1	आंहाबो	आं	PRON	_	Case=Com|Clitic=Bw|Number=Sing|Person=1|PronType=Prs	3	obl	_	LTranslit=ang|Translit=anghabw
-2	सन्देह	सनदेह	NOUN	_	_	3	nsubj	_	LTranslit=sandeh|Translit=sndeh
+2	सन्देह	सनदेह	NOUN	_	_	3	compound:lvc	_	LTranslit=sandeh|Translit=sndeh
 3	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dong
 4	।	।	PUNCT	_	_	3	punct	_	Translit=।
 
@@ -6872,10 +6872,10 @@
 # speaker = 2
 # in22_sent_id = 20
 1	अब्ला	अब्ला	ADV	_	_	6	advmod	_	LTranslit=obla|Translit=obla
-2	बि.जे.पि.आ	बिजेपि	PROPN	_	Case=Nom	4	nsubj	_	LTranslit=bjp|Translit=bi.je.pi.a
+2	बि.जे.पि.आ	बिजेपि	PROPN	_	Abbr=Yes|Case=Nom	4	nsubj	_	LTranslit=bjp|Translit=bi.je.pi.a
 3	सोरखार	सरकार	NOUN	_	_	4	obj	_	LTranslit=sarkar|Translit=swrkhar
 4	सालायनाय	सालाइ	VERB	_	VerbForm=Part	5	acl	_	LTranslit=salai|Translit=salaynay
-5	समनियालाय	सम	NOUN	_	Mood=Int	6	obl	_	LTranslit=som|Translit=smniyalay
+5	समनियालाय	सम	NOUN	_	Case=Nom|Mood=Int	6	nsubj	_	LTranslit=som|Translit=smniyalay
 6	बोरै	बोरै	ADV	_	PronType=Int	0	root	_	LTranslit=bwrwi|SpaceAfter=No|Translit=bwrwi
 7	?	?	PUNCT	_	_	6	punct	_	Translit=?
 
@@ -6961,7 +6961,7 @@
 2	ट्राफिक	ट्राफिक	NOUN	_	_	7	obl	_	LTranslit=traffic|Translit=traffic
 3	आरो	आरो	CCONJ	_	_	4	cc	_	LTranslit=arw|Translit=arw
 4	बायदिसिनानि	बायदिसिना	NOUN	_	Case=Gen	2	conj	_	LTranslit=baidisina|Translit=baydisinani
-5	थाखाय	थाखाय	ADP	_	_	4	case	_	LTranslit=takai|Translit=takai
+5	थाखाय	थाखाय	ADP	_	_	2	case	_	LTranslit=takai|Translit=takai
 6	दुखु-खस्ट	दुखु-खस्ट	NOUN	_	_	7	obj	_	Translit=dukhu-khst
 7	सहाय	सहाय	VERB	_	_	8	xcomp	_	LTranslit=sohai|Translit=sohai
 8	नाङो	नां	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=nang|SpaceAfter=No|Translit=nangw
@@ -7102,7 +7102,7 @@
 1	बेफोर	बे	PRON	_	Number=Plur|PronType=Dem	3	nmod	_	LTranslit=be|Translit=bepwr
 2	बायदि	बायदि	ADP	_	_	1	case	_	LTranslit=baidi|Translit=baidi
 3	जेबो	जेबो	PRON	_	PronType=Ind	4	nsubj	_	LTranslit=jebw|Translit=jebw
-4	जानाय	जा	VERB	_	VerbForm=Vnoun	5	nsubj	_	LTranslit=ja|Translit=janai
+4	जानाय	जा	VERB	_	VerbForm=Vnoun	5	xcomp	_	LTranslit=ja|Translit=janai
 5	नङा	नं	VERB	_	Mood=Ind|Polarity=Neg|VerbForm=Fin	0	root	_	LTranslit=nong|SpaceAfter=No|Translit=nonga
 6	।	।	PUNCT	_	_	5	punct	_	Translit=।
 
@@ -7882,9 +7882,9 @@
 9	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dong
 10	,	,	PUNCT	_	_	9	punct	_	Translit=,
 11	आरो	आरो	CCONJ	_	_	20	cc	_	LTranslit=arw|Translit=arw
-12	माबोरै	माबोरै	ADV	_	_	19	advmod	_	LTranslit=mabwrwi|Translit=mabwrwi
-13	बियो	बि	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	LTranslit=bi|Translit=biyw
-14	जोंनि	जों	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	19	obl	_	LTranslit=jwng|Translit=jwngni
+12	माबोरै	माबोरै	ADV	_	_	20	advmod	_	LTranslit=mabwrwi|Translit=mabwrwi
+13	बियो	बि	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	LTranslit=bi|Translit=biyw
+14	जोंनि	जों	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	20	obl	_	LTranslit=jwng|Translit=jwngni
 15	थाखाय	थाखाय	ADP	_	_	14	case	_	LTranslit=takai|Translit=takai
 16	मोनसे	मोनसे	NUM	_	_	18	nummod	_	LTranslit=mwnse|Translit=mwnse
 17	गोमोथाव	गोमोथाव	ADJ	_	_	18	amod	_	LTranslit=gwmwtao|Translit=gwmwtao
@@ -9309,7 +9309,7 @@
 4	ग्रहनि	ग्रहʼ	NOUN	_	Case=Gen	5	nmod	_	LTranslit=groho|Translit=grhni
 5	आबहावानि	आबहावा	NOUN	_	Case=Gen	7	nmod	_	LTranslit=aabohawa|Translit=abhawani
 6	थिसनस्लायजासिनै	थिसनस्लाय	VERB	_	Polarity=Neg|VerbForm=Part|Voice=Pass	7	acl	_	LTranslit=tison|Translit=thisnslayjasinwi
-7	बिथिंखौ	बिथिं	NOUN	_	Case=Acc	8	obj	_	LTranslit=biting|Translit=bithingkhou
+7	बिथिंखौ	बिथिं	NOUN	_	Case=Acc	8	xcomp	_	LTranslit=biting|Translit=bithingkhou
 8	नाङाब्लाबो	नं	VERB	_	Clitic=Bw|Mood=Cnd|Polarity=Neg|Typo=Yes|VerbForm=Conv	14	advcl	_	LTranslit=nong|SpaceAfter=No|Translit=nangablabw
 9	,	,	PUNCT	_	_	14	punct	_	Translit=,
 10	थिसनस्लायजासिनैफोरनि	थिसनस्लाय	VERB	_	Case=Gen|Number=Plur|Polarity=Neg|VerbForm=Part|Voice=Pass	11	nmod	_	Translit=thisnslayjasinwiphwrni
@@ -10100,7 +10100,7 @@
 1	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	4	nsubj	_	LTranslit=nwng|Translit=nwng
 2	बेखौ	बे	PRON	_	Case=Acc|PronType=Dem	4	obj	_	LTranslit=be|Translit=bekou
 3	माब्ला	माब्ला	ADV	_	_	4	advmod	_	LTranslit=mabla|Translit=mabla
-4	बायया	बाय	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=bai|SpaceAfter=No|Translit=bayya
+4	बायया	बाय	VERB	_	Mood=Ind|Tense=Past|Typo=Yes|VerbForm=Fin	0	root	_	LTranslit=bai|SpaceAfter=No|Translit=bayya
 5	?	?	PUNCT	_	_	4	punct	_	Translit=?
 
 # sent_id = conv-d28-s003
@@ -10207,7 +10207,7 @@
 # speaker = 1
 # in22_sent_id = 11
 1	मा	मा	PRON	_	PronType=Int	2	obj	_	LTranslit=ma|Translit=ma
-2	बखिलाबायदों	बखि	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin|Voice=Cau	0	root	_	LTranslit=boki|SpaceAfter=No|Translit=bkhilabaydwng
+2	बखिलाबायदों	बखि	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=boki|SpaceAfter=No|Translit=bkhilabaydwng
 3	।	।	PUNCT	_	_	2	punct	_	Translit=।
 
 # sent_id = conv-d28-s012
@@ -10389,7 +10389,7 @@
 4	आंनि	आं	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	5	nmod	_	LTranslit=ang|Translit=angni
 5	आफाया	आफा	NOUN	_	Case=Nom	7	nsubj	_	LTranslit=apa|Translit=aphaya
 6	धोनि	धोनि	ADJ	_	_	7	xcomp	_	LTranslit=dhwni|Translit=dhwni
-7	नङामोनब्ला	नं	VERB	_	Mood=Cnd|Polarity=Neg|Tense=Past|VerbForm=Fin	2	advcl	_	LTranslit=nong|SpaceAfter=No|Translit=nngamwnbla
+7	नङामोनब्ला	नं	VERB	_	Mood=Cnd|Polarity=Neg|Tense=Past|VerbForm=Conv	2	advcl	_	LTranslit=nong|SpaceAfter=No|Translit=nngamwnbla
 8	।	।	PUNCT	_	_	2	punct	_	Translit=।
 
 # sent_id = conv-d28-s026
@@ -10474,7 +10474,7 @@
 # in22_sent_id = 32
 1	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	6	nsubj	_	LTranslit=nwng|Translit=nwng
 2	बिफानि	बिफा	NOUN	_	Case=Gen	3	nmod	_	LTranslit=bipa|Translit=bipani
-3	अन्थोब	अन्थोब	NOUN	_	_	4	obj	_	LTranslit=ontwb|Translit=ontwb
+3	अन्थोब	अन्थोब	NOUN	_	_	4	xcomp	_	LTranslit=ontwb|Translit=ontwb
 4	होन्ना	होन	VERB	_	VerbForm=Conv	6	advcl	_	LTranslit=hwn|Translit=hwnna
 5	उनथिं	उन	NOUN	_	Case=Lat	6	obl	_	LTranslit=un|Translit=unthing
 6	लिरनांगौ	लिर	VERB	_	Mood=Cnd,Nec|VerbForm=Fin	0	root	_	LTranslit=lir|SpaceAfter=No|Translit=lirnanggou
@@ -10574,7 +10574,7 @@
 1	दे	दे	INTJ	_	_	4	discourse	_	LTranslit=de|Translit=de
 2	जों	जों	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	LTranslit=jwng|Translit=jwng
 3	जानो	जा	VERB	_	VerbForm=Inf	4	xcomp	_	LTranslit=ja|Translit=janw
-4	लाखिदिनि	लाखि	VERB	_	Mood=Jus|VerbForm=Fin	0	root	_	LTranslit=laki|SpaceAfter=No|Translit=lakhidini
+4	लाखिदिनि	लाखि	VERB	_	Mood=Jus|Polite=Form|VerbForm=Fin	0	root	_	LTranslit=laki|SpaceAfter=No|Translit=lakhidini
 5	,	,	PUNCT	_	_	4	punct	_	Translit=,
 6	नङा	नं	VERB	_	Mood=Ind|Polarity=Neg|VerbForm=Fin	4	parataxis	_	LTranslit=nong|Translit=nonga
 7	होमबा	होमब्ला	PART	_	_	6	discourse	_	LTranslit=hwmbla|SpaceAfter=No|Translit=hwmba
@@ -10644,7 +10644,7 @@
 3	सोद्रोमाफोरा	सोद्रोमा	NOUN	_	Case=Nom|Number=Plur	7	nsubj	_	LTranslit=swdrwma|Translit=swdrwmaphwra
 4	माबायदि	माबादि	ADV	_	_	6	advmod	_	LTranslit=mabadi|Translit=mabaydi
 5	जोबोद	जोबोद	ADV	_	_	6	advmod	_	LTranslit=jwbwd|Translit=jwbwd
-6	बाख्नायथाव	बाखनायथाव	ADJ	_	_	7	xcomp	_	LTranslit=baknaitao|Translit=bakhnaythaw
+6	बाख्नायथाव	बाखनायथाव	ADV	_	_	7	advmod	_	LTranslit=baknaitao|Translit=bakhnaythaw
 7	दिन्थिफुंदों	दिन्थिफुं	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=dinthiphung|SpaceAfter=No|Translit=dinthiphungdwng
 8	!	!	PUNCT	_	_	7	punct	_	Translit=!
 
@@ -11483,7 +11483,7 @@
 2	मा	मा	PRON	_	PronType=Int	0	root	_	LTranslit=ma|Translit=ma
 3	बायदि	बायदि	ADP	_	_	2	case	_	LTranslit=baidi|Translit=baidi
 4	-	-	PUNCT	_	_	5	punct	_	Translit=-
-5	स्काल्पसारआ	स्काल्पसार	NOUN	_	Case=Nom	2	appos	_	Translit=skalpsara
+5	स्काल्पसारआ	स्काल्पसार	NOUN	_	Case=Nom	1	appos	_	Translit=skalpsara
 6	नामा	ना	PART	_	Clitic=Ma	2	discourse	_	LTranslit=na|SpaceAfter=No|Translit=nama
 7	?	?	PUNCT	_	_	2	punct	_	Translit=?
 
@@ -11593,11 +11593,11 @@
 # in22_sent_id = 22
 1	गासैबो	गासै	DET	_	Clitic=Bw|PronType=Tot	3	det	_	LTranslit=gaswi|Translit=gaswibw
 2	सोरजिलु	सोरजिलु	ADJ	_	_	3	amod	_	LTranslit=swrjilu|Translit=swrjilu
-3	महरफोरा	महर	NOUN	_	Case=Nom|Number=Plur	8	nsubj	_	LTranslit=mohor|Translit=mhrphwra
+3	महरफोरा	महर	NOUN	_	Case=Nom|Number=Plur	8	obl	_	LTranslit=mohor|Translit=mhrphwra
 4	खोन्थानो	खोन्था	VERB	_	VerbForm=Inf	8	advcl	_	LTranslit=kwnta|Translit=khwnthanw
 5	थाखाय	थाखाय	ADP	_	_	4	mark	_	LTranslit=takai|Translit=takai
 6	मोनसे	मोनसे	NUM	_	_	7	nummod	_	LTranslit=mwnse|Translit=mwnse
-7	सलʼ	सलʼ	NOUN	_	_	8	obj	_	LTranslit=solo|Translit=solo
+7	सलʼ	सलʼ	NOUN	_	_	8	nsubj	_	LTranslit=solo|Translit=solo
 8	थायो	था	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=ta|SpaceAfter=No|Translit=thayw
 9	।	।	PUNCT	_	_	8	punct	_	Translit=।
 
@@ -11834,22 +11834,22 @@
 # in22_sent_id = 32
 1	खृष्टगिबि	खृष्टगिबि	NOUN	_	_	3	compound	_	Translit=khrishtgibi
 2	6थि	6थि	ADJ	_	NumType=Ord	3	amod	_	Translit=6थि
-3	जौथाइयाव	जौथाइ	NOUN	_	Case=Loc	17	obl	_	LTranslit=joutai|SpaceAfter=No|Translit=joutaiao
+3	जौथाइयाव	जौथाइ	NOUN	_	Case=Loc	16	obl	_	LTranslit=joutai|SpaceAfter=No|Translit=joutaiao
 4	,	,	PUNCT	_	_	10	punct	_	Translit=,
 5	जेब्ला	जेब्ला	SCONJ	_	_	10	mark	_	LTranslit=jebla|Translit=jebla
 6	गोदो	गोदो	NOUN	_	_	7	compound	_	LTranslit=gwdw|Translit=gwdw
 7	गोदायनि	गोदाय	NOUN	_	Case=Gen	8	nmod	_	LTranslit=gwdai|Translit=gwdayni
 8	ग्रिकफोरा	ग्रिक	NOUN	_	Case=Nom|Number=Plur	10	nsubj	_	LTranslit=greek|Translit=grikphwra
 9	थियेटारखौ	थियेटार	NOUN	_	Case=Acc	10	obj	_	LTranslit=tiyetar|Translit=tthhiyetarkou
-10	दिहुनजेनदोंमोन	दिहुन	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	17	advcl	_	LTranslit=dihun|SpaceAfter=No|Translit=dihunjendwngmwn
+10	दिहुनजेनदोंमोन	दिहुन	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	16	advcl	_	LTranslit=dihun|SpaceAfter=No|Translit=dihunjendwngmwn
 11	,	,	PUNCT	_	_	10	punct	_	Translit=,
-12	बेयो	बे	PRON	_	Case=Nom|PronType=Dem	17	nsubj	_	LTranslit=be|Translit=beyw
+12	बेयो	बे	PRON	_	Case=Nom|PronType=Dem	16	nsubj	_	LTranslit=be|Translit=beyw
 13	सोदोमस्रिनि	सोदोमस्रि	NOUN	_	Case=Gen	15	nmod	_	LTranslit=swdwmsri|Translit=swdwmsrini
 14	मोनसे	मोनसे	NUM	_	_	15	nummod	_	LTranslit=mwnse|Translit=mwnse
 15	बाहागो	बाहागो	NOUN	_	_	16	xcomp	_	LTranslit=bahagw|Translit=bahagw
-16	जानानै	जा	VERB	_	VerbForm=Conv	17	advcl	_	LTranslit=ja|Translit=jananwi
-17	थालांबाय	था	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=ta|SpaceAfter=No|Translit=thalangbay
-18	।	।	PUNCT	_	_	17	punct	_	Translit=।
+16	जानानै	जा	VERB	_	VerbForm=Conv	0	root	_	LTranslit=ja|Translit=jananwi
+17	थालांबाय	था	AUX	_	Mood=Ind|Tense=Past|VerbForm=Fin	16	aux	_	LTranslit=ta|SpaceAfter=No|Translit=thalangbay
+18	।	।	PUNCT	_	_	16	punct	_	Translit=।
 
 # sent_id = conv-d30-s033
 # text = जोबोद मोजां!
@@ -12557,7 +12557,7 @@
 3	आंनि	आं	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	4	nmod	_	LTranslit=ang|Translit=angni
 4	गियान	गियान	NOUN	_	_	8	obl	_	LTranslit=gian|Translit=gian
 5	आरो	आरो	CCONJ	_	_	6	cc	_	LTranslit=arw|Translit=arw
-6	बुजिनायजों	बुजि	VERB	_	Case=Ins|VerbForm=Vnoun	4	conj	_	LTranslit=buji|Translit=bujinayjwng
+6	बुजिनायजों	बुजिनाय	NOUN	_	Case=Ins	4	conj	_	LTranslit=bujinai|Translit=bujinayjwng
 7	हेफाजाब	हेफाजाब	NOUN	_	_	8	compound:lvc	_	LTranslit=hepajab|Translit=hepajab
 8	होनो	हो	VERB	_	VerbForm=Inf	9	xcomp	_	LTranslit=hw|Translit=hwnw
 9	नाजागोन	नाजा	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=naja|SpaceAfter=No|Translit=najagwn
@@ -13737,7 +13737,7 @@
 8	,	,	PUNCT	_	_	9	punct	_	Translit=,
 9	आथोन	आथोन	NOUN	_	_	5	conj	_	LTranslit=atwn|Translit=atwn
 10	बायदियाव	बायदि	NOUN	_	Case=Loc	5	conj	_	LTranslit=baidi|Translit=baidiao
-11	रावखौबो	राव	NOUN	_	Case=Acc|Clitic=Bw	12	obj	_	LTranslit=rao|Translit=rawkhoubw
+11	रावखौबो	राव	PRON	_	Case=Acc|Clitic=Bw|PronType=Ind	12	obj	_	LTranslit=rao|Translit=rawkhoubw
 12	बासियालासैनो	बासि	VERB	_	Clitic=Nw|Polarity=Neg|VerbForm=Conv	16	advcl	_	LTranslit=basi|Translit=basiyalaswinw
 13	भʼट	भट	NOUN	_	_	14	compound:lvc	_	LTranslit=vote|Translit=bhot
 14	होनो	हो	VERB	_	VerbForm=Inf	16	xcomp	_	LTranslit=hw|Translit=hwnw
@@ -13772,7 +13772,7 @@
 1	आरोबाव	आरोबाव	ADV	_	_	9	advmod	_	LTranslit=arwbao|Translit=arwbao
 2	भʼट	भट	NOUN	_	_	3	compound	_	LTranslit=vote|Translit=bhot
 3	होगिरिया	होगिरि	NOUN	_	Case=Nom	9	nsubj	_	LTranslit=hwgiri|Translit=hwgiriya
-4	भारतनि	भारत	PROPN	_	Case=Gen	6	nmod	_	LTranslit=bharat|Translit=bhartni
+4	भारतनि	भारत	PROPN	_	Case=Gen	5	nmod	_	LTranslit=bharat|Translit=bhartni
 5	नोगोरारि	नोगोरारि	NOUN	_	_	6	xcomp	_	LTranslit=nwgwrari|Translit=nwgwrari
 6	जाब्लासो	जा	VERB	_	Clitic=Sw|Mood=Cnd|VerbForm=Conv	9	advcl	_	LTranslit=ja|Translit=jablasw
 7	भʼट	भट	NOUN	_	_	8	compound:lvc	_	LTranslit=vote|Translit=bhot
@@ -14028,12 +14028,12 @@
 # text_en = But, a person with unsound mind will be exempted from voting.
 # speaker = 1
 # in22_sent_id = 23
-1	नाथाय	नाथाय	CCONJ	_	_	6	cc	_	LTranslit=natai|Translit=natai
+1	नाथाय	नाथाय	CCONJ	_	_	8	cc	_	LTranslit=natai|Translit=natai
 2	मेलेमारि	मेलेमारि	ADJ	_	_	4	amod	_	LTranslit=melemari|NewLemma=Yes|Translit=melemari
 3	लोरबांथिगोनां	लोरबांथिगोनां	ADJ	_	_	4	amod	_	Translit=lwrbangthigwnang
-4	सुबुंखौ	सुबुं	NOUN	_	Case=Acc	6	obj	_	LTranslit=subung|Translit=subungkou
+4	सुबुंखौ	सुबुं	NOUN	_	Case=Acc	8	obj	_	LTranslit=subung|Translit=subungkou
 5	भʼट	भट	NOUN	_	_	6	compound:lvc	_	LTranslit=vote|Translit=bhot
-6	होनायनिफ्राय	हो	VERB	_	Case=Abl|VerbForm=Vnoun	8	advcl	_	LTranslit=hw|Translit=hwnainiprai
+6	होनायनिफ्राय	हो	VERB	_	Case=Abl|VerbForm=Vnoun	8	obl	_	LTranslit=hw|Translit=hwnainiprai
 7	उदां	उदां	ADJ	_	_	8	xcomp	_	LTranslit=udang|Translit=udang
 8	खालामनाय	खालाम	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=kalam|Translit=kalamnai
 9	जादों	जा	AUX	_	Aspect=Prog|Mood=Ind|VerbForm=Fin	8	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jadwng
@@ -14082,7 +14082,7 @@
 17	मोन्नाय	मोन	VERB	_	VerbForm=Part	20	acl	_	LTranslit=mwn|SpaceAfter=No|Translit=mwnnay
 18	,	,	PUNCT	_	_	17	punct	_	Translit=,
 19	जोबथेसालियाव	जोबथेसालि	NOUN	_	Case=Loc	20	obl	_	LTranslit=jwbtesali|Translit=jjhhwwbtesaliao
-20	जोबजानायफोरा	जोब	VERB	_	Case=Nom|Number=Plur|VerbForm=Vnoun|Voice=Pass	24	nsubj	_	LTranslit=jwb|Translit=jwbjanayphwra
+20	जोबजानायफोरा	जोब	VERB	_	Case=Nom|Number=Plur|VerbForm=Vnoun|Voice=Pass	24	csubj	_	LTranslit=jwb|Translit=jwbjanayphwra
 21	भʼट	भट	NOUN	_	_	22	compound:lvc	_	LTranslit=vote|Translit=bhot
 22	होनो	हो	VERB	_	VerbForm=Inf	23	xcomp	_	LTranslit=hw|Translit=hwnw
 23	मोन्नाय	मोन	VERB	_	VerbForm=Vnoun	24	xcomp	_	LTranslit=mwn|Translit=mwnnay
@@ -14142,12 +14142,12 @@
 # text_en = So, if you posses another country's citizenship, you lose your Indian citizenship and your right to vote.
 # speaker = 1
 # in22_sent_id = 29
-1	बेनिखायनो	बेनिखाय	ADV	_	Clitic=Nw	6	advmod	_	LTranslit=benikai|Translit=benikainw
+1	बेनिखायनो	बेनिखाय	ADV	_	Clitic=Nw	16	advmod	_	LTranslit=benikai|Translit=benikainw
 2	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	6	nsubj	_	LTranslit=nwng|Translit=nwng
 3	गुबुन	गुबुन	ADJ	_	_	4	amod	_	LTranslit=gubun|Translit=gubun
 4	हादोरनि	हादोर	NOUN	_	Case=Gen	5	nmod	_	LTranslit=hadwr|Translit=hadwrni
 5	नोगोरारिखौ	नोगोरारि	NOUN	_	Case=Acc	6	obj	_	LTranslit=nwgwrari|Translit=nnwwgwrarikou
-6	लायोब्ला	ला	VERB	_	Mood=Cnd|Tense=Pres|VerbForm=Fin	16	advcl	_	LTranslit=la|SpaceAfter=No|Translit=laywbla
+6	लायोब्ला	ला	VERB	_	Mood=Cnd|Tense=Pres|VerbForm=Conv	16	advcl	_	LTranslit=la|SpaceAfter=No|Translit=laywbla
 7	,	,	PUNCT	_	_	6	punct	_	Translit=,
 8	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	16	nsubj	_	LTranslit=nwng|Translit=nwng
 9	भारतनि	भारत	PROPN	_	Case=Gen	10	nmod	_	LTranslit=bharat|Translit=bhartni
@@ -14185,7 +14185,7 @@
 4	भʼटार	भटार	NOUN	_	_	5	compound	_	LTranslit=voter|Translit=bhotar
 5	आइ.डि.बो	आइ.डि.	NOUN	_	Abbr=Yes|Clitic=Bw	6	nsubj	_	LTranslit=ai.di.|Translit=ai.di.bw
 6	थानांगौ	था	VERB	_	Mood=Cnd,Nec|VerbForm=Fin	0	root	_	LTranslit=ta|Translit=thananggou
-7	ना	ना	CCONJ	_	_	9	cc	_	LTranslit=na|SpaceAfter=No|Translit=na
+7	ना	ना	PART	_	_	6	discourse	_	LTranslit=na|SpaceAfter=No|Translit=na
 8	,	,	PUNCT	_	_	9	punct	_	Translit=,
 9	नंगौना	नं	VERB	_	Mood=Cnd,Int|VerbForm=Fin	6	parataxis	_	LTranslit=nong|Translit=nonggouna
 10	मेम	मेम	NOUN	_	_	6	vocative	_	LTranslit=mem|SpaceAfter=No|Translit=mem
@@ -14202,7 +14202,7 @@
 3	,	,	PUNCT	_	_	1	punct	_	Translit=,
 4	नोंनाव	नों	PRON	_	Case=Loc|Number=Sing|Person=2|PronType=Prs	9	obl	_	LTranslit=nwng|Translit=nwngnao
 5	मोनसे	मोनसे	NUM	_	_	8	nummod	_	LTranslit=mwnse|Translit=mwnse
-6	उदायनाय	उदाय	VERB	_	VerbForm=Part	7	acl	_	LTranslit=udai|Translit=udainai
+6	उदायनाय	उदाय	VERB	_	VerbForm=Part	8	acl	_	LTranslit=udai|Translit=udainai
 7	भʼटार	भटार	NOUN	_	_	8	compound	_	LTranslit=voter|Translit=bhotar
 8	आइ.डि.बो	आइ.डि.	NOUN	_	Abbr=Yes|Clitic=Bw	9	nsubj	_	LTranslit=ai.di.|Translit=ai.di.bw
 9	थानांगोन	था	VERB	_	Mood=Nec|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=ta|SpaceAfter=No|Translit=thananggwn
@@ -14230,7 +14230,7 @@
 # text_en = You can have the Voter's ID by registering online, or at a service centre with appropriate documents.
 # speaker = 1
 # in22_sent_id = 34
-1	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	4	nsubj	_	LTranslit=nwng|Translit=nwng
+1	नों	नों	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	16	nsubj	_	LTranslit=nwng|Translit=nwng
 2	अनलाइन	अनलाइन	NOUN	_	_	4	obl	_	LTranslit=online|Translit=online
 3	मुं	मुं	NOUN	_	_	4	compound:lvc	_	LTranslit=mung|Translit=mung
 4	थिसन्नानै	थिसन	VERB	_	VerbForm=Conv	16	advcl	_	LTranslit=tison|Translit=thisnnanwi
@@ -14332,7 +14332,7 @@
 1	आंनि	आं	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	0	root	_	LTranslit=ang|Translit=angni
 2	आरो	आरो	CCONJ	_	_	3	cc	_	LTranslit=arw|Translit=arw
 3	फिसाजोनि	फिसाजो	NOUN	_	Case=Gen	1	conj	_	LTranslit=pisajw|Translit=phisajwni
-4	थाखाय	थाखाय	ADP	_	_	3	case	_	LTranslit=takai|SpaceAfter=No|Translit=takai
+4	थाखाय	थाखाय	ADP	_	_	1	case	_	LTranslit=takai|SpaceAfter=No|Translit=takai
 5	।	।	PUNCT	_	_	1	punct	_	Translit=।
 
 # sent_id = conv-d37-s004
@@ -14439,7 +14439,7 @@
 # text_en = A proof of identity, a proof of address and a proof of your date of birth.
 # speaker = 2
 # in22_sent_id = 11
-1	गांसे	गंसे	NUM	_	_	2	nummod	_	LTranslit=gongse|Translit=gangse
+1	गांसे	गंसे	NUM	_	_	3	nummod	_	LTranslit=gongse|Translit=gangse
 2	सिनायथिनि	सिनायथि	NOUN	_	Case=Gen	3	nmod	_	LTranslit=sinaiti|Translit=sinaitini
 3	फोरमान	फोरमान	NOUN	_	_	0	root	_	LTranslit=pwrman|SpaceAfter=No|Translit=pwrman
 4	,	,	PUNCT	_	_	7	punct	_	Translit=,
@@ -14521,7 +14521,7 @@
 2	जायामानो	जा	VERB	_	Polarity=Neg|VerbForm=Conv	8	parataxis	_	LTranslit=ja|SpaceAfter=No|Translit=jayamanw
 3	,	,	PUNCT	_	_	2	punct	_	Translit=,
 4	नाथाय	नाथाय	CCONJ	_	_	8	cc	_	LTranslit=natai|Translit=natai
-5	नोंथांनि	नों	PRON	_	Case=Gen|Number=Sing|Person=2|Polite=Elev|PronType=Prs	7	nmod	_	LTranslit=nwng|Translit=nwngthangni
+5	नोंथांनि	नों	PRON	_	Case=Gen|Number=Sing|Person=2|Polite=Elev|PronType=Prs	6	nmod	_	LTranslit=nwng|Translit=nwngthangni
 6	सावमुं	सावमुं	NOUN	_	_	8	nsubj	_	LTranslit=saomung|Translit=saomung
 7	थाथार	था	VERB	_	_	8	compound	_	LTranslit=ta|Translit=tatar
 8	नांगोन	नां	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=nang|SpaceAfter=No|Translit=nanggwn
@@ -14894,7 +14894,7 @@
 # speaker = 1
 # in22_sent_id = 8
 1	चखायाव	चखा	NOUN	_	Case=Loc	5	obl	_	LTranslit=skha|Translit=skhayaw
-2	बांसिन	बांसिन	ADJ	_	_	4	amod	_	LTranslit=bangsin|Translit=bangsin
+2	बांसिन	बांसिन	ADV	_	_	5	advmod	_	LTranslit=bangsin|Translit=bangsin
 3	थाव	थाव	NOUN	_	_	4	compound	_	LTranslit=tao|Translit=tao
 4	गुबैखौ	गुबै	NOUN	_	Case=Acc	5	obj	_	LTranslit=gubwi|Translit=gubwikou
 5	बाहायनाय	बाहाय	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=bahai|Translit=bahainai
@@ -15036,7 +15036,7 @@
 # in22_sent_id = 17
 1	मस्ला-मसलियाबो	मस्ला-मसलि	NOUN	_	Case=Nom|Clitic=Bw	4	nsubj	_	Translit=msla-msliyabw
 2	बिसिनाव	बि	PRON	_	Case=Loc|Number=Plur|Person=3|PronType=Prs	4	obl	_	LTranslit=bi|Translit=bisinaw
-3	मेरला	मेरला	ADJ	_	_	4	xcomp	_	LTranslit=merla|Translit=merla
+3	मेरला	मेरला	ADV	_	_	4	advmod	_	LTranslit=merla|Translit=merla
 4	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dong
 5	,	,	PUNCT	_	_	11	punct	_	Translit=,
 6	ओंखायनो	ओंखायनो	ADV	_	_	11	advmod	_	LTranslit=wngkainw|Translit=wngkainw
@@ -15079,8 +15079,8 @@
 # text_en = My favourite Bihari dish is the Sattu ka Paratha.
 # speaker = 1
 # in22_sent_id = 20
-1	आंनि	आं	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	3	nmod	_	LTranslit=ang|Translit=angni
-2	फेभारिट	फेभारिट	ADJ	_	_	3	amod	_	LTranslit=favourite|Translit=phebharit
+1	आंनि	आं	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	4	nmod	_	LTranslit=ang|Translit=angni
+2	फेभारिट	फेभारिट	ADJ	_	_	4	amod	_	LTranslit=favourite|Translit=phebharit
 3	बिहारी	बिहारी	ADJ	_	_	4	amod	_	LTranslit=bihari|Translit=bihari
 4	डिशआनो	डिश	NOUN	_	Case=Nom|Clitic=Nw	5	nsubj	_	LTranslit=dish|Translit=dishanw
 5	जादों	जा	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin	0	root	_	LTranslit=ja|Translit=jadwng
@@ -15118,7 +15118,7 @@
 8	देहानि	देहा	NOUN	_	Case=Gen	10	obl	_	LTranslit=deha|Translit=dehani
 9	थाखाय	थाखाय	ADP	_	_	8	case	_	LTranslit=takai|Translit=takai
 10	मोजां	मोजां	ADJ	_	_	4	conj	_	LTranslit=mwjang|Translit=mwjang
-11	ना	ना	PART	_	_	4	discourse	_	LTranslit=na|SpaceAfter=No|Translit=na
+11	ना	ना	PART	_	_	10	discourse	_	LTranslit=na|SpaceAfter=No|Translit=na
 12	?	?	PUNCT	_	_	4	punct	_	Translit=?
 
 # sent_id = conv-d39-s023a
@@ -15222,7 +15222,7 @@
 8	बेयो	बे	PRON	_	Case=Nom|PronType=Dem	14	nsubj	_	LTranslit=be|Translit=beyw
 9	आसलाव	आसल	NOUN	_	Case=Loc	14	obl	_	LTranslit=asol|Translit=aslao
 10	गेस्रेम	गेस्रेम	ADJ	_	_	11	amod	_	Translit=gesrem
-11	रुगुं	रुगुं	NOUN	_	_	12	obj	_	LTranslit=rugung|Translit=rugung
+11	रुगुं	रुगुं	NOUN	_	_	12	obl	_	LTranslit=rugung|Translit=rugung
 12	गोनां	गोनां	ADJ	_	_	14	amod	_	LTranslit=gwnang|Translit=gwnang
 13	मोनसे	मोनसे	NUM	_	_	14	nummod	_	LTranslit=mwnse|Translit=mwnse
 14	पेनकेकआनो	पेनकेक	NOUN	_	Case=Nom|Clitic=Nw	5	conj	_	SpaceAfter=No|Translit=penkekanw
@@ -15425,7 +15425,7 @@
 5	चिकेन	चिकेन	NOUN	_	_	7	compound	_	LTranslit=chicken|Translit=chicken
 6	क्विनʼआ	क्विनʼआ	NOUN	_	_	7	compound	_	LTranslit=kwinoa|Translit=kwinoa
 7	बिरयानिफोर	बिरयानि	NOUN	_	Number=Plur	3	conj	_	Translit=biryaniphwr
-8	बायदि	बायदि	ADP	_	_	7	case	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
+8	बायदि	बायदि	ADP	_	_	3	case	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
 9	।	।	PUNCT	_	_	3	punct	_	Translit=।
 
 # sent_id = conv-d40-s011
@@ -15456,7 +15456,7 @@
 5	डिशफोरबो	डिश	NOUN	_	Clitic=Bw|Number=Plur	6	nsubj	_	LTranslit=dish|Translit=dishphwrbw
 6	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dong
 7	,	,	PUNCT	_	_	11	punct	_	Translit=,
-8	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	11	obj	_	LTranslit=jai|Translit=jaikou
+8	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	10	obj	_	LTranslit=jai|Translit=jaikou
 9	नोंथाङा	नों	PRON	_	Case=Nom|Number=Sing|Person=2|Polite=Elev|PronType=Prs	11	nsubj	_	LTranslit=nwng|Translit=nwngthanga
 10	नायनो	नाय	VERB	_	VerbForm=Inf	11	xcomp	_	LTranslit=nai|Translit=nynw
 11	हागोन	हा	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	6	parataxis	_	LTranslit=ha|SpaceAfter=No|Translit=hagwn
@@ -15651,7 +15651,7 @@
 # speaker = 1
 # in22_sent_id = 23
 1	जों	जों	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	LTranslit=jwng|Translit=jwng
-2	मोजां	मोजां	ADJ	_	_	3	amod	_	LTranslit=mwjang|Translit=mwjang
+2	मोजां	मोजां	ADJ	_	_	4	amod	_	LTranslit=mwjang|Translit=mwjang
 3	प्रटिन	प्रटिन	NOUN	_	_	4	compound	_	LTranslit=protein|Translit=protein
 4	चिसकेकबो	चिसकेक	NOUN	_	Clitic=Bw	5	obj	_	LTranslit=siskek|Translit=siskekbw
 5	बानायो	बानाय	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=banai|SpaceAfter=No|Translit=banayw
@@ -15687,8 +15687,8 @@
 6	आरो	आरो	CCONJ	_	_	13	cc	_	LTranslit=arw|Translit=arw
 7	बिनि	बि	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	13	orphan	_	LTranslit=bi|Translit=bini
 8	थाखाय	थाखाय	ADP	_	_	7	case	_	LTranslit=takai|Translit=takai
-9	मोनसे	मोनसे	NUM	_	_	12	nummod	_	LTranslit=mwnse|Translit=mwnse
-10	लʼ-कार्ब	लʼ-कार्ब	ADJ	_	_	12	amod	_	Translit=lo-karb
+9	मोनसे	मोनसे	NUM	_	_	13	nummod	_	LTranslit=mwnse|Translit=mwnse
+10	लʼ-कार्ब	लʼ-कार्ब	ADJ	_	_	13	amod	_	Translit=lo-karb
 11	पिनाट	पिनाट	NOUN	_	_	12	compound	_	LTranslit=peanut|Translit=peanut
 12	बाटार	बाटार	NOUN	_	_	13	compound	_	LTranslit=butter|Translit=butter
 13	कुकि	कुकि	NOUN	_	_	5	conj	_	LTranslit=kuki|SpaceAfter=No|Translit=kuki
@@ -15712,7 +15712,7 @@
 # text_en = Thank you for the compliment.
 # speaker = 1
 # in22_sent_id = 27
-1	बाखनायनायनि	बाखनाय	VERB	_	Case=Gen|VerbForm=Vnoun	4	obl	_	LTranslit=baknai|Translit=bbaknainaini
+1	बाखनायनायनि	बाखनायनाय	NOUN	_	Case=Gen	4	obl	_	LTranslit=baknainai|Translit=bbaknainaini
 2	थाखाय	थाखाय	ADP	_	_	1	case	_	LTranslit=takai|Translit=takai
 3	गोजोन्नाय	गोजोननाय	NOUN	_	_	4	nsubj	_	LTranslit=gwjwnnai|Translit=gwjwnnay
 4	थाबाय	था	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=ta|SpaceAfter=No|Translit=tabai
@@ -16113,7 +16113,7 @@
 12	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	16	obj	_	LTranslit=jai|Translit=jaikou
 13	40	40	NUM	_	_	14	nummod	_	Translit=40
 14	बोसोरसिम	बोसोर	NOUN	_	Case=Ter	16	obl	_	LTranslit=bwswr|Translit=bwswrsim
-15	रावबो	राव	PRON	_	Clitic=Bw|PronType=Ind	16	nsubj	_	LTranslit=rao|Translit=raobw
+15	रावबो	राव	PRON	_	Clitic=Bw|PronType=Ind	17	nsubj	_	LTranslit=rao|Translit=raobw
 16	सिफायनो	सिफाय	VERB	_	VerbForm=Inf	17	xcomp	_	LTranslit=sipai|Translit=siphaynw
 17	हायाखैमोन	हा	VERB	_	Mood=Ind|Polarity=Neg|Tense=Pqp|VerbForm=Fin	10	parataxis	_	LTranslit=ha|SpaceAfter=No|Translit=hayakwimwn
 18	।	।	PUNCT	_	_	5	punct	_	Translit=।
@@ -16263,7 +16263,7 @@
 21	जौथायसिम	जौथाय	NOUN	_	Case=Ter	25	obl	_	LTranslit=joutai|Translit=jouthaysim
 22	मुसुखाफोरजों	मुसुखा	NOUN	_	Case=Ins|Number=Plur	25	obl	_	LTranslit=musuka|Translit=musukhaphwrjwng
 23	आरो	आरो	CCONJ	_	_	24	cc	_	LTranslit=arw|Translit=arw
-24	आखिनायजों	आखि	VERB	_	Case=Ins|VerbForm=Vnoun	22	conj	_	LTranslit=aki|Translit=akhinayjwng
+24	आखिनायजों	आखिनाय	NOUN	_	Case=Ins	22	conj	_	LTranslit=akinai|Translit=akhinayjwng
 25	साजायजानाय	साजाय	VERB	_	VerbForm=Vnoun|Voice=Pass	11	acl:relcl	_	LTranslit=sajai|SpaceAfter=No|Translit=sajayjanay
 26	।	।	PUNCT	_	_	12	punct	_	Translit=।
 
@@ -16433,7 +16433,7 @@
 10	आरो	आरो	CCONJ	_	_	13	cc	_	LTranslit=arw|Translit=arw
 11	गियानि	गियानि	ADJ	_	_	12	amod	_	LTranslit=giani|Translit=giani
 12	आखुथायनि	आखुथाइ	NOUN	_	Case=Gen	13	nmod	_	LTranslit=akutai|Translit=akhuthayni
-13	मिथिनाय	मिथि	VERB	_	VerbForm=Vnoun	9	conj	_	LTranslit=miti|SpaceAfter=No|Translit=mitinai
+13	मिथिनाय	मिथिनाय	NOUN	_	_	9	conj	_	LTranslit=mitinai|SpaceAfter=No|Translit=mitinai
 14	।	।	PUNCT	_	_	3	punct	_	Translit=।
 
 # sent_id = gen-0015
@@ -16466,7 +16466,7 @@
 22	होनाय	हो	VERB	_	VerbForm=Vnoun	10	acl:relcl	_	LTranslit=hw|Translit=hwnai
 23	जादोंमोन	जा	AUX	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	22	aux:pass	_	LTranslit=ja|Translit=jadwngmwn
 24	'	'	PUNCT	_	_	25	punct	_	SpaceAfter=No|Translit='
-25	हावरा	हावरा	PROPN	_	Foreign=Yes	29	obj	_	LTranslit=haora|Translit=hawra
+25	हावरा	हावरा	PROPN	_	Foreign=Yes	29	xcomp	_	LTranslit=haora|Translit=hawra
 26	सहरेर	सहरेर	PROPN	_	Foreign=Yes	25	flat	_	Translit=shrer
 27	इतिबृत्तʼ	इतिबृत्तʼ	PROPN	_	Foreign=Yes	25	flat	_	SpaceAfter=No|Translit=itibritto
 28	'	'	PUNCT	_	_	25	punct	_	Translit='
@@ -16527,7 +16527,7 @@
 8	(	(	PUNCT	_	_	14	punct	_	SpaceAfter=No|Translit=(
 9	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	14	obj	_	LTranslit=jai|Translit=jaikou
 10	गोरों	गोरों	ADJ	_	_	11	amod	_	LTranslit=gwrwng|Translit=gwrwng
-11	संग्राफोरा	संग्रा	NOUN	_	Case=Nom|Number=Plur	14	xcomp	_	LTranslit=songra|Translit=songgraphwra
+11	संग्राफोरा	संग्रा	NOUN	_	Case=Nom|Number=Plur	14	nsubj:pass	_	LTranslit=songra|Translit=songgraphwra
 12	दोरोङारियै	दोरोङारियै	ADV	_	_	14	advmod	_	Translit=ddhhwrwngariwi
 13	भारतआव	भारत	PROPN	_	Case=Loc	14	obl	_	LTranslit=bharat|Translit=bhartaw
 14	बुंजादों	बुं	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin|Voice=Pass	7	acl:relcl	_	LTranslit=bung|SpaceAfter=No|Translit=bungjadwng
@@ -16566,7 +16566,7 @@
 7	,	,	PUNCT	_	_	10	punct	_	Translit=,
 8	एबा	एबा	CCONJ	_	_	10	cc	_	LTranslit=eba|Translit=eba
 9	गाहाय	गाहाय	ADJ	_	_	10	amod	_	LTranslit=gahai|Translit=gahai
-10	संग्राजों	संग्रा	NOUN	_	Case=Ins	6	obl	_	LTranslit=songra|SpaceAfter=No|Translit=songgrajwng
+10	संग्राजों	संग्रा	NOUN	_	Case=Ins	5	conj	_	LTranslit=songra|SpaceAfter=No|Translit=songgrajwng
 11	,	,	PUNCT	_	_	15	punct	_	Translit=,
 12	कʼर्ट	कर्ट	NOUN	_	_	15	nmod	_	LTranslit=court|Translit=kort
 13	अफ	अफ	ADP	_	Foreign=Yes	14	case	_	LTranslit=off|Translit=off
@@ -16637,7 +16637,7 @@
 1	बौद्ध	बौद्ध	ADJ	_	_	3	amod	_	LTranslit=buddh|Translit=buddh
 2	मुरेल	मुरेल	NOUN	_	_	3	compound	_	LTranslit=murel|Translit=murelo
 3	सावगारि	सावगारि	NOUN	_	_	4	obj	_	LTranslit=saogari|Translit=saogari
-4	दैखांनायफोर	दैखां	VERB	_	Number=Plur|VerbForm=Vnoun	5	nmod	_	LTranslit=dwikang|Translit=dwikhangnayphwr
+4	दैखांनायफोर	दैखां	VERB	_	Number=Plur|VerbForm=Vnoun	5	obl	_	LTranslit=dwikang|Translit=dwikhangnayphwr
 5	गोनां	गोनां	ADJ	_	_	7	amod	_	LTranslit=gwnang|Translit=gwnang
 6	बाघ	बाघ	PROPN	_	_	7	compound	_	Translit=bagh
 7	दनदरफोरा	दनदर	NOUN	_	Case=Nom|Number=Plur	15	nsubj	_	LTranslit=dondor|Translit=dndrphwra
@@ -16758,7 +16758,7 @@
 25	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	30	obj	_	LTranslit=jai|Translit=jaikou
 26	जोबोद	जोबोद	ADV	_	_	27	advmod	_	LTranslit=jwbwd|Translit=jwbwd
 27	सरासनस्रायै	सरासनस्रायै	ADV	_	_	30	advmod	_	Translit=srasnsraywi
-28	भारता	भारता	PROPN	_	_	29	obj	_	LTranslit=bharta|Translit=bharta
+28	भारता	भारता	PROPN	_	_	29	xcomp	_	LTranslit=bharta|Translit=bharta
 29	होन्ना	होन	VERB	_	VerbForm=Conv	30	advcl	_	LTranslit=hwn|Translit=hwnna
 30	मिथिनाय	मिथि	VERB	_	VerbForm=Vnoun	23	acl:relcl	_	LTranslit=miti|Translit=mitinai
 31	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	30	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
@@ -16774,7 +16774,7 @@
 2	मैगङारि	मैगङारि	ADJ	_	_	3	amod	_	LTranslit=mwigongari|NewLemma=Yes|Translit=mwigngari
 3	सुबुंफोरनि	सुबुं	NOUN	_	Case=Gen|Number=Plur	4	nmod	_	LTranslit=subung|Translit=subungpwrni
 4	अनजिमाया	अनजिमा	NOUN	_	Case=Nom	9	nsubj	_	LTranslit=onjima|Translit=onjimaya
-5	ना	ना	NOUN	_	_	7	obj	_	LTranslit=na|Translit=na
+5	ना	ना	NOUN	_	_	7	compound	_	LTranslit=na|Translit=na
 6	बेदर	बेदर	NOUN	_	_	5	conj	_	LTranslit=bedor|Translit=bedor
 7	जाग्राफोरनि	जाग्रा	NOUN	_	Case=Gen|Number=Plur	8	nmod	_	LTranslit=jagra|Translit=jagrapwrni
 8	अनजिमानिख्रुइ	अनजिमा	NOUN	_	Case=Cmp	9	obl	_	LTranslit=onjima|Translit=onjimanikhrui
@@ -17042,8 +17042,8 @@
 36	क्रेडिट	क्रेदिट	NOUN	_	_	37	compound	_	LTranslit=credit|Translit=kredit
 37	कार्ड	कार्ड	NOUN	_	_	38	compound	_	LTranslit=card|Translit=card
 38	एकाउन्टआ	एकाउन्ट	NOUN	_	Case=Nom	44	nsubj	_	LTranslit=account|Translit=ekaunta
-39	सानथामनि	सानथाम	NUM	_	Case=Gen	41	nmod	_	LTranslit=santam|Translit=santamni
-40	बांसिन	बांसिन	ADJ	_	_	41	amod	_	LTranslit=bangsin|Translit=bangsin
+39	सानथामनि	सानथाम	NUM	_	Case=Gen	40	obl	_	LTranslit=santam|Translit=santamni
+40	बांसिन	बांसिन	ADV	_	_	44	advmod	_	LTranslit=bangsin|Translit=bangsin
 41	सिगांनि	सिगां	NOUN	_	Case=Gen	42	obl	_	LTranslit=sigang|Translit=sigangni
 42	होनो	हो	VERB	_	VerbForm=Inf	43	xcomp	_	LTranslit=hw|Translit=hwnw
 43	गोनां	गोनां	ADJ	_	_	44	xcomp	_	LTranslit=gwnang|Translit=gwnang
@@ -17140,7 +17140,7 @@
 9	गासैबो	गासै	DET	_	Clitic=Bw|PronType=Tot	10	det	_	LTranslit=gaswi|Translit=gaswibw
 10	हाथाइफोरा	हाथाइ	NOUN	_	Case=Nom|Number=Plur	24	nsubj	_	LTranslit=hatai|Translit=hathaïphwra
 11	गिदिर	गिदिर	ADJ	_	_	12	amod	_	LTranslit=gidir|Translit=gidir
-12	जाथाइ	जाथाइ	NOUN	_	_	24	dislocated	_	LTranslit=jatai|SpaceAfter=No|Translit=jatai
+12	जाथाइ	जाथाइ	NOUN	_	_	22	dislocated	_	LTranslit=jatai|SpaceAfter=No|Translit=jatai
 13	,	,	PUNCT	_	_	19	punct	_	Translit=,
 14	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	19	obj	_	LTranslit=jai|Translit=jaikou
 15	रांखान्थिगिरिफोरा	रांखान्थिगिरि	NOUN	_	Case=Nom|Number=Plur	19	nsubj	_	Translit=rangkhanthigiriphwra
@@ -17552,7 +17552,7 @@
 1	उनाव	उनाव	ADV	_	_	29	advmod	_	LTranslit=unao|SpaceAfter=No|Translit=unao
 2	,	,	PUNCT	_	_	1	punct	_	Translit=,
 3	दैलावथिनि	दैलावथि	NOUN	_	Case=Gen	4	nmod	_	LTranslit=dwilaoti|Translit=ddwilaotini
-4	नारसिन्नायखौ	नारसिन	VERB	_	Case=Acc|VerbForm=Vnoun	6	obj	_	LTranslit=narsin|Translit=narsinnaykhou
+4	नारसिन्नायखौ	नारसिननाय	NOUN	_	Case=Acc	6	obj	_	LTranslit=narsinnai|Translit=narsinnaykhou
 5	गुरुं	गुरुं	ADJ	_	_	6	xcomp	_	LTranslit=gurung|Translit=gurung
 6	खालामनो	खालाम	VERB	_	VerbForm=Inf	29	advcl	_	LTranslit=kalam|Translit=khalamnw
 7	आरो	आरो	CCONJ	_	_	11	cc	_	LTranslit=arw|Translit=arw
@@ -17606,7 +17606,7 @@
 10	रेट	रेट	NOUN	_	_	11	obj	_	LTranslit=rate|Translit=rat
 11	बारायनायनि	बाराय	VERB	_	Case=Gen|VerbForm=Vnoun	12	nmod	_	LTranslit=barai|Translit=barainaini
 12	दिथाथिआ	दिथाथि	NOUN	_	Case=Nom	5	conj	_	Translit=dithathia
-13	रांखान्थिआरि	रांखान्थियारि	ADJ	_	_	14	amod	_	LTranslit=rangkantiari|NewLemma=Yes|Translit=rangkhanthiari
+13	रांखान्थिआरि	रांखान्थियारि	ADJ	_	_	15	amod	_	LTranslit=rangkantiari|NewLemma=Yes|Translit=rangkhanthiari
 14	गोरा	गोरा	ADJ	_	_	15	xcomp	_	LTranslit=gwra|Translit=gwra
 15	खालामनाय	खालाम	VERB	_	VerbForm=Vnoun	23	obj	_	LTranslit=kalam|SpaceAfter=No|Translit=kalamnai
 16	,	,	PUNCT	_	_	19	punct	_	Translit=,
@@ -17724,7 +17724,7 @@
 2	साइबार	साइबार	NOUN	_	_	3	compound	_	LTranslit=cyber|Translit=cyber
 3	दायनिगिरिया	दायनिगिरि	NOUN	_	Case=Nom	21	nsubj	_	Translit=daynigiriya
 4	मोनसे	मोनसे	NUM	_	_	5	nummod	_	LTranslit=mwnse|Translit=mwnse
-5	कम्पिउटार	कम्पिउटार	NOUN	_	_	10	obj	_	LTranslit=computer|Translit=computer
+5	कम्पिउटार	कम्पिउटार	NOUN	_	_	21	obj	_	LTranslit=computer|Translit=computer
 6	एबा	एबा	CCONJ	_	_	7	cc	_	LTranslit=eba|Translit=eba
 7	नेटवर्कखौ	नेटवर्क	NOUN	_	Case=Acc	5	conj	_	LTranslit=network|Translit=nneetworkkou
 8	गुबुन	गुबुन	ADJ	_	_	9	amod	_	LTranslit=gubun|Translit=gubun
@@ -17830,14 +17830,14 @@
 24	होफैयो	हो	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	19	conj	_	LTranslit=hw|Translit=hwphwiyw
 25	दि	दि	SCONJ	_	_	30	mark	_	LTranslit=di|Translit=di
 26	बिथाङा	बि	PRON	_	Case=Nom|Number=Sing|Person=3|Polite=Elev|PronType=Prs	30	nsubj	_	LTranslit=bi|Translit=bithanga
-27	नारापाट	नारापाट	PROPN	_	_	29	nsubj	_	Translit=narapat
+27	नारापाट	नारापाट	PROPN	_	_	30	obj	_	Translit=narapat
 28	सिंहखौ	सिंह	PROPN	_	Case=Acc	27	flat	_	LTranslit=singh|Translit=singhkou
-29	बुंनाय	बुं	VERB	_	VerbForm=Vnoun	30	ccomp	_	LTranslit=bung|Translit=bungnai
+29	बुंनाय	बुं	VERB	_	VerbForm=Vnoun	30	xcomp	_	LTranslit=bung|Translit=bungnai
 30	खोनादों	खोना	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin	24	ccomp	_	LTranslit=kwna|Translit=khwnadwng
 31	दि	दि	SCONJ	_	_	34	mark	_	LTranslit=di|Translit=di
 32	बिथाङा	बि	PRON	_	Case=Nom|Number=Sing|Person=3|Polite=Elev|PronType=Prs	34	nsubj	_	LTranslit=bi|Translit=bithanga
 33	खरंखौ	खरं	NOUN	_	Case=Acc	34	obj	_	LTranslit=korong|Translit=korongkou
-34	नागारगोन	नागार	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	30	ccomp	_	LTranslit=nagar|SpaceAfter=No|Translit=nagargn
+34	नागारगोन	नागार	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	29	ccomp	_	LTranslit=nagar|SpaceAfter=No|Translit=nagargn
 35	,	,	PUNCT	_	_	41	punct	_	Translit=,
 36	नाथाय	नाथाय	CCONJ	_	_	41	cc	_	LTranslit=natai|Translit=natai
 37	गावनि	गाव	PRON	_	Case=Gen|Number=Sing|PronType=Prs|Reflex=Yes	38	nmod	_	LTranslit=gao|Translit=gaoni
@@ -17942,7 +17942,7 @@
 1	जायखिजाया	जायखिजाया	DET	_	PronType=Ind	3	det	_	LTranslit=jaykijaya|Translit=jaykijaya
 2	गावारि	गावारि	ADJ	_	_	3	amod	_	LTranslit=gaoari|NewLemma=Yes|Translit=gawari
 3	मोनसा	मोनसा	NOUN	_	_	4	obj	_	LTranslit=mwnsa|Translit=mwnsa
-4	मोन्नाय	मोन	VERB	_	VerbForm=Vnoun	5	nsubj	_	LTranslit=mwn|Translit=mwnnay
+4	मोन्नाय	मोन	VERB	_	VerbForm=Vnoun	5	csubj	_	LTranslit=mwn|Translit=mwnnay
 5	दङमोनब्ला	दं	VERB	_	Mood=Cnd|Tense=Past|VerbForm=Conv	12	advcl	_	LTranslit=dong|SpaceAfter=No|Translit=dngmwnbla
 6	,	,	PUNCT	_	_	5	punct	_	Translit=,
 7	मंगल	मंगल	PROPN	_	_	9	nmod	_	LTranslit=mongol|Translit=mongol
@@ -18141,7 +18141,7 @@
 22	बेनारफोरखौ	बेनार	NOUN	_	Case=Acc|Number=Plur	20	conj	_	LTranslit=banner|Translit=bhheenarfwrkou
 23	सोमाव	सोमाव	VERB	_	VerbForm=Conv	25	advcl	_	LTranslit=swmao|Translit=swmao
 24	सोमाव	सोमाव	VERB	_	_	23	compound:redup	_	LTranslit=swmao|Translit=swmao
-25	हाबफैनाय	हाब	VERB	_	VerbForm=Vnoun	26	ccomp	_	LTranslit=hab|Translit=habphwinay
+25	हाबफैनाय	हाब	VERB	_	VerbForm=Vnoun	26	xcomp	_	LTranslit=hab|Translit=habphwinay
 26	नुनो	नु	VERB	_	VerbForm=Inf	27	xcomp	_	LTranslit=nu|Translit=nunw
 27	मोनदोंमोन	मोन	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=mwn|SpaceAfter=No|Translit=mwndwngmwn
 28	।	।	PUNCT	_	_	27	punct	_	Translit=।
@@ -18190,7 +18190,7 @@
 3	मोनसे	मोनसे	NUM	_	_	5	nummod	_	LTranslit=mwnse|Translit=mwnse
 4	गाज्रि	गाज्रि	ADJ	_	_	5	amod	_	LTranslit=gajri|Translit=gajri
 5	फोसावनायखौ	फोसावनाय	NOUN	_	Case=Acc	6	obj	_	LTranslit=pwsaonai|Translit=fwsaonykou
-6	थुफ्लांबा	थुफ्लां	VERB	_	Mood=Cnd|VerbForm=Conv	11	advcl	_	LTranslit=tu|Translit=thuphlangba
+6	थुफ्लांबा	थु	VERB	_	Mood=Cnd|VerbForm=Conv	11	advcl	_	LTranslit=tu|Translit=thuphlangba
 7	बियो	बि	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	LTranslit=bi|Translit=biyw
 8	जोंनि	जों	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	9	nmod	_	LTranslit=jwng|Translit=jwngni
 9	सिस्टेमावबो	सिस्टेम	NOUN	_	Case=Loc|Clitic=Bw	10	obl	_	LTranslit=system|Translit=sistemawbw
@@ -18301,7 +18301,7 @@
 16	आरो	आरो	CCONJ	_	_	17	cc	_	LTranslit=arw|Translit=arw
 17	हगारनायाव	हगार	VERB	_	Case=Loc|VerbForm=Vnoun	15	conj	_	LTranslit=hogar|Translit=hgarnayaw
 18	बांसिन	बांसिन	ADJ	_	_	19	amod	_	LTranslit=bangsin|Translit=bangsin
-19	सम	सम	NOUN	_	_	20	nsubj:pass	_	LTranslit=som|Translit=som
+19	सम	सम	NOUN	_	_	20	obj	_	LTranslit=som|Translit=som
 20	खाथायनाय	खाथाय	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=katai|Translit=katainai
 21	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	20	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 22	,	,	PUNCT	_	_	33	punct	_	Translit=,
@@ -18388,26 +18388,26 @@
 # source = web
 1	नोंथांमोनहा	नों	PRON	_	Case=Nom|Number=Plur|Person=2|Polite=Elev|PronType=Prs	5	nsubj	_	LTranslit=nwng|Translit=nwngthangmwnha
 2	नोंथांमोननि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	4	nmod	_	LTranslit=nwng|Translit=nnwwnngtangmwnni
-3	रेजेंगा	रेजेंगा	NOUN	_	_	4	obj	_	Translit=rejengga
-4	जानायखौ	जा	VERB	_	Case=Acc|VerbForm=Vnoun	5	obj	_	LTranslit=ja|Translit=janaikou
+3	रेजेंगा	रेजेंगा	NOUN	_	_	4	compound	_	Translit=rejengga
+4	जानायखौ	जानाय	NOUN	_	Case=Acc	5	obj	_	LTranslit=janai|Translit=janaikou
 5	आर्जिखांबाय	आरजि	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=arji|SpaceAfter=No|Translit=arjikhangbay
 6	,	,	PUNCT	_	_	8	punct	_	Translit=,
 7	बृटिश	बृटिश	ADJ	_	_	8	amod	_	Translit=british
 8	रौनियाफोर	रौनिया	NOUN	_	Number=Plur	5	vocative	_	LTranslit=rounia|SpaceAfter=No|Translit=rouniapwr
 9	,	,	PUNCT	_	_	8	punct	_	Translit=,
-10	नोंथांमोन्नि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	12	nmod	_	LTranslit=nwng|Translit=nwngthangmwnni
+10	नोंथांमोन्नि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	11	nmod	_	LTranslit=nwng|Translit=nwngthangmwnni
 11	मुसुगुरनि	मुसुगुर	NOUN	_	Case=Gen	12	nmod	_	LTranslit=musugur|Translit=musugurni
 12	गोलोमदैजों	गोलोमदै	NOUN	_	Case=Ins	5	obl	_	LTranslit=gwlwmdwi|SpaceAfter=No|Translit=gwlwmdwijwng
 13	,	,	PUNCT	_	_	17	punct	_	Translit=,
-14	नोंथांमोन्नि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	16	nmod	_	LTranslit=nwng|Translit=nwngthangmwnni
+14	नोंथांमोन्नि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	15	nmod	_	LTranslit=nwng|Translit=nwngthangmwnni
 15	मोदोमनि	मोदोम	NOUN	_	Case=Gen	16	nmod	_	LTranslit=mwdwm|Translit=mwdwmni
 16	थैजों	थै	NOUN	_	Case=Ins	17	obl	_	LTranslit=twi|Translit=thwijwng
 17	नङा	नं	VERB	_	Mood=Ind|Polarity=Neg|VerbForm=Fin	5	parataxis	_	LTranslit=nong|SpaceAfter=No|Translit=nonga
 18	,	,	PUNCT	_	_	23	punct	_	Translit=,
 19	बिनिखायनो	बिनिखाय	ADV	_	Clitic=Nw	23	advmod	_	LTranslit=binikai|Translit=binikhaynw
-20	नोंथांमोन्नि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	23	nmod	_	LTranslit=nwng|Translit=nwngthangmwnni
-21	रेजेंगा	रेजेंगा	NOUN	_	_	22	obj	_	Translit=rejengga
-22	जानायखौ	जा	VERB	_	Case=Acc|VerbForm=Vnoun	23	obj	_	LTranslit=ja|Translit=janaikou
+20	नोंथांमोन्नि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	22	nmod	_	LTranslit=nwng|Translit=nwngthangmwnni
+21	रेजेंगा	रेजेंगा	NOUN	_	_	22	compound	_	Translit=rejengga
+22	जानायखौ	जानाय	NOUN	_	Case=Acc	23	obj	_	LTranslit=janai|Translit=janaikou
 23	रंजा	रंजा	VERB	_	Mood=Imp|VerbForm=Fin	5	parataxis	_	LTranslit=rongja|SpaceAfter=No|Translit=rongja
 24	,	,	PUNCT	_	_	26	punct	_	Translit=,
 25	नोंथांमोन्नि	नों	PRON	_	Case=Gen|Number=Plur|Person=2|Polite=Elev|PronType=Prs	26	nmod	_	LTranslit=nwng|Translit=nwngthangmwnni
@@ -18626,7 +18626,7 @@
 18	1937	1937	NUM	_	_	11	appos	_	SpaceAfter=No|Translit=1937
 19	)	)	PUNCT	_	_	18	punct	_	Translit=)
 20	जों	जों	ADP	_	_	11	case	_	LTranslit=jwng|Translit=jwng
-21	गाव	गाव	PRON	_	Case=Nom|Number=Sing|PronType=Prs|Reflex=Yes	22	nmod	_	LTranslit=gao|Translit=gao
+21	गाव	गाव	PRON	_	Case=Nom|Number=Sing|PronType=Prs|Reflex=Yes	23	obl	_	LTranslit=gao|Translit=gao
 22	हारसिङैनो	हारसिङै	ADV	_	Clitic=Nw	23	advmod	_	LTranslit=harsingwi|Translit=harsingwinw
 23	फैयो	फै	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=pwi|SpaceAfter=No|Translit=phwiyw
 24	,	,	PUNCT	_	_	30	punct	_	Translit=,
@@ -18658,7 +18658,7 @@
 12	महरफोरनि	महर	NOUN	_	Case=Gen|Number=Plur	15	nmod	_	LTranslit=mohor|Translit=mohorfwrni
 13	मोनसे	मोनसे	NUM	_	_	15	nummod	_	LTranslit=mwnse|Translit=mwnse
 14	नेमखान्थियारि	नेमखान्थियारि	ADJ	_	_	15	amod	_	LTranslit=nemkantiari|NewLemma=Yes|Translit=nemkhanthiyari
-15	फालिनाय	फालि	VERB	_	VerbForm=Vnoun	4	ccomp	_	LTranslit=pali|SpaceAfter=No|Translit=palinai
+15	फालिनाय	फालिनाय	NOUN	_	_	4	ccomp	_	LTranslit=palinai|SpaceAfter=No|Translit=palinai
 16	।	।	PUNCT	_	_	4	punct	_	Translit=।
 
 # sent_id = gen-0133
@@ -18683,7 +18683,7 @@
 14	बोसोरसिम	बोसोर	NOUN	_	Case=Ter	15	obl	_	LTranslit=bwswr|Translit=bwswrsim
 15	सोलिनाय	सोलि	VERB	_	VerbForm=Part	17	acl	_	LTranslit=swli|Translit=swlinai
 16	मोनसे	मोनसे	NUM	_	_	17	nummod	_	LTranslit=mwnse|Translit=mwnse
-17	थादʼनायजों	थाद	VERB	_	Case=Ins|VerbForm=Vnoun	18	obl	_	LTranslit=tado|Translit=thadonayjwng
+17	थादʼनायजों	थादʼनाय	NOUN	_	Case=Ins	18	obl	_	LTranslit=tadonai|Translit=thadonayjwng
 18	उनसंजादोंमोन	उनसं	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	9	acl:relcl	_	LTranslit=unsong|SpaceAfter=No|Translit=unsongjadwngmwn
 19	।	।	PUNCT	_	_	10	punct	_	Translit=।
 
@@ -18779,8 +18779,8 @@
 # text_en = The two sister languages are spoken in six northern states and understood by over 500 million people on the Indian sub-continent alone reason enough for Hindi and Urdu to be chosen above the fourteen official Indian languages to become the languages of Indian Popular cinema when sound came to the Indian Silver screen in 1931.
 # domain = entertainment
 # source = web
-1	बे	बे	DET	_	PronType=Dem	9	det	_	LTranslit=be|Translit=be
-2	मोन्नै	मोननै	NUM	_	_	3	nummod	_	LTranslit=mwnnwi|Translit=mwnnwi
+1	बे	बे	DET	_	PronType=Dem	4	det	_	LTranslit=be|Translit=be
+2	मोन्नै	मोननै	NUM	_	_	4	nummod	_	LTranslit=mwnnwi|Translit=mwnnwi
 3	बिबʼ-बिनानाव	बिबʼ-बिनानाव	NOUN	_	_	4	compound	_	Translit=bibo-binanaw
 4	रावफोरखौ	राव	NOUN	_	Case=Acc|Number=Plur	9	obj	_	LTranslit=rao|Translit=rraofwrkou
 5	मोन	मोन	NOUN	_	_	8	clf	_	LTranslit=mwn|Translit=mwn
@@ -18977,7 +18977,7 @@
 14	थाखाय	थाखाय	ADP	_	_	13	case	_	LTranslit=takai|Translit=takai
 15	भारतारि	भारतारी	ADJ	_	_	16	amod	_	LTranslit=barotari|NewLemma=Yes|Translit=bhartari
 16	सावथुनफोरखौ	सावथुन	NOUN	_	Case=Acc|Number=Plur	19	obj	_	LTranslit=saotun|Translit=ssaootthhunfwrkou
-17	बांद्राय	बांद्राय	ADV	_	_	19	advmod	_	Translit=bangdray
+17	बांद्राय	बांद्राय	ADV	_	_	18	advmod	_	Translit=bangdray
 18	गोलाव	गोलाव	ADJ	_	_	19	xcomp	_	LTranslit=gwlao|Translit=gwlao
 19	खालामो	खालाम	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	LTranslit=kalam|SpaceAfter=No|Translit=khalamw
 20	।	।	PUNCT	_	_	7	punct	_	Translit=।
@@ -18998,7 +18998,7 @@
 8	फसंथाना	फसंथान	NOUN	_	Case=Nom	14	nsubj	_	LTranslit=posongtan|Translit=phsongthana
 9	नेमखान्थि	नेमखान्थि	NOUN	_	_	14	obl	_	LTranslit=nemkanti|Translit=nemkanti
 10	बायदियै	बादियै	ADP	_	_	9	case	_	LTranslit=badiywi|Translit=baidiywi
-11	फोरोंनायनि	फोरों	VERB	_	Case=Gen|VerbForm=Vnoun	12	nmod	_	LTranslit=pwrwng|Translit=phwrwngnayni
+11	फोरोंनायनि	फोरोंनाय	NOUN	_	Case=Gen	12	nmod	_	LTranslit=pwrwngnai|Translit=phwrwngnayni
 12	सोलोंफारिखौ	सोलोंफारि	NOUN	_	Case=Acc	14	obj	_	Translit=swlwngpharikhou
 13	दावगा	दावगा	VERB	_	_	14	compound	_	LTranslit=daoga|Translit=daoga
 14	होयो	हो	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=hw|SpaceAfter=No|Translit=hww
@@ -19144,16 +19144,16 @@
 13	थाखोनि	थाखो	NOUN	_	Case=Gen	14	nmod	_	LTranslit=takw|Translit=takwni
 14	सुबुंफोरा	सुबुं	NOUN	_	Case=Nom|Number=Plur	26	nsubj	_	LTranslit=subung|Translit=subungphwra
 15	बेफोरखौ	बे	PRON	_	Case=Acc|Number=Plur|PronType=Dem	26	obj	_	LTranslit=be|Translit=befwrkou
-16	पपुलिस्ट	पपुलिस्ट	ADJ	_	_	19	amod	_	SpaceAfter=No|Translit=ppulist
-17	,	,	PUNCT	_	_	16	punct	_	Translit=,
+16	पपुलिस्ट	पपुलिस्ट	ADJ	_	_	26	obl	_	SpaceAfter=No|Translit=ppulist
+17	,	,	PUNCT	_	_	19	punct	_	Translit=,
 18	गाज्रि	गाज्रि	ADJ	_	_	19	amod	_	LTranslit=gajri|Translit=gajri
-19	आखुनि	आखु	NOUN	_	Case=Gen	24	nmod	_	LTranslit=aku|Translit=akuni
+19	आखुनि	आखु	NOUN	_	Case=Gen	16	conj	_	LTranslit=aku|Translit=akuni
 20	आरो	आरो	CCONJ	_	_	24	cc	_	LTranslit=arw|Translit=arw
 21	मोनसे	मोनसे	NUM	_	_	24	nummod	_	LTranslit=mwnse|Translit=mwnse
-22	गाज्रि	गाज्रि	ADJ	_	_	24	amod	_	LTranslit=gajri|Translit=gajri
+22	गाज्रि	गाज्रि	ADJ	_	_	23	xcomp	_	LTranslit=gajri|Translit=gajri
 23	खालामग्रा	खालामग्रा	ADJ	_	_	24	amod	_	LTranslit=kalamgra|Translit=kalamgra
-24	गोहोम	गोहोम	NOUN	_	_	26	obl	_	LTranslit=gwhwm|Translit=gwhwm
-25	महरै	महरै	ADP	_	_	24	case	_	Translit=mhrwi
+24	गोहोम	गोहोम	NOUN	_	_	16	conj	_	LTranslit=gwhwm|Translit=gwhwm
+25	महरै	महरै	ADP	_	_	16	case	_	Translit=mhrwi
 26	नायदोंमोन	नाय	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	10	parataxis	_	LTranslit=nai|SpaceAfter=No|Translit=naydwngmwn
 27	।	।	PUNCT	_	_	10	punct	_	Translit=।
 
@@ -19218,7 +19218,7 @@
 1	बे	बे	PRON	_	PronType=Dem	26	obl	_	LTranslit=be|Translit=be
 2	बायदिनो	बायदि	ADP	_	Clitic=Nw	1	case	_	LTranslit=baidi|Translit=baidinw
 3	जोंनि	जों	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	4	nmod	_	LTranslit=jwng|Translit=jwngni
-4	फʼकासा	फʼकासा	NOUN	_	Case=Nom	26	nsubj	_	Translit=phokasa
+4	फʼकासा	फʼकास	NOUN	_	Case=Nom	26	nsubj	_	Translit=phokasa
 5	समाजारि-रांखान्थियारि	समाजारि-रांखान्थियारि	ADJ	_	_	8	amod	_	Translit=smajari-rangkhanthiyari
 6	एबा	एबा	CCONJ	_	_	7	cc	_	LTranslit=eba|Translit=eba
 7	राजखान्थिनि	राजखान्थि	NOUN	_	Case=Gen	5	conj	_	LTranslit=rajkanti|Translit=rajkantini
@@ -19235,7 +19235,7 @@
 18	(	(	PUNCT	_	_	22	punct	_	SpaceAfter=No|Translit=(
 19	खʼसाब	खसाब	NOUN	_	_	22	nmod	_	LTranslit=kosab|Translit=khosab
 20	आरो	आरो	CCONJ	_	_	21	cc	_	LTranslit=arw|Translit=arw
-21	साजायनायनि	साजाय	VERB	_	Case=Gen|VerbForm=Vnoun	19	conj	_	LTranslit=sajai|Translit=sajainaini
+21	साजायनायनि	साजायनाय	NOUN	_	Case=Gen	19	conj	_	LTranslit=sajainai|Translit=sajainaini
 22	बेलायाव	बेला	NOUN	_	Case=Loc	24	obl	_	LTranslit=bela|SpaceAfter=No|Translit=belayao
 23	)	)	PUNCT	_	_	22	punct	_	Translit=)
 24	नायनो	नाय	VERB	_	VerbForm=Inf	25	xcomp	_	LTranslit=nai|Translit=nynw
@@ -19357,7 +19357,7 @@
 5	इउनिटफोरनो	इउनिट	NOUN	_	Case=Dat|Number=Plur	13	obl	_	LTranslit=unit|Translit=unitfwrnw
 6	मोनसे	मोनसे	NUM	_	_	8	nummod	_	LTranslit=mwnse|Translit=mwnse
 7	थि	थि	ADJ	_	_	8	amod	_	LTranslit=ti|Translit=ti
-8	नेरसोन	नेर्सोन	NOUN	_	_	13	nsubj:pass	_	LTranslit=nerswn|SpaceAfter=No|Translit=nerswn
+8	नेरसोन	नेर्सोन	NOUN	_	_	13	obj	_	LTranslit=nerswn|SpaceAfter=No|Translit=nerswn
 9	,	,	PUNCT	_	_	10	punct	_	Translit=,
 10	गाब	गाब	NOUN	_	_	8	conj	_	LTranslit=gab|Translit=gab
 11	आरो	आरो	CCONJ	_	_	12	cc	_	LTranslit=arw|Translit=arw
@@ -19608,7 +19608,7 @@
 # source = web
 1	फारसेथिं	फारसे	NOUN	_	Case=Lat	12	obl	_	LTranslit=parse|Translit=pharsething
 2	गोबाब	गोबाब	ADJ	_	_	3	xcomp	_	LTranslit=gwbab|Translit=gwbab
-3	जानाया	जा	VERB	_	Case=Nom|VerbForm=Vnoun	12	obl	_	LTranslit=ja|Translit=janaya
+3	जानाया	जा	VERB	_	Case=Nom|VerbForm=Vnoun	12	csubj	_	LTranslit=ja|Translit=janaya
 4	गुबैयै	गुबैयै	ADV	_	_	12	advmod	_	Translit=gubwiwi
 5	बोरिमायारि	बोरिमायारि	ADJ	_	_	6	amod	_	LTranslit=bwrimaari|NewLemma=Yes|Translit=bwrimayari
 6	जायगा	जायगा	NOUN	_	_	12	obl	_	LTranslit=jaiga|Translit=jaiga
@@ -19715,7 +19715,7 @@
 # domain = geography
 # source = web
 1	दैनि	दै	NOUN	_	Case=Gen	2	nmod	_	LTranslit=dwi|Translit=dwini
-2	गुनखौ	गुन	NOUN	_	Case=Acc	4	obj	_	LTranslit=gun|Translit=gunkou
+2	गुनखौ	गुन	NOUN	_	Case=Acc	4	obl	_	LTranslit=gun|Translit=gunkou
 3	गोहोम	गोहोम	NOUN	_	_	4	compound:lvc	_	LTranslit=gwhwm|Translit=gwhwm
 4	खोख्लैग्रा	खोख्लैग्रा	ADJ	_	_	6	amod	_	LTranslit=kwklwigra|Translit=kwklwigra
 5	गाहाय	गाहाय	ADJ	_	_	6	amod	_	LTranslit=gahai|Translit=gahai
@@ -19733,7 +19733,7 @@
 17	मुवा	मुवा	NOUN	_	_	8	conj	_	LTranslit=mua|SpaceAfter=No|Translit=mua
 18	,	,	PUNCT	_	_	20	punct	_	Translit=,
 19	बिदुङारि	बिदुङारि	ADJ	_	_	20	amod	_	LTranslit=bidungari|NewLemma=Yes|Translit=bidungari
-20	हगारनाय	हगार	VERB	_	VerbForm=Vnoun	8	conj	_	LTranslit=hogar|SpaceAfter=No|Translit=hogarnai
+20	हगारनाय	हगारनाय	NOUN	_	_	8	conj	_	LTranslit=hogarnai|SpaceAfter=No|Translit=hogarnai
 21	,	,	PUNCT	_	_	26	punct	_	Translit=,
 22	दैयाव	दै	NOUN	_	Case=Loc	23	obl	_	LTranslit=dwi|Translit=dwiao
 23	रजʼग्रा	रजʼग्रा	ADJ	_	_	26	amod	_	LTranslit=rojogra|Translit=rojogra
@@ -19918,7 +19918,7 @@
 4	सम्पदनि	सम्पद	NOUN	_	Case=Gen	5	nmod	_	Translit=smpdni
 5	सायाव	सा	NOUN	_	Case=Loc	7	nmod	_	LTranslit=sa|Translit=sayao
 6	आबुं	आबुं	ADJ	_	_	7	amod	_	LTranslit=abung|Translit=abung
-7	खारिथि	खारिथि	NOUN	_	_	13	nsubj	_	LTranslit=kariti|Translit=kariti
+7	खारिथि	खारिथि	NOUN	_	_	13	obj	_	LTranslit=kariti|Translit=kariti
 8	आरो	आरो	CCONJ	_	_	10	cc	_	LTranslit=arw|Translit=arw
 9	बेफोरनि	बे	PRON	_	Case=Gen|Number=Plur|PronType=Dem	10	nmod	_	LTranslit=be|Translit=bepwrni
 10	गोहोथि/लोरबांथि/हाथिखौ	गोहोथि/लोरबांथि/हाथि	NOUN	_	Case=Acc	7	conj	_	Translit=gwhwthi/lwrbangthi/hathikhou
@@ -20230,7 +20230,7 @@
 11	सासेखौ	सासे	PRON	_	Case=Acc|PronType=Ind	13	obj	_	LTranslit=sase|Translit=sasekou
 12	मदद	मदद	NOUN	_	_	13	compound:lvc	_	LTranslit=modod|Translit=modod
 13	होनो	हो	VERB	_	VerbForm=Inf	8	conj	_	LTranslit=hw|Translit=hwnw
-14	थाखाय	थाखाय	ADP	_	_	13	mark	_	LTranslit=takai|Translit=takai
+14	थाखाय	थाखाय	ADP	_	_	8	mark	_	LTranslit=takai|Translit=takai
 15	साखाफारा	साखाफारा	ADJ	_	_	16	xcomp	_	LTranslit=sakapara|Translit=sakapara
 16	जानांगौ	जा	VERB	_	Mood=Cnd,Nec|VerbForm=Fin	0	root	_	LTranslit=ja|Translit=janangou
 17	आरो	आरो	CCONJ	_	_	26	cc	_	LTranslit=arw|Translit=arw
@@ -20283,7 +20283,7 @@
 7	दैदेनजानाय	दैदेन	VERB	_	VerbForm=Vnoun|Voice=Pass	0	root	_	LTranslit=dwiden|Translit=dwidenjanay
 8	आरो	आरो	CCONJ	_	_	10	cc	_	LTranslit=arw|Translit=arw
 9	आफगानिस्ताननि	आफगानिस्तान	PROPN	_	Case=Gen	10	nmod	_	LTranslit=afghanistan|Translit=aafghanistanni
-10	सुबुंफोरजों	सुबुं	NOUN	_	Case=Ins|Number=Plur	7	obl	_	LTranslit=subung|SpaceAfter=No|Translit=subungphwrjwng
+10	सुबुंफोरजों	सुबुं	NOUN	_	Case=Ins|Number=Plur	3	conj	_	LTranslit=subung|SpaceAfter=No|Translit=subungphwrjwng
 11	;	;	PUNCT	_	_	17	punct	_	Translit=;
 12	हाबाफारिफोरा	हाबाफारि	NOUN	_	Case=Nom|Number=Plur	17	nsubj:pass	_	LTranslit=habapari|Translit=habaphariphwra
 13	आफगान	आफगान	PROPN	_	_	14	compound	_	LTranslit=afghan|Translit=afghan
@@ -20530,7 +20530,7 @@
 13	लेङाइ	लेङाइ	NOUN	_	_	14	compound	_	LTranslit=lengai|Translit=lengai
 14	हादोदगिरि	हादोरगिरि	NOUN	_	Typo=Yes	16	compound	_	LTranslit=hadwrgiri|Translit=hadwdgiri
 15	मुश्री	मुस्रि	NOUN	_	_	16	compound	_	LTranslit=musri|Translit=mushri
-16	एम	एम	PROPN	_	Abbr=Yes	34	nsubj	_	LTranslit=em|SpaceAfter=No|Translit=em
+16	एम	एम	PROPN	_	Abbr=Yes	34	nmod	_	LTranslit=em|SpaceAfter=No|Translit=em
 17	.	.	PUNCT	_	_	16	punct	_	Translit=.
 18	भेंकाया	भेंकाया	PROPN	_	_	16	flat	_	Translit=bhengkaya
 19	नाइडु	नाइडु	PROPN	_	_	16	flat	_	SpaceAfter=No|Translit=naïdu
@@ -20596,7 +20596,7 @@
 13	जाय	जाय	PRON	_	PronType=Rel	17	nsubj	_	LTranslit=jai|Translit=jai
 14	जोंनि	जों	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	16	nmod	_	LTranslit=jwng|Translit=jwngni
 15	दावगालु	दावगालु	ADJ	_	_	16	amod	_	Translit=dawgalu
-16	नाजानायफोराव	नाजा	VERB	_	Case=Loc|Number=Plur|VerbForm=Vnoun	17	obl	_	LTranslit=naja|Translit=najanayphwraw
+16	नाजानायफोराव	नाजानाय	NOUN	_	Case=Loc|Number=Plur	17	obl	_	LTranslit=najanai|Translit=najanayphwraw
 17	थायो	था	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	LTranslit=ta|SpaceAfter=No|Translit=thayw
 18	,	,	PUNCT	_	_	27	punct	_	Translit=,
 19	जरʼखायै	जरʼखायै	ADV	_	_	27	advmod	_	Translit=jrokhaywi
@@ -20841,7 +20841,7 @@
 # source = web
 1	बे	बे	DET	_	PronType=Dem	3	det	_	LTranslit=be|Translit=be
 2	आयुश	आयुश	NOUN	_	Abbr=Yes	3	compound	_	Translit=ayush
-3	सिबिनायफोरनि	सिबि	VERB	_	Case=Gen|Number=Plur|VerbForm=Vnoun	9	obl	_	LTranslit=sibi|Translit=sibinyfwrni
+3	सिबिनायफोरनि	सिबिनाय	NOUN	_	Case=Gen|Number=Plur	9	obl	_	LTranslit=sibinai|Translit=sibinyfwrni
 4	थाखाय	थाखाय	ADP	_	_	3	case	_	LTranslit=takai|Translit=takai
 5	मोनसे	मोनसे	NUM	_	_	8	nummod	_	LTranslit=mwnse|Translit=mwnse
 6	गोबांसिन	गोबां	ADJ	_	Degree=Cmp	8	amod	_	LTranslit=gwbang|Translit=gwbangsin
@@ -20859,7 +20859,7 @@
 # domain = health
 # source = web
 1	मोनसे	मोनसे	NUM	_	_	2	nummod	_	LTranslit=mwnse|Translit=mwnse
-2	फरायसंनाया	फरायसं	VERB	_	Case=Nom|VerbForm=Vnoun	4	nsubj	_	Translit=phraysongnaya
+2	फरायसंनाया	फराय	VERB	_	Case=Nom|VerbForm=Vnoun	4	nsubj	_	Translit=phraysongnaya
 3	दाखालाम	खालाम	VERB	_	Mood=Imp|Polarity=Neg|VerbForm=Fin	4	ccomp	_	LTranslit=kalam|Translit=dakalam
 4	बुंनायाव	बुं	VERB	_	Case=Loc|VerbForm=Vnoun	8	obl	_	LTranslit=bung|SpaceAfter=No|Translit=bungnayaw
 5	,	,	PUNCT	_	_	8	punct	_	Translit=,
@@ -20915,7 +20915,7 @@
 11	मिलियन	मिलियन	NUM	_	_	12	nummod	_	LTranslit=million|Translit=million
 12	सुबुंफोरा	सुबुं	NOUN	_	Case=Nom|Number=Plur	15	nsubj	_	LTranslit=subung|Translit=subungphwra
 13	आथिखालाव	आथिखालाव	ADV	_	_	15	advmod	_	LTranslit=atikalao|Translit=atikalao
-14	खोनानाय	खोना	VERB	_	VerbForm=Vnoun	15	obj	_	LTranslit=kwna|Translit=kwnanai
+14	खोनानाय	खोनानाय	NOUN	_	_	15	obj	_	LTranslit=kwnanai|Translit=kwnanai
 15	गोमानायनि	गोमा	VERB	_	Case=Gen|VerbForm=Vnoun	41	obl	_	LTranslit=gwma|Translit=gwmanaini
 16	अनगायैबो	अनगायै	ADP	_	Clitic=Bw	15	case	_	LTranslit=ongaywi|Translit=ongaywibw
 17	बैसो	बैसो	NOUN	_	_	18	xcomp	_	LTranslit=bwisw|Translit=bwisw
@@ -20939,7 +20939,7 @@
 35	गोबां	गोबां	ADJ	_	_	36	amod	_	LTranslit=gwbang|Translit=gwbang
 36	रिंसारथिनि	रिंसारथि	NOUN	_	Case=Gen	41	obl	_	LTranslit=ringsarti|Translit=rringsartini
 37	थाखाय	थाखाय	ADP	_	_	36	case	_	LTranslit=takai|Translit=takai
-38	खोनानाय	खोना	VERB	_	VerbForm=Vnoun	39	obj	_	LTranslit=kwna|Translit=kwnanai
+38	खोनानाय	खोनानाय	NOUN	_	_	39	obj	_	LTranslit=kwnanai|Translit=kwnanai
 39	गोमानायनि	गोमा	VERB	_	Case=Gen|VerbForm=Vnoun	40	nmod	_	LTranslit=gwma|Translit=gwmanaini
 40	लामायाव	लामा	NOUN	_	Case=Loc	41	obl	_	LTranslit=lama|Translit=lamayao
 41	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dong
@@ -21058,7 +21058,7 @@
 5	दै	दै	NOUN	_	_	3	conj	_	LTranslit=dwi|Translit=dwi
 6	थानाय	था	VERB	_	VerbForm=Vnoun	27	obj	_	LTranslit=ta|SpaceAfter=No|Translit=tanai
 7	,	,	PUNCT	_	_	8	punct	_	Translit=,
-8	मेंनाय	में	VERB	_	VerbForm=Vnoun	6	conj	_	LTranslit=meng|SpaceAfter=No|Translit=mengnai
+8	मेंनाय	मेंनाय	NOUN	_	_	6	conj	_	LTranslit=mengnai|SpaceAfter=No|Translit=mengnai
 9	,	,	PUNCT	_	_	15	punct	_	Translit=,
 10	दैलाव	दैलाव	ADJ	_	_	15	amod	_	LTranslit=dwilao|Translit=dwilao
 11	एबा	एबा	CCONJ	_	_	12	cc	_	LTranslit=eba|Translit=eba
@@ -21391,7 +21391,7 @@
 25	(	(	PUNCT	_	_	30	punct	_	SpaceAfter=No|Translit=(
 26	जयै	जʼयै	ADV	_	_	30	advmod	_	LTranslit=joywi|Translit=jywi
 27	गोरोन्थि	गोरोन्थि	ADJ	_	_	28	amod	_	LTranslit=gwrwnti|Translit=gwrwnti
-28	आखु	आखु	NOUN	_	_	29	obj	_	LTranslit=aku|Translit=aku
+28	आखु	आखु	NOUN	_	_	29	xcomp	_	LTranslit=aku|Translit=aku
 29	होन्ना	होन	VERB	_	VerbForm=Conv	30	advcl	_	LTranslit=hwn|Translit=hwnna
 30	बुंनाय	बुं	VERB	_	VerbForm=Vnoun	23	parataxis	_	LTranslit=bung|Translit=bungnai
 31	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	30	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
@@ -21588,12 +21588,12 @@
 # domain = industry
 # source = web
 1	गांसोआरि	गांसोआरि	ADJ	_	_	2	amod	_	LTranslit=gangswari|NewLemma=Yes|Translit=gangswari
-2	आबादफोरा	आबाद	NOUN	_	Case=Nom|Number=Plur	8	nsubj	_	LTranslit=abad|Translit=abadphwra
+2	आबादफोरा	आबाद	NOUN	_	Case=Nom|Number=Plur	8	obl	_	LTranslit=abad|Translit=abadphwra
 3	देरनायनि	देर	VERB	_	Case=Gen|VerbForm=Vnoun	5	nmod	_	LTranslit=der|Translit=dernaini
 4	गिबिसिन	गिबि	ADJ	_	Degree=Cmp	5	amod	_	LTranslit=gibi|Translit=gibisin
 5	समाव	सम	NOUN	_	Case=Loc	8	obl	_	LTranslit=som|Translit=somao
 6	गोबां	गोबां	ADJ	_	_	7	amod	_	LTranslit=gwbang|Translit=gwbang
-7	प्रʼटिन	प्रटिन	NOUN	_	_	8	obj	_	LTranslit=protein|Translit=protin
+7	प्रʼटिन	प्रटिन	NOUN	_	_	8	nsubj	_	LTranslit=protein|Translit=protin
 8	थायो	था	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=ta|Translit=thayw
 9	आरो	आरो	CCONJ	_	_	13	cc	_	LTranslit=arw|Translit=arw
 10	बेसोर	बे	PRON	_	Case=Nom|Number=Plur|PronType=Dem	13	nsubj	_	LTranslit=be|Translit=beswr
@@ -21621,7 +21621,7 @@
 # source = web
 1	आन्जाद	आन्जाद	NOUN	_	_	2	compound:lvc	_	LTranslit=anjad|Translit=anjad
 2	नायनाय	नाय	VERB	_	VerbForm=Part	3	acl	_	LTranslit=nai|Translit=nainai
-3	सानस्रफोरनि	सानस्रि	NOUN	_	Case=Gen|Number=Plur	6	nmod	_	LTranslit=sansri|Translit=sansrphwrni
+3	सानस्रफोरनि	सानस्रि	NOUN	_	Case=Gen|Number=Plur|Typo=Yes	6	nmod	_	LTranslit=sansri|Translit=sansrphwrni
 4	थाखाय	थाखाय	ADP	_	_	3	case	_	LTranslit=takai|Translit=takai
 5	गोख्रों	गोख्रों	ADJ	_	_	6	amod	_	LTranslit=gwkrwng|Translit=gwkrwng
 6	गोसो	गोसो	NOUN	_	_	7	obl	_	LTranslit=gwsw|Translit=gwsw
@@ -21736,7 +21736,7 @@
 2	आरो	आरो	CCONJ	_	_	6	cc	_	LTranslit=arw|Translit=arw
 3	निउक्लियार	निउक्लियार	ADJ	_	_	4	amod	_	LTranslit=nuclear|Translit=nuclear
 4	बिगियानआव	बिगियान	NOUN	_	Case=Loc	6	obl	_	LTranslit=vigyan|Translit=bigiyanaw
-5	गोजौसिन	गोजौ	ADJ	_	Degree=Cmp	6	xcomp	_	LTranslit=gwjou|Translit=gwjousin
+5	गोजौसिन	गोजौ	ADJ	_	Degree=Cmp	6	amod	_	LTranslit=gwjou|Translit=gwjousin
 6	बिजिरसंनाय	बिजिरसं	VERB	_	VerbForm=Vnoun	1	conj	_	Translit=bijirsongnay
 7	बांबाय	बां	VERB	_	Aspect=Perf	9	acl	_	LTranslit=bang|Translit=bangbai
 8	थानाय	था	AUX	_	VerbForm=Part	7	aux	_	LTranslit=ta|Translit=tanai
@@ -21752,11 +21752,11 @@
 18	गुबुन	गुबुन	ADJ	_	_	20	amod	_	LTranslit=gubun|Translit=gubun
 19	मोनसे	मोनसे	NUM	_	_	20	nummod	_	LTranslit=mwnse|Translit=mwnse
 20	रिएक्टरनि	रियेक्टर	NOUN	_	Case=Gen	21	nmod	_	LTranslit=reactor|Translit=riektrni
-21	नांगौथिखौ	नांगौथि	NOUN	_	Case=Acc	22	obj	_	LTranslit=nangouti|Translit=nngghhgoutikou
-22	थांखांनाय	थां	VERB	_	VerbForm=Part	26	acl	_	LTranslit=tang|Translit=tangkangnai
+21	नांगौथिखौ	नांगौथि	NOUN	_	Case=Acc	27	obj	_	LTranslit=nangouti|Translit=nngghhgoutikou
+22	थांखांनाय	थां	VERB	_	VerbForm=Part	25	acl	_	LTranslit=tang|Translit=tangkangnai
 23	1970	1970	NUM	_	_	24	nummod	_	Translit=1970
 24	जिथाइनि	जिथाइ	NOUN	_	Case=Gen	25	nmod	_	Translit=jithaïni
-25	बोसोरफोरावनो	बोसोर	NOUN	_	Case=Loc|Clitic=Nw|Number=Plur	22	obl	_	LTranslit=bwswr|Translit=bwswrphwrawnw
+25	बोसोरफोरावनो	बोसोर	NOUN	_	Case=Loc|Clitic=Nw|Number=Plur	27	obl	_	LTranslit=bwswr|Translit=bwswrphwrawnw
 26	मोनदांथि	मोनदांथि	NOUN	_	_	27	compound:lvc	_	LTranslit=mwndangti|Translit=mwndangti
 27	मोनदोंमोन	मोन	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=mwn|SpaceAfter=No|Translit=mwndwngmwn
 28	,	,	PUNCT	_	_	38	punct	_	Translit=,
@@ -21884,7 +21884,7 @@
 9	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	8	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 10	,	,	PUNCT	_	_	8	punct	_	Translit=,
 11	स्ट्रʼन्टियाम-एक्टिनाइड-लेन्थानाइड	स्ट्रʼन्टियाम-एक्टिनाइड-लेन्थानाइड	NOUN	_	_	14	obj	_	Translit=strontiyam-ektinaïd-lenthanaïd
-12	जथाइ	जथाइ	ADJ	_	_	13	amod	_	LTranslit=jotai|Translit=jotai
+12	जथाइ	जथाइ	ADJ	_	_	14	amod	_	LTranslit=jotai|Translit=jotai
 13	आलादा	आलादा	ADJ	_	_	14	xcomp	_	LTranslit=alada|Translit=alada
 14	खालामनायखौ	खालाम	VERB	_	Case=Acc|VerbForm=Vnoun	19	obj	_	LTranslit=kalam|Translit=kalamnykou
 15	एच.एल.एल.दब्लिउ.निफ्राय	एच.एल.एल.दब्लिउ.	NOUN	_	Abbr=Yes|Case=Abl	19	obl	_	Translit=es.el.el.dbliu.niphray
@@ -21903,7 +21903,7 @@
 # source = web
 1	माइक्रʼवेब	माइक्रʼवेब	NOUN	_	_	4	compound	_	Translit=maïkroweb
 2	रिमʼट	रिमट	ADJ	_	_	4	amod	_	Translit=rimot
-3	सेनसिनं	सेनसिनं	NOUN	_	_	4	compound	_	Translit=sensinong
+3	सेनसिनं	सेनसिं	NOUN	_	Typo=Yes	4	compound	_	Translit=sensinong
 4	आदबफोरा	आदब	NOUN	_	Case=Nom|Number=Plur	10	obl	_	LTranslit=adob|Translit=adbphwra
 5	गासैबो	गासै	DET	_	Clitic=Bw|PronType=Tot	6	det	_	LTranslit=gaswi|Translit=gaswibw
 6	बोथोराव	बोथोर	NOUN	_	Case=Loc	10	obl	_	LTranslit=bwtwr|Translit=bwtwrao
@@ -22184,7 +22184,7 @@
 25	बिरोंदामिनफोर	बिरोंदामिन	NOUN	_	Number=Plur	45	obj	_	LTranslit=birwngdamin|SpaceAfter=No|Translit=bhhiirrwwngdaminfwr
 26	,	,	PUNCT	_	_	34	punct	_	Translit=,
 27	जेरै	जेरै	ADV	_	_	34	advmod	_	LTranslit=jerwi|Translit=jerwi
-28	गोबां	गोबां	ADJ	_	_	29	amod	_	LTranslit=gwbang|Translit=gwbang
+28	गोबां	गोबां	ADV	_	_	29	advmod	_	LTranslit=gwbang|Translit=gwbang
 29	जाग्रा	जाग्रा	ADJ	_	_	34	amod	_	LTranslit=jagra|SpaceAfter=No|Translit=jagra
 30	,	,	PUNCT	_	_	31	punct	_	Translit=,
 31	गोहो-होग्रा	गोहो-होग्रा	ADJ	_	_	29	conj	_	SpaceAfter=No|Translit=gwhw-hwgra
@@ -22258,8 +22258,8 @@
 7	आरो	आरो	CCONJ	_	_	8	cc	_	LTranslit=arw|Translit=arw
 8	जोरथाइखौ	जोरथाइ	NOUN	_	Case=Acc	6	conj	_	Translit=jwrthaïkhou
 9	आनजाद	आन्जाद	NOUN	_	_	10	compound:lvc	_	LTranslit=anjad|Translit=anjad
-10	खालामनाया	खालाम	VERB	_	Case=Nom|VerbForm=Vnoun	12	csubj	_	LTranslit=kalam|Translit=khalamnaya
-11	गोनांथि	गोनांथि	NOUN	_	_	12	xcomp	_	LTranslit=gwnangti|Translit=gwnangti
+10	खालामनाया	खालाम	VERB	_	Case=Nom|VerbForm=Vnoun	12	obl	_	LTranslit=kalam|Translit=khalamnaya
+11	गोनांथि	गोनांथि	NOUN	_	_	12	nsubj	_	LTranslit=gwnangti|Translit=gwnangti
 12	दङ	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dongo
 13	।	।	PUNCT	_	_	12	punct	_	Translit=।
 
@@ -22270,7 +22270,7 @@
 # domain = industry
 # source = web
 1	भारत	भारत	PROPN	_	_	2	compound	_	LTranslit=bharat|Translit=bhart
-2	सोरखार	सरकार	NOUN	_	_	8	nsubj	_	LTranslit=sarkar|Translit=swrkhar
+2	सोरखार	सरकार	NOUN	_	_	8	nmod	_	LTranslit=sarkar|Translit=swrkhar
 3	आरो	आरो	CCONJ	_	_	5	cc	_	LTranslit=arw|Translit=arw
 4	गुबुन	गुबुन	ADJ	_	_	5	amod	_	LTranslit=gubun|Translit=gubun
 5	बाहागोगिरिफोरनि	बाहागोगिरि	NOUN	_	Case=Gen|Number=Plur	2	conj	_	LTranslit=bahagwgiri|Translit=bhhahaagwgirifwrni
@@ -22310,9 +22310,9 @@
 # text_en = The credit requisition contains information on the desired products, details of possible vendors, delivery instructions, accounting details, contact information, etc.
 # domain = industry
 # source = web
-1	बे	बे	DET	_	PronType=Dem	2	det	_	LTranslit=be|Translit=be
+1	बे	बे	DET	_	PronType=Dem	3	det	_	LTranslit=be|Translit=be
 2	क्रेडिटनि	क्रेदिट	NOUN	_	Case=Gen	3	nmod	_	LTranslit=credit|Translit=kreditni
-3	बिथोनलाइयाव	बिथोनलाइ	NOUN	_	Case=Loc	4	obl	_	LTranslit=bitwnlai|Translit=bhitwnlaiao
+3	बिथोनलाइयाव	बिथोनलाइ	NOUN	_	Case=Loc	20	obl	_	LTranslit=bitwnlai|Translit=bhitwnlaiao
 4	लुबैनाय	लुबै	VERB	_	VerbForm=Part	5	acl	_	LTranslit=lubwi|Translit=lubwinai
 5	दिहुनथाइ	दिहुनथाइ	NOUN	_	_	20	nsubj	_	LTranslit=dihuntai|SpaceAfter=No|Translit=dihuntai
 6	,	,	PUNCT	_	_	9	punct	_	Translit=,
@@ -22354,7 +22354,7 @@
 # domain = legal
 # source = web
 1	1978	1978	NUM	_	_	2	nummod	_	Translit=1978
-2	मायथाइनि	मायथाइ	NOUN	_	Case=Gen	3	nmod	_	LTranslit=maitai|Translit=maitaini
+2	मायथाइनि	मायथाइ	NOUN	_	Case=Gen	6	nmod	_	LTranslit=maitai|Translit=maitaini
 3	खुदिया	खुदिया	NOUN	_	_	4	compound	_	LTranslit=kudia|Translit=kudia
 4	जुलि	जुलि	NOUN	_	_	5	compound	_	LTranslit=juli|Translit=juli
 5	होबथानाय	होबथानाय	NOUN	_	_	6	compound	_	LTranslit=hwbtanai|Translit=hwbtanai
@@ -22362,7 +22362,7 @@
 7	हिनजावसाफोरनि	हिन्जावसा	NOUN	_	Case=Gen|Number=Plur	19	obl	_	LTranslit=hinjaosa|Translit=hinjawsaphwrni
 8	थाखाय	थाखाय	ADP	_	_	7	case	_	LTranslit=takai|Translit=takai
 9	जुलि	जुलि	NOUN	_	_	10	compound:lvc	_	LTranslit=juli|Translit=juli
-10	जानायनि	जा	VERB	_	Case=Gen|VerbForm=Vnoun	11	nmod	_	LTranslit=ja|Translit=janaini
+10	जानायनि	जा	VERB	_	Case=Gen|VerbForm=Vnoun	12	nmod	_	LTranslit=ja|Translit=janaini
 11	दारायारि	दारायारि	ADJ	_	_	12	amod	_	LTranslit=daraari|NewLemma=Yes|Translit=darayari
 12	बैसोखौ	बैसो	NOUN	_	Case=Acc	19	obj	_	LTranslit=bwisw|Translit=bwiswkou
 13	18	18	NUM	_	_	19	obl	_	Translit=18
@@ -22785,7 +22785,7 @@
 9	बायदियै	बायदियै	ADP	_	_	8	case	_	LTranslit=baidiywi|Translit=baidiywi
 10	सावरायजानाय	सावराय	VERB	_	VerbForm=Part|Voice=Pass	11	acl	_	LTranslit=saorai|Translit=sawrayjanay
 11	सुबुंनि	सुबुं	NOUN	_	Case=Gen	12	nmod	_	LTranslit=subung|Translit=subungni
-12	खथाया	खथा	NOUN	_	Case=Nom	15	nsubj	_	LTranslit=kota|Translit=khthaya
+12	खथाया	खथा	NOUN	_	Case=Nom	16	nsubj	_	LTranslit=kota|Translit=khthaya
 13	मोनसे	मोनसे	NUM	_	_	15	nummod	_	LTranslit=mwnse|Translit=mwnse
 14	स्लाम	स्लाम	NOUN	_	_	15	compound	_	LTranslit=slam|Translit=slam
 15	जायगायाव	जायगा	NOUN	_	Case=Loc	16	obl	_	LTranslit=jaiga|Translit=jaygayaw
@@ -22806,7 +22806,7 @@
 30	होबथानायखौ	होबथानाय	NOUN	_	Case=Acc	31	obj	_	LTranslit=hwbtanai|Translit=hhwwbhhttanaikou
 31	नायनानै	नाय	VERB	_	VerbForm=Conv	38	advcl	_	LTranslit=nai|Translit=naynanwi
 32	हारों	हारों	ADJ	_	_	33	amod	_	LTranslit=harwng|Translit=harwng
-33	बिगोमानि	बिगोमा	NOUN	_	Case=Gen	34	nmod	_	LTranslit=bigwma|Translit=bigwmani
+33	बिगोमानि	बिगोमा	NOUN	_	Case=Gen	35	nmod	_	LTranslit=bigwma|Translit=bigwmani
 34	लिरनाय	लिर	VERB	_	VerbForm=Part	35	acl	_	LTranslit=lir|Translit=lirnai
 35	गनायथि	गनायथि	NOUN	_	_	36	nsubj	_	LTranslit=gonaiti|Translit=gonaiti
 36	गैयालासे	गैया	VERB	_	Polarity=Neg|VerbForm=Conv	38	advcl	_	LTranslit=gwiya|Translit=gwiyalase
@@ -22886,7 +22886,7 @@
 # source = web
 1	आबुंथिनि	आबुंथि	NOUN	_	Case=Gen	2	nmod	_	LTranslit=abungti|Translit=abungtini
 2	सायाव	सा	NOUN	_	Case=Loc	3	nmod	_	LTranslit=sa|Translit=sayao
-3	सोंथि	सोंथि	NOUN	_	_	26	nsubj:pass	_	LTranslit=swngti|Translit=swngti
+3	सोंथि	सोंथि	NOUN	_	_	26	obj	_	LTranslit=swngti|Translit=swngti
 4	दि	दि	SCONJ	_	_	8	mark	_	LTranslit=di|Translit=di
 5	माबोरै	माबोरै	ADV	_	_	8	advmod	_	LTranslit=mabwrwi|Translit=mabwrwi
 6	थैनाय	थै	VERB	_	VerbForm=Part	7	acl	_	LTranslit=twi|Translit=twinai
@@ -23121,7 +23121,7 @@
 14	,	,	PUNCT	_	_	16	punct	_	Translit=,
 15	रोजायै	रोजायै	ADV	_	_	16	advmod	_	LTranslit=rwjaywi|Translit=rwjaywi
 16	बनाय	बʼ	VERB	_	VerbForm=Part	19	acl	_	LTranslit=bo|Translit=bnay
-17	कुशन	कुशन	NOUN	_	_	16	obj	_	Translit=kushn
+17	कुशन	कुशन	NOUN	_	_	19	compound	_	Translit=kushn
 18	सफा	सफा	NOUN	_	_	19	compound	_	LTranslit=sopa|Translit=sopa
 19	मासि	मासि	NOUN	_	_	20	nmod	_	LTranslit=masi|Translit=masi
 20	सायाव	सा	NOUN	_	Case=Loc	21	obl	_	LTranslit=sa|Translit=sayao
@@ -23509,7 +23509,7 @@
 9	दब्थायनो	दबथाय	VERB	_	VerbForm=Inf	10	xcomp	_	LTranslit=dobtai|Translit=dbthaynw
 10	हायै	हा	VERB	_	Polarity=Neg|VerbForm=Part	12	acl	_	LTranslit=ha|Translit=haywi
 11	गावखौ	गाव	PRON	_	Case=Acc|Number=Sing|PronType=Prs|Reflex=Yes	12	obj	_	LTranslit=gao|Translit=gaokou
-12	फोथायनाय	फोथायनाय	NOUN	_	_	16	nmod	_	LTranslit=pwtainai|Translit=pwtainai
+12	फोथायनाय	फोथाय	VERB	_	VerbForm=Vnoun	16	nmod	_	LTranslit=pwtai|Translit=pwtainai
 13	आरो	आरो	CCONJ	_	_	15	cc	_	LTranslit=arw|Translit=arw
 14	बावसोमनाय	बावसोम	VERB	_	VerbForm=Part	15	acl	_	LTranslit=bao|Translit=bawswmnay
 15	गोसोनि	गोसो	NOUN	_	Case=Gen	12	conj	_	LTranslit=gwsw|Translit=gwswni
@@ -23533,13 +23533,13 @@
 6	आफादनि	आफाद	NOUN	_	Case=Gen	17	nmod	_	LTranslit=apad|Translit=apadni
 7	गोलाव	गोलाव	ADJ	_	_	8	compound	_	LTranslit=gwlao|Translit=gwlao
 8	समारि	समारि	ADJ	_	_	17	amod	_	LTranslit=somari|NewLemma=Yes|Translit=smari
-9	आरो	आरो	CCONJ	_	_	11	cc	_	LTranslit=arw|Translit=arw
+9	आरो	आरो	CCONJ	_	_	15	cc	_	LTranslit=arw|Translit=arw
 10	गोदान	गोदान	ADJ	_	_	11	amod	_	LTranslit=gwdan|Translit=gwdan
-11	मिलेनियामनि	मिलेनियाम	NOUN	_	Case=Gen	8	conj	_	Translit=mileniyamni
+11	मिलेनियामनि	मिलेनियाम	NOUN	_	Case=Gen	14	nmod	_	Translit=mileniyamni
 12	गिबि	गिबि	ADJ	_	_	14	amod	_	LTranslit=gibi|Translit=gibi
-13	20	20	NUM	_	_	15	nummod	_	Translit=20
+13	20	20	NUM	_	_	14	nummod	_	Translit=20
 14	बोसोर	बोसोर	NOUN	_	_	15	nmod	_	LTranslit=bwswr|Translit=bwswr
-15	जौगाथायनि	जौगाथाय	NOUN	_	Case=Gen	16	nmod	_	LTranslit=jougatai|Translit=jjhhougataini
+15	जौगाथायनि	जौगाथाय	NOUN	_	Case=Gen	8	conj	_	LTranslit=jougatai|Translit=jjhhougataini
 16	आगु	आगु	ADV	_	_	17	advmod	_	LTranslit=agu|Translit=agu
 17	फोरमायथिनाय	फोरमायथि	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=pwrmaiti|Translit=phwrmaythinay
 18	आरो	आरो	CCONJ	_	_	19	cc	_	LTranslit=arw|Translit=arw
@@ -23554,7 +23554,7 @@
 # source = web
 1	वेस्टलेन्दनि	वेस्टलेन्द	NOUN	_	Case=Gen	2	nmod	_	Translit=westlendni
 2	सिङाव	सिं	NOUN	_	Case=Loc	3	obl	_	LTranslit=sing|Translit=singao
-3	थानाय	था	VERB	_	VerbForm=Part	6	acl	_	LTranslit=ta|Translit=tanai
+3	थानाय	था	VERB	_	VerbForm=Part	9	acl	_	LTranslit=ta|Translit=tanai
 4	गोबां	गोबां	ADJ	_	_	6	amod	_	LTranslit=gwbang|Translit=gwbang
 5	सोरखारि	सोरखारि	ADJ	_	_	6	amod	_	LTranslit=swrkari|Translit=swrkari
 6	एजेन्सिफोरजों	एजेन्सि	NOUN	_	Case=Ins|Number=Plur	8	obl	_	LTranslit=agency|Translit=ejensiphwrjwng
@@ -23707,7 +23707,7 @@
 6	अनजालुफोरनि	अनजालु	NOUN	_	Case=Gen|Number=Plur	10	obl	_	LTranslit=onjalu|Translit=onjalufwrni
 7	थाखाय	थाखाय	ADP	_	_	6	case	_	LTranslit=takai|Translit=takai
 8	बिनि	बि	PRON	_	Case=Gen|Number=Sing|Person=3|PronType=Prs	9	nmod	_	LTranslit=bi|Translit=bini
-9	अन्नाया	अन	VERB	_	Case=Nom|VerbForm=Vnoun	10	csubj	_	LTranslit=on|Translit=onnaya
+9	अन्नाया	अननाय	NOUN	_	Case=Nom	10	nsubj	_	LTranslit=onnai|Translit=onnaya
 10	गेदेरमोन	गेदेर	ADJ	_	Tense=Past	0	root	_	LTranslit=geder|SpaceAfter=No|Translit=gedermwn
 11	।	।	PUNCT	_	_	10	punct	_	Translit=।
 
@@ -23734,7 +23734,7 @@
 15	मानोना	मानोना	SCONJ	_	_	20	mark	_	LTranslit=manwna|Translit=manwna
 16	बिसोरहा	बि	PRON	_	Case=Com|Number=Plur|Person=3|PronType=Prs	20	obl	_	LTranslit=bi|Translit=biswrha
 17	गासैबो	गासै	PRON	_	Clitic=Bw|PronType=Tot	20	nsubj	_	LTranslit=gaswi|Translit=gaswibw
-18	नांगौनि	नांगौ	NOUN	_	Case=Gen	17	nmod	_	LTranslit=nangou|Translit=nangouni
+18	नांगौनि	नांगौ	NOUN	_	Case=Gen	19	obl	_	LTranslit=nangou|Translit=nangouni
 19	बारा	बारा	ADV	_	_	20	advmod	_	LTranslit=bara|Translit=bara
 20	दंखायोमोन	दं	VERB	_	Aspect=Hab|Mood=Ind|Tense=Past|VerbForm=Fin	13	advcl	_	LTranslit=dong|Translit=dongkhaywmwn
 21	आरो	आरो	CCONJ	_	_	24	cc	_	LTranslit=arw|Translit=arw
@@ -23749,14 +23749,14 @@
 # text_en = At about the same time, I heard of a well-known Hindu having been converted to Christianity.
 # domain = religion
 # source = web
-1	बे	बे	DET	_	PronType=Dem	2	det	_	LTranslit=be|Translit=be
+1	बे	बे	DET	_	PronType=Dem	3	det	_	LTranslit=be|Translit=be
 2	एखे	एखे	ADJ	_	_	3	amod	_	Translit=ekhe
 3	समसोवनो	सम	NOUN	_	Case=Loc|Clitic=Nw,Sw	12	obl	_	LTranslit=som|SpaceAfter=No|Translit=smswwnw
 4	,	,	PUNCT	_	_	3	punct	_	Translit=,
 5	बयजोंबो	बय	PRON	_	Case=Ins|Clitic=Bw|PronType=Tot	6	obl	_	LTranslit=boi|Translit=byjwngbw
 6	मिथिजानाय	मिथि	VERB	_	VerbForm=Part|Voice=Pass	8	acl	_	LTranslit=miti|Translit=mithijanay
 7	सासे	सासे	NUM	_	_	8	nummod	_	LTranslit=sase|Translit=sase
-8	हिन्दुआ	हिन्दु	NOUN	_	Case=Nom	10	nsubj	_	LTranslit=hindu|Translit=hindua
+8	हिन्दुआ	हिन्दु	NOUN	_	Case=Nom	10	nsubj:pass	_	LTranslit=hindu|Translit=hindua
 9	खृष्टानाव	खृष्टान	NOUN	_	Case=Loc	10	obl	_	LTranslit=christian|Translit=khrishtanaw
 10	बारस्लायहोजानायखौ	बारस्लाय	VERB	_	Case=Acc|VerbForm=Vnoun|Voice=Cau,Pass	12	obj	_	LTranslit=barslai|Translit=barslayhwjanaykhou
 11	आं	आं	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	LTranslit=ang|Translit=ang
@@ -23788,7 +23788,7 @@
 17	आध्यात्मिक	आध्यात्मिक	ADJ	_	_	18	amod	_	LTranslit=adhyatmik|Translit=adhyatmik
 18	गोहोआव	गोहो	NOUN	_	Case=Loc	15	conj	_	LTranslit=gwhw|Translit=gwhwao
 19	बिथांजों	बि	PRON	_	Case=Ins|Number=Sing|Person=3|Polite=Elev|PronType=Prs	20	obl	_	LTranslit=bi|Translit=bithangjwng
-20	समान	समान	ADJ	_	_	11	advcl	_	LTranslit=soman|SpaceAfter=No|Translit=soman
+20	समान	समान	ADJ	_	_	11	parataxis	_	LTranslit=soman|SpaceAfter=No|Translit=soman
 21	।	।	PUNCT	_	_	5	punct	_	Translit=।
 
 # sent_id = gen-0402
@@ -23861,7 +23861,7 @@
 5	सम	सम	NOUN	_	_	4	compound:redup	_	LTranslit=som|Translit=som
 6	फालिनायजों	फालि	VERB	_	Case=Ins|VerbForm=Vnoun	11	obl	_	LTranslit=pali|Translit=phalinayjwng
 7	लोगोसे	लोगोसे	ADV	_	_	11	advmod	_	LTranslit=lwgwse|Translit=lwgwse
-8	मोनस्नि	मोनस्नि	NUM	_	_	9	nummod	_	Translit=mwnsni
+8	मोनस्नि	मोनस्नि	NUM	_	_	10	nummod	_	Translit=mwnsni
 9	उफ्रा	उफ्रा	ADJ	_	_	10	amod	_	LTranslit=upra|Translit=upra
 10	समायखिराबो	समायखिरा	NOUN	_	Clitic=Bw	11	obj	_	LTranslit=somaikira|Translit=smaykhirabw
 11	होनाय	हो	VERB	_	VerbForm=Vnoun	12	csubj	_	LTranslit=hw|Translit=hwnai
@@ -23959,12 +23959,12 @@
 26	फिसा	फिसा	ADJ	_	_	27	amod	_	LTranslit=pisa|Translit=pisa
 27	सैमा	सैमा	NOUN	_	_	23	nsubj	_	LTranslit=swima|SpaceAfter=No|Translit=swima
 28	,	,	PUNCT	_	_	34	punct	_	Translit=,
-29	जाय	जाय	PRON	_	PronType=Rel	34	nsubj:pass	_	LTranslit=jai|Translit=jai
+29	जाय	जाय	PRON	_	PronType=Rel	34	nsubj	_	LTranslit=jai|Translit=jai
 30	इसोर	इसोर	NOUN	_	_	31	compound	_	LTranslit=iswr|Translit=iswr
 31	धोरोमनि	धोरोम	PROPN	_	Case=Gen	32	nmod	_	LTranslit=dhwrwm|Translit=dhwrwmni
 32	अबतार	अबतार	NOUN	_	_	34	obl	_	LTranslit=avatar|Translit=avatar
 33	महरै	महरै	ADP	_	_	32	case	_	Translit=mhrwi
-34	नुजादोंमोन	नु	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	27	acl:relcl	_	LTranslit=nu|SpaceAfter=No|Translit=nujadwngmwn
+34	नुजादोंमोन	नुजा	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	27	acl:relcl	_	LTranslit=nuja|SpaceAfter=No|Translit=nujadwngmwn
 35	।	।	PUNCT	_	_	8	punct	_	Translit=।
 
 # sent_id = gen-0413
@@ -24100,7 +24100,7 @@
 39	सैथोनि	सैथो	NOUN	_	Case=Gen	40	nmod	_	LTranslit=switw|Translit=switwni
 40	लामा	लामा	NOUN	_	_	42	obl	_	LTranslit=lama|Translit=lama
 41	महरै	महरै	ADP	_	_	40	case	_	Translit=mhrwi
-42	दोन्नाय	दोन	VERB	_	VerbForm=Vnoun	23	advcl	_	LTranslit=dwn|Translit=dwnnay
+42	दोन्नाय	दोन	VERB	_	VerbForm=Vnoun	23	parataxis	_	LTranslit=dwn|Translit=dwnnay
 43	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	42	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 44	,	,	PUNCT	_	_	50	punct	_	Translit=,
 45	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	48	obj	_	LTranslit=jai|Translit=jaikou
@@ -24422,7 +24422,7 @@
 # source = web
 1	आंहा	आं	PRON	_	Case=Com|Number=Sing|Person=1|PronType=Prs	5	obl	_	LTranslit=ang|Translit=angha
 2	दासिमबो	दा	ADV	_	Case=Ter|Clitic=Bw	4	advmod	_	LTranslit=da|Translit=dasimbw
-3	गोब्राब	गोब्राब	ADJ	_	_	4	xcomp	_	LTranslit=gwbrab|Translit=gwbrab
+3	गोब्राब	गोब्राब	ADV	_	_	4	advmod	_	LTranslit=gwbrab|Translit=gwbrab
 4	सोलोंबावनांगौ	सोलों	VERB	_	Aspect=Iter|Mood=Cnd,Nec|VerbForm=Fin	5	csubj	_	LTranslit=swlwng|Translit=swlwngbawnanggou
 5	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dong
 6	।	।	PUNCT	_	_	5	punct	_	Translit=।
@@ -24444,7 +24444,7 @@
 9	नाथाय	नाथाय	CCONJ	_	_	15	cc	_	LTranslit=natai|Translit=natai
 10	उनफ्राव	उन	NOUN	_	Case=Loc|Number=Plur	15	obl	_	LTranslit=un|Translit=unphraw
 11	मेलेमारि	मेलेमारि	ADJ	_	_	12	amod	_	LTranslit=melemari|NewLemma=Yes|Translit=melemari
-12	नारसिन्नाय	नारसिन	VERB	_	VerbForm=Vnoun	15	nsubj	_	LTranslit=narsin|Translit=narsinnay
+12	नारसिन्नाय	नारसिननाय	NOUN	_	_	15	nsubj	_	LTranslit=narsinnai|Translit=narsinnay
 13	आरो	आरो	CCONJ	_	_	14	cc	_	LTranslit=arw|Translit=arw
 14	उसुखुथु	उसुखुथु	NOUN	_	_	12	conj	_	LTranslit=usukutu|Translit=usukutu
 15	थायो	था	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	7	conj	_	LTranslit=ta|SpaceAfter=No|Translit=thayw
@@ -24500,7 +24500,7 @@
 2	दोलोनि	दोलो	NOUN	_	Case=Gen	5	nmod	_	LTranslit=dwlw|Translit=dwlwni
 3	सासे	सासे	NUM	_	_	5	nummod	_	LTranslit=sase|Translit=sase
 4	सायखʼजानाय	सायखʼ	VERB	_	VerbForm=Part|Voice=Pass	5	acl	_	LTranslit=saiko|Translit=saykhojanay
-5	सोद्रोमाखौ	सोद्रोमा	NOUN	_	Case=Acc	9	obj	_	LTranslit=swdrwma|Translit=swdrwmakou
+5	सोद्रोमाखौ	सोद्रोमा	NOUN	_	Case=Acc	12	obj	_	LTranslit=swdrwma|Translit=swdrwmakou
 6	पेनालटि	पेनालटि	NOUN	_	_	7	compound	_	LTranslit=penalti|Translit=penalti
 7	बिन्दोनिफ्राय	बिन्दो	NOUN	_	Case=Abl	9	obl	_	LTranslit=bindw|Translit=bindwniprai
 8	गलआव	गल	NOUN	_	Case=Loc	9	obl	_	LTranslit=gol|Translit=glaw
@@ -24525,7 +24525,7 @@
 # domain = sports
 # source = web
 1	गलकिपारआ	गलकिपार	NOUN	_	Case=Nom	6	nsubj	_	LTranslit=goalkeeper|Translit=glkipara
-2	बल	बल	NOUN	_	_	3	nsubj:pass	_	LTranslit=bol|Translit=bol
+2	बल	बल	NOUN	_	_	3	obj	_	LTranslit=bol|Translit=bol
 3	जोजासे	जो	VERB	_	Polarity=Neg|VerbForm=Conv|Voice=Pass	6	advcl	_	LTranslit=jw|Translit=jwjase
 4	गावनि	गाव	PRON	_	Case=Gen|Number=Sing|PronType=Prs|Reflex=Yes	5	nmod	_	LTranslit=gao|Translit=gaoni
 5	लाइनावनो	लाइन	NOUN	_	Case=Loc|Clitic=Nw	6	obl	_	LTranslit=line|Translit=laïnawnw
@@ -24747,7 +24747,7 @@
 12	4	4	NUM	_	_	13	nummod	_	Translit=4
 13	आगस्ट	आगस्ट	PROPN	_	_	16	obl	_	LTranslit=auguste|SpaceAfter=No|Translit=agst
 14	,	,	PUNCT	_	_	15	punct	_	Translit=,
-15	2004आव	2004	NUM	_	Case=Loc	16	obl	_	LTranslit=2004|Translit=2004आव
+15	2004आव	2004	NUM	_	Case=Loc	13	flat	_	LTranslit=2004|Translit=2004आव
 16	जादोंमोन	जा	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=ja|SpaceAfter=No|Translit=jadwngmwn
 17	।	।	PUNCT	_	_	16	punct	_	Translit=।
 
@@ -24854,7 +24854,7 @@
 # source = web
 1	क्रिकेटआ	क्रिकेट	NOUN	_	Case=Nom	10	nsubj	_	LTranslit=cricket|Translit=kriketa
 2	जिस्निथि	जिस्निथि	ADJ	_	NumType=Ord	3	amod	_	LTranslit=jisniti|Translit=jisniti
-3	जौथाइनि	जौथाइ	NOUN	_	Case=Gen	4	nmod	_	LTranslit=joutai|Translit=joutaini
+3	जौथाइनि	जौथाइ	NOUN	_	Case=Gen	5	nmod	_	LTranslit=joutai|Translit=joutaini
 4	नैथि	नैथि	ADJ	_	NumType=Ord	5	amod	_	LTranslit=nwiti|Translit=nwiti
 5	बाहागोआव	बाहागो	NOUN	_	Case=Loc	10	obl	_	LTranslit=bahagw|Translit=bahagwao
 6	मोनसे	मोनसे	NUM	_	_	9	nummod	_	LTranslit=mwnse|Translit=mwnse
@@ -25109,7 +25109,7 @@
 3	टिमाव	टिम	NOUN	_	Case=Loc	6	obl	_	LTranslit=team|Translit=timaw
 4	सादʼ	सादʼ	NUM	_	_	5	nummod	_	LTranslit=sado|Translit=sado
 5	गेलेग्राफोर	गेलेग्रा	NOUN	_	Number=Plur	6	obl	_	LTranslit=gelegra|Translit=gelegraphwr
-6	गोनां	गोनां	ADJ	_	_	8	acl	_	LTranslit=gwnang|Translit=gwnang
+6	गोनां	गोनां	ADJ	_	_	8	amod	_	LTranslit=gwnang|Translit=gwnang
 7	मोननै	मोननै	NUM	_	_	8	nummod	_	LTranslit=mwnnwi|Translit=mwnnwi
 8	टिमजों	टिम	NOUN	_	Case=Ins	9	obl	_	LTranslit=team|Translit=timjwng
 9	गेलेजानाय	गेले	VERB	_	VerbForm=Part|Voice=Pass	12	acl	_	LTranslit=gele|Translit=gelejanay
@@ -25355,7 +25355,7 @@
 # domain = tourism
 # source = web
 1	भारता	भारत	PROPN	_	Case=Nom	7	nsubj	_	LTranslit=bharat|Translit=bharta
-2	गोबां	गोबां	ADJ	_	_	3	amod	_	LTranslit=gwbang|Translit=gwbang
+2	गोबां	गोबां	ADV	_	_	3	advmod	_	LTranslit=gwbang|Translit=gwbang
 3	बायदि	बायदि	ADJ	_	_	4	amod	_	LTranslit=baidi|Translit=baidi
 4	रोखोमारि	रोखोमारि	ADJ	_	_	7	amod	_	LTranslit=rwkwmari|NewLemma=Yes|Translit=rwkhwmari
 5	आरो	आरो	CCONJ	_	_	6	cc	_	LTranslit=arw|Translit=arw
@@ -25396,7 +25396,7 @@
 8	,	,	PUNCT	_	_	9	punct	_	Translit=,
 9	देंखो	देंखो	NOUN	_	_	3	conj	_	LTranslit=dengkw|SpaceAfter=No|Translit=dengkw
 10	,	,	PUNCT	_	_	11	punct	_	Translit=,
-11	मोसानाय	मोसा	VERB	_	VerbForm=Vnoun	3	conj	_	LTranslit=mwsa|SpaceAfter=No|Translit=mwsanai
+11	मोसानाय	मोसानाय	NOUN	_	_	3	conj	_	LTranslit=mwsanai|SpaceAfter=No|Translit=mwsanai
 12	,	,	PUNCT	_	_	14	punct	_	Translit=,
 13	सावगारि	सावगारि	NOUN	_	_	14	obj	_	LTranslit=saogari|Translit=saogari
 14	बोनाय	बो	VERB	_	VerbForm=Vnoun	3	conj	_	LTranslit=bw|SpaceAfter=No|Translit=bwnai
@@ -25785,7 +25785,7 @@
 # domain = tourism
 # source = web
 1	बाग	बाग	PROPN	_	_	2	compound	_	LTranslit=bag|Translit=bag
-2	दन्दरफोर	दन्दर	NOUN	_	Number=Plur	18	nsubj:pass	_	LTranslit=dondor|SpaceAfter=No|Translit=dondorfwr
+2	दन्दरफोर	दन्दर	NOUN	_	Number=Plur	18	obj	_	LTranslit=dondor|SpaceAfter=No|Translit=dondorfwr
 3	,	,	PUNCT	_	_	5	punct	_	Translit=,
 4	बै	बै	DET	_	PronType=Dem	5	det	_	LTranslit=bwi|Translit=bwi
 5	अजन्तानि	अजन्ता	PROPN	_	Case=Gen	2	nmod	_	LTranslit=ajanta|Translit=ajantani
@@ -26026,7 +26026,7 @@
 # domain = culture
 # source = wiki
 1	जि	जि	NOUN	_	_	2	obj	_	LTranslit=ji|Translit=ji
-2	थन्नाय	थन	VERB	_	VerbForm=Vnoun	10	nsubj	_	LTranslit=ton|Translit=thnnay
+2	थन्नाय	थन	VERB	_	VerbForm=Vnoun	10	csubj	_	LTranslit=ton|Translit=thnnay
 3	एबा	एबा	CCONJ	_	_	4	cc	_	LTranslit=eba|Translit=eba
 4	कल्लिसा	कल्लिस	NOUN	_	Case=Nom	2	conj	_	Translit=kllisa
 5	पन्च	पन्च	NUM	_	_	6	nummod	_	Translit=pns
@@ -26322,7 +26322,7 @@
 24	दाङा-बाजिनि	दाङा-बाजि	NOUN	_	Case=Gen	6	conj	_	Translit=danga-bajini
 25	सायाव	सा	NOUN	_	Case=Loc	27	obl	_	LTranslit=sa|Translit=sayao
 26	मिरु	मिरु	NOUN	_	_	27	compound:lvc	_	LTranslit=miru|Translit=miru
-27	खालामनानै	खालाम	VERB	_	VerbForm=Conv	32	advcl	_	LTranslit=kalam|Translit=kalamnanwi
+27	खालामनानै	खालाम	VERB	_	VerbForm=Conv	28	advcl	_	LTranslit=kalam|Translit=kalamnanwi
 28	लिरनाय	लिर	VERB	_	VerbForm=Part	29	acl	_	LTranslit=lir|Translit=lirnai
 29	लिरबिदांखौ	लिरबिदां	NOUN	_	Case=Acc	32	obj	_	Translit=lirbidangkhou
 30	चीना	चीन	PROPN	_	Case=Nom	32	nsubj	_	LTranslit=china|Translit=sina
@@ -26513,7 +26513,7 @@
 7	हुसैनआ	हुसैन	PROPN	_	Case=Nom	5	flat	_	LTranslit=hu|Translit=huswina
 8	गजनावीद	गजनावीद	PROPN	_	_	9	compound	_	Translit=gjnawid
 9	ओनसोलआव	ओनसोल	NOUN	_	Case=Loc	13	obl	_	LTranslit=wnswl|Translit=wnswlaw
-10	मोनसे	मोनसे	NUM	_	_	11	nummod	_	LTranslit=mwnse|Translit=mwnse
+10	मोनसे	मोनसे	NUM	_	_	12	nummod	_	LTranslit=mwnse|Translit=mwnse
 11	फोजोबस्रांनाय	फोजोब	VERB	_	VerbForm=Part	12	acl	_	LTranslit=pwjwb|Translit=phwjwbsrangnay
 12	गाग्लोबनायखौ	गाग्लोब	VERB	_	Case=Acc|VerbForm=Vnoun	13	obj	_	LTranslit=gaglwb|Translit=gaagghlbnykou
 13	जुरिजेनो	जुरि	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=juri|Translit=jurijenw
@@ -26530,7 +26530,7 @@
 24	जानाय	जा	VERB	_	VerbForm=Part	26	acl	_	LTranslit=ja|Translit=janai
 25	घुरिद	घुरिद	PROPN	_	_	26	nsubj	_	Translit=ghurid
 26	फेहेरनायखौ	फेहेर	VERB	_	Case=Acc|VerbForm=Vnoun	27	obj	_	LTranslit=peher|Translit=phehernaykhou
-27	थादʼहोयो	था	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Cau	13	parataxis	_	LTranslit=ta|SpaceAfter=No|Translit=thadohwyw
+27	थादʼहोयो	थाद	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Cau	13	parataxis	_	LTranslit=tado|SpaceAfter=No|Translit=thadohwyw
 28	।	।	PUNCT	_	_	13	punct	_	Translit=।
 
 # sent_id = gen-0539
@@ -26679,7 +26679,7 @@
 30	नाथाय	नाथाय	CCONJ	_	_	33	cc	_	LTranslit=natai|Translit=natai
 31	मोनसे	मोनसे	NUM	_	_	33	nummod	_	LTranslit=mwnse|Translit=mwnse
 32	जथाइ	जथाइ	ADJ	_	_	33	amod	_	LTranslit=jotai|Translit=jotai
-33	लामाजों	लामा	NOUN	_	Case=Ins	28	obl	_	LTranslit=lama|SpaceAfter=No|Translit=lamajwng
+33	लामाजों	लामा	NOUN	_	Case=Ins	26	conj	_	LTranslit=lama|SpaceAfter=No|Translit=lamajwng
 34	,	,	PUNCT	_	_	51	punct	_	Translit=,
 35	जेराव	जेराव	ADV	_	_	51	advmod	_	LTranslit=jerao|Translit=jerao
 36	बैदिक	बैदिक	ADJ	_	_	37	amod	_	LTranslit=vedic|Translit=vedic
@@ -26758,14 +26758,14 @@
 # source = wiki
 1	मोनफ्रोमबो	मोन	DET	_	Case=Dis|Clitic=Bw|PronType=Tot	3	det	_	LTranslit=mwn|Translit=mwnprwmbw
 2	ग्रंथ	ग्रंथ	NOUN	_	_	3	compound	_	Translit=grongth
-3	रागखौ	राग	NOUN	_	Case=Acc	7	obj	_	LTranslit=rag|Translit=rugkou
-4	लावथाइ	लावथाइ	NOUN	_	_	3	conj	_	Translit=lawthaï
+3	रागखौ	राग	NOUN	_	Case=Acc	10	obj	_	LTranslit=rag|Translit=rugkou
+4	लावथाइ	लावथाइ	NOUN	_	_	7	obj	_	Translit=lawthaï
 5	आरो	आरो	CCONJ	_	_	6	cc	_	LTranslit=arw|Translit=arw
 6	लिरगिरिखौ	लिरगिरि	NOUN	_	Case=Acc	4	conj	_	LTranslit=lirgiri|Translit=llirgirikou
-7	लानानै	ला	VERB	_	VerbForm=Conv	20	advcl	_	LTranslit=la|Translit=lananwi
-8	आरो	आरो	CCONJ	_	_	10	cc	_	LTranslit=arw|Translit=arw
+7	लानानै	ला	VERB	_	VerbForm=Conv	10	advcl	_	LTranslit=la|Translit=lananwi
+8	आरो	आरो	ADV	_	_	10	advmod	_	LTranslit=arw|Translit=arw
 9	बाहागो	बाहागो	NOUN	_	_	10	compound:lvc	_	LTranslit=bahagw|Translit=bahagw
-10	खालामबावनायजों	खालाम	VERB	_	Aspect=Iter|Case=Ins|VerbForm=Vnoun	7	conj	_	LTranslit=kalam|Translit=khalambawnayjwng
+10	खालामबावनायजों	खालाम	VERB	_	Aspect=Iter|Case=Ins|VerbForm=Vnoun	20	obl	_	LTranslit=kalam|Translit=khalambawnayjwng
 11	बे	बे	DET	_	PronType=Dem	13	det	_	LTranslit=be|Translit=be
 12	धोरोम	धोरोम	NOUN	_	_	13	compound	_	LTranslit=dhwrwm|Translit=dhwrwm
 13	बिजाबनि	बिजाब	NOUN	_	Case=Gen	14	nmod	_	LTranslit=bijab|Translit=bijabni
@@ -26790,7 +26790,7 @@
 3	महरनि	महर	NOUN	_	Case=Gen	4	nmod	_	LTranslit=mohor|Translit=mohorni
 4	उपनिषद	उपनिषद	NOUN	_	_	0	root	_	LTranslit=upanishad|SpaceAfter=No|Translit=upanishad
 5	,	,	PUNCT	_	_	12	punct	_	Translit=,
-6	गोबां	गोबां	ADJ	_	_	7	amod	_	LTranslit=gwbang|Translit=gwbang
+6	गोबां	गोबां	ADV	_	_	7	advmod	_	LTranslit=gwbang|Translit=gwbang
 7	रोखोमारि	रोखोमारि	ADJ	_	_	12	amod	_	LTranslit=rwkwmari|NewLemma=Yes|SpaceAfter=No|Translit=rwkhwmari
 8	,	,	PUNCT	_	_	10	punct	_	Translit=,
 9	गोबां	गोबां	ADJ	_	_	10	amod	_	LTranslit=gwbang|Translit=gwbang
@@ -26830,7 +26830,7 @@
 23	लोगोसे	लोगोसे	ADV	_	_	26	advmod	_	LTranslit=lwgwse|Translit=lwgwse
 24	32	32	NUM	_	_	25	nummod	_	Translit=32
 25	आखुथाइफोरखौ	आखुथाइ	NOUN	_	Case=Acc|Number=Plur	26	obj	_	LTranslit=akutai|Translit=ahkuutaifwrkou
-26	सोफानाय	सोफा	VERB	_	VerbForm=Vnoun	13	parataxis	_	LTranslit=swpa|Translit=swphanay
+26	सोफानाय	सो	VERB	_	VerbForm=Vnoun	13	parataxis	_	LTranslit=sw|Translit=swphanay
 27	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	26	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 28	;	;	PUNCT	_	_	34	punct	_	Translit=;
 29	बुलायनायाव	बुलाय	VERB	_	Case=Loc|VerbForm=Vnoun	31	obl	_	LTranslit=bulai|Translit=bulaynayaw
@@ -26904,18 +26904,18 @@
 8	आरो	आरो	CCONJ	_	_	14	cc	_	LTranslit=arw|Translit=arw
 9	साहा	सा	NOUN	_	Case=All	10	nmod	_	LTranslit=sa|Translit=saha
 10	मेसिडʼनियानि	मेसिडʼनिया	PROPN	_	Case=Gen	11	nmod	_	Translit=mesidoniyani
-11	सायाव	सा	NOUN	_	Case=Loc	14	obl	_	LTranslit=sa|Translit=sayao
+11	सायाव	सा	NOUN	_	Case=Loc	13	nmod	_	LTranslit=sa|Translit=sayao
 12	ग्रीक	ग्रिक	ADJ	_	_	13	amod	_	LTranslit=greek|Translit=grik
 13	एम्बार्गजों	एम्बार्ग	NOUN	_	Case=Ins	14	obl	_	Translit=embargjwng
 14	जोबहैनानै	जोब	VERB	_	VerbForm=Conv	7	conj	_	LTranslit=jwb|SpaceAfter=No|Translit=jwbhwinanwi
 15	,	,	PUNCT	_	_	19	punct	_	Translit=,
-16	हादोरनि	हादोर	NOUN	_	Case=Gen	17	nmod	_	LTranslit=hadwr|Translit=hadwrni
+16	हादोरनि	हादोर	NOUN	_	Case=Gen	18	nmod	_	LTranslit=hadwr|Translit=hadwrni
 17	आगुनि	आगु	NOUN	_	Case=Gen	18	nmod	_	LTranslit=agu|Translit=aguni
 18	मुंनि	मुं	NOUN	_	Case=Gen	19	nmod	_	LTranslit=mung|Translit=mungni
 19	सायाव	सा	NOUN	_	Case=Loc	0	root	_	LTranslit=sa|SpaceAfter=No|Translit=sayao
 20	,	,	PUNCT	_	_	22	punct	_	Translit=,
 21	मेसिडʼनियानि	मेसिडʼनिया	PROPN	_	Case=Gen	22	nmod	_	Translit=mesidoniyani
-22	सुबुंखान्थि	सुबुंखान्थि	NOUN	_	_	19	conj	_	LTranslit=subungkanti|SpaceAfter=No|Translit=subungkanti
+22	सुबुंखान्थि	सुबुंखान्थि	NOUN	_	_	18	appos	_	LTranslit=subungkanti|SpaceAfter=No|Translit=subungkanti
 23	।	।	PUNCT	_	_	19	punct	_	Translit=।
 
 # sent_id = gen-0555
@@ -27316,7 +27316,7 @@
 11	इउनिटफोरजों	इउनिट	NOUN	_	Case=Ins|Number=Plur	16	obl	_	LTranslit=unit|Translit=iunitphwrjwng
 12	खैफोदगोनां	खैफोदगोनां	ADJ	_	_	14	amod	_	Translit=khwiphwdgwnang
 13	नाजाथाबनाय	नाजाथाब	VERB	_	VerbForm=Part	14	acl	_	LTranslit=najatab|Translit=najatabny
-14	फेब्रिकनि	फेबरिक	NOUN	_	Case=Gen	16	nmod	_	LTranslit=fabric|Translit=phebrikni
+14	फेब्रिकनि	फेबरिक	NOUN	_	Case=Gen	15	nmod	_	LTranslit=fabric|Translit=phebrikni
 15	10.3%	10.3%	NUM	_	_	16	obl	_	Translit=10.3%
 16	समान	समान	ADJ	_	_	7	amod	_	LTranslit=soman|SpaceAfter=No|Translit=soman
 17	।	।	PUNCT	_	_	2	punct	_	Translit=।
@@ -27332,7 +27332,7 @@
 3	बेयो	बे	PRON	_	Case=Nom|PronType=Dem	13	nsubj	_	LTranslit=be|Translit=beyw
 4	गं	गं	NOUN	_	_	12	clf	_	LTranslit=gong|Translit=gong
 5	1482	1482	NUM	_	_	12	nummod	_	Translit=1482
-6	सोहोरारि	सोहोरारि	NOUN	_	_	12	compound	_	LTranslit=swhwrari|Translit=swhwrari
+6	सोहोरारि	सोहोरारि	ADJ	_	_	12	amod	_	LTranslit=swhwrari|Translit=swhwrari
 7	आरो	आरो	CCONJ	_	_	10	cc	_	LTranslit=arw|Translit=arw
 8	गं	गं	NOUN	_	_	12	clf	_	LTranslit=gong|Translit=gong
 9	58	58	NUM	_	_	12	nummod	_	Translit=58
@@ -27690,7 +27690,7 @@
 # source = wiki
 1	2013	2013	NUM	_	_	2	nummod	_	Translit=2013
 2	मायथाइनि	मायथाइ	NOUN	_	Case=Gen	3	nmod	_	LTranslit=maitai|Translit=maitaini
-3	सिगाङाव	सिगां	NOUN	_	Case=Loc	9	obl	_	LTranslit=sigang|SpaceAfter=No|Translit=sigangaw
+3	सिगाङाव	सिगां	NOUN	_	Case=Loc	21	obl	_	LTranslit=sigang|SpaceAfter=No|Translit=sigangaw
 4	,	,	PUNCT	_	_	3	punct	_	Translit=,
 5	गिबिआव	गिबि	NOUN	_	Case=Loc	9	obl	_	LTranslit=gibi|Translit=gibiaw
 6	भारतआव	भारत	PROPN	_	Case=Loc	9	obl	_	LTranslit=bharat|Translit=bhartaw
@@ -27860,7 +27860,7 @@
 4	जाबाय	जा	VERB	_	Aspect=Perf	6	acl	_	LTranslit=ja|Translit=jabai
 5	थानाय	था	AUX	_	VerbForm=Part	4	aux	_	LTranslit=ta|Translit=tanai
 6	जाथायफारिया	जाथायफारि	NOUN	_	Case=Nom	10	nsubj	_	Translit=jathayphariya
-7	गोसोबोख्थाबनायनि	गोसोबोख्थाब	VERB	_	Case=Gen|VerbForm=Vnoun	10	nmod	_	LTranslit=gwswbwktab|Translit=gwswbwkhthabnayni
+7	गोसोबोख्थाबनायनि	गोसोबोख्थाब	VERB	_	Case=Gen|VerbForm=Vnoun	10	obl	_	LTranslit=gwswbwktab|Translit=gwswbwkhthabnayni
 8	अनगायै	अनगायै	ADP	_	_	7	case	_	Translit=ongaywi
 9	नारगार	नारगार	VERB	_	_	10	compound	_	LTranslit=nargar|Translit=nargar
 10	हरगासिनोसो	हर	VERB	_	Clitic=Sw|VerbForm=Inf	0	root	_	LTranslit=hor|Translit=hrgasinwsw
@@ -28066,7 +28066,7 @@
 5	,	,	PUNCT	_	_	3	punct	_	Translit=,
 6	बांसिन	बांसिन	ADJ	_	_	8	amod	_	LTranslit=bangsin|Translit=bangsin
 7	दि.एन.ए.	दि.एन.ए.	NOUN	_	Abbr=Yes	8	compound	_	Translit=di.en.e.
-8	गुन्द्रामाफोरा	गुनद्रामा	NOUN	_	Case=Nom|Number=Plur	13	nsubj:pass	_	LTranslit=gundrama|Translit=gundramaphwra
+8	गुन्द्रामाफोरा	गुनद्रामा	NOUN	_	Case=Nom|Number=Plur	18	nsubj	_	LTranslit=gundrama|Translit=gundramaphwra
 9	लोगो	लोगो	NOUN	_	_	10	nmod	_	LTranslit=lwgw|Translit=lwgw
 10	अरजाबारि	अरजाबारि	ADJ	_	_	11	xcomp	_	Translit=orjabari
 11	नङि	नं	VERB	_	Polarity=Neg|VerbForm=Part	12	acl	_	LTranslit=nong|Translit=nngi
@@ -28088,7 +28088,7 @@
 27	इन्टारेक्सनजों	इन्टारेकसन	NOUN	_	Case=Ins	28	obl	_	LTranslit=interaction|Translit=intareksnjwng
 28	सामलायजायो	सामलाय	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	18	parataxis	_	LTranslit=samlai|SpaceAfter=No|Translit=samlayjayw
 29	,	,	PUNCT	_	_	37	punct	_	Translit=,
-30	जाय	जाय	PRON	_	PronType=Rel	31	nsubj	_	LTranslit=jai|Translit=jai
+30	जाय	जाय	PRON	_	PronType=Rel	37	nsubj	_	LTranslit=jai|Translit=jai
 31	जि	जि	NOUN	_	_	34	compound	_	LTranslit=ji|Translit=ji
 32	आरो	आरो	CCONJ	_	_	33	cc	_	LTranslit=arw|Translit=arw
 33	सि	सि	NOUN	_	_	31	conj	_	LTranslit=si|Translit=si
@@ -28126,7 +28126,7 @@
 20	गोजौ	गोजौ	ADJ	_	_	21	amod	_	LTranslit=gwjou|Translit=gwjou
 21	अक्षफानफोराव	अक्षफान	NOUN	_	Case=Loc|Number=Plur	24	obl	_	Translit=okshphanphwraw
 22	बारमण्डलारि	बारमण्डलारि	ADJ	_	_	23	amod	_	Translit=barmndlari
-23	हेंथाखौ	हेंथा	NOUN	_	Case=Acc	24	obj	_	LTranslit=hengta|Translit=hengtakou
+23	हेंथाखौ	हेंथा	NOUN	_	Case=Acc	24	obl	_	LTranslit=hengta|Translit=hengtakou
 24	दबथायग्रा	दबथायग्रा	ADJ	_	_	26	amod	_	LTranslit=dobtaigra|Translit=dobtaigra
 25	बेले-बेजेसिन	बेले-बेजे	ADJ	_	Degree=Cmp	26	amod	_	LTranslit=bele-beje|Translit=bele-bejesin
 26	नेमखौ	नेम	NOUN	_	Case=Acc	27	obj	_	LTranslit=nem|Translit=nemkou
@@ -28329,7 +28329,7 @@
 18	भारतारि	भारतारि	ADJ	_	_	20	amod	_	LTranslit=bharatari|NewLemma=Yes|Translit=bhartari
 19	फाइखि	फाइखि	NOUN	_	_	20	compound	_	Translit=phaïkhi
 20	हानजानि	हान्जा	NOUN	_	Case=Gen	21	nmod	_	LTranslit=hanja|Translit=hanjani
-21	हेफाजाब	हेफाजाब	NOUN	_	_	22	obj	_	LTranslit=hepajab|Translit=hepajab
+21	हेफाजाब	हेफाजाब	NOUN	_	_	22	compound:lvc	_	LTranslit=hepajab|Translit=hepajab
 22	बिदोंमोन	बि	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=bi|SpaceAfter=No|Translit=bidwngmwn
 23	।	।	PUNCT	_	_	22	punct	_	Translit=।
 
@@ -28525,7 +28525,7 @@
 10	'	'	PUNCT	_	_	11	punct	_	SpaceAfter=No|Translit='
 11	एपिस्टेमʼलʼजि	एपिस्टेमʼलʼजि	ADJ	_	_	7	conj	_	SpaceAfter=No|Translit=epistemoloji
 12	'	'	PUNCT	_	_	11	punct	_	Translit='
-13	रिडाक्सʼनिजिम	रिडाक्सʼनिजिम	NOUN	_	_	14	obj	_	Translit=ridaksonijim
+13	रिडाक्सʼनिजिम	रिडाक्सʼनिजिम	NOUN	_	_	14	xcomp	_	Translit=ridaksonijim
 14	होन्नाया	होन	VERB	_	Case=Nom|VerbForm=Vnoun	21	csubj	_	LTranslit=hwn|Translit=hwnnaya
 15	साइमन	साइमन	PROPN	_	_	20	nsubj	_	LTranslit=simon|Translit=simon
 16	ब्लेकबार्न	ब्लेकबार्न	PROPN	_	_	15	flat	_	LTranslit=blackburn|Translit=blackburn
@@ -28602,7 +28602,7 @@
 2	,	,	PUNCT	_	_	1	punct	_	Translit=,
 3	इटालिआव	इटाली	PROPN	_	Case=Loc	4	nmod	_	LTranslit=italy|Translit=italiaw
 4	भिरगʼ	भिरगʼ	PROPN	_	_	9	nsubj	_	Translit=bhirgo
-5	इन्टारफेरʼमिटारा	इन्टारफेरʼमिटारा	PROPN	_	Case=Nom	4	flat	_	Translit=intarpheromitara
+5	इन्टारफेरʼमिटारा	इन्टारफेरʼमिटार	PROPN	_	Case=Nom	4	flat	_	Translit=intarpheromitara
 6	बै	बै	DET	_	PronType=Dem	7	det	_	LTranslit=bwi|Translit=bwi
 7	समाव	सम	NOUN	_	Case=Loc	9	obl	_	LTranslit=som|Translit=somao
 8	हाबायाव	हाबा	NOUN	_	Case=Loc	9	obl	_	LTranslit=haba|Translit=habayaw
@@ -28635,7 +28635,7 @@
 # source = wiki
 1	सेन्स	सेन्स	NOUN	_	_	2	compound	_	LTranslit=sense|Translit=sense
 2	कइला	कइल	NOUN	_	Case=Nom	7	nsubj	_	LTranslit=koila|Translit=kila
-3	मोनसे	मोनसे	NUM	_	_	6	nummod	_	LTranslit=mwnse|Translit=mwnse
+3	मोनसे	मोनसे	NUM	_	_	7	nummod	_	LTranslit=mwnse|Translit=mwnse
 4	फारागथि	फारागथि	NOUN	_	_	5	obl	_	LTranslit=paragti|Translit=paragti
 5	गोनां	गोनां	ADJ	_	_	6	amod	_	LTranslit=gwnang|Translit=gwnang
 6	मोब्लिब	मोब्लिब	NOUN	_	_	7	compound	_	LTranslit=mwblib|Translit=mwblib
@@ -28727,7 +28727,7 @@
 14	जेब्ला	जेब्ला	SCONJ	_	_	18	mark	_	LTranslit=jebla|Translit=jebla
 15	डायोडनि	डायोड	NOUN	_	Case=Gen	16	nmod	_	Translit=daywdni
 16	सिगांथिं	सिगां	NOUN	_	Case=Lat	18	obl	_	LTranslit=sigang|Translit=sigangthing
-17	भल्टेज	भल्टेज	NOUN	_	_	18	nsubj:pass	_	Translit=bhltej
+17	भल्टेज	भल्टेज	NOUN	_	_	18	obj	_	Translit=bhltej
 18	होनाय	हो	VERB	_	VerbForm=Vnoun	12	advcl	_	LTranslit=hw|Translit=hwnai
 19	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	18	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 20	।	।	PUNCT	_	_	12	punct	_	Translit=।
@@ -28847,7 +28847,7 @@
 21	मायथाइयाव	मायथाइ	NOUN	_	Case=Loc	29	obl	_	LTranslit=maitai|Translit=maitaiao
 22	57	57	NUM	_	_	23	nummod	_	Translit=57
 23	खौटि	खौटि	NOUN	_	_	29	obl	_	Translit=khouti
-24	एबा	एबा	CCONJ	_	_	26	cc	_	LTranslit=eba|Translit=eba
+24	एबा	एबा	CCONJ	_	_	28	cc	_	LTranslit=eba|Translit=eba
 25	7.2	7.2	NUM	_	_	26	compound	_	Translit=7.2
 26	मिलियन	मिलियन	NUM	_	_	28	nummod	_	LTranslit=million|Translit=million
 27	आमेरिकानि	आमेरिका	PROPN	_	Case=Gen	28	nmod	_	LTranslit=america|Translit=amerikani
@@ -28905,7 +28905,7 @@
 7	रोजा	रोजा	NUM	_	_	8	compound	_	LTranslit=rwja|Translit=rwja
 8	थामजिसो	थामजि	NUM	_	Clitic=Sw	10	nummod	_	LTranslit=tamji|Translit=thamjisw
 9	गुजराटि	गुजराटी	ADJ	_	_	10	amod	_	LTranslit=gujorati|Translit=gujrati
-10	सावथुनफोर	सावथुन	NOUN	_	Number=Plur	11	nsubj:pass	_	LTranslit=saotun|Translit=saotunfwr
+10	सावथुनफोर	सावथुन	NOUN	_	Number=Plur	11	obj	_	LTranslit=saotun|Translit=saotunfwr
 11	बानायनाय	बानाय	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=banai|Translit=banainai
 12	जादोंमोन	जा	AUX	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	11	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jadwngmwn
 13	,	,	PUNCT	_	_	18	punct	_	Translit=,
@@ -29009,10 +29009,10 @@
 15	फिसाज्ला	फिसाला	NOUN	_	_	13	appos	_	LTranslit=pisala|SpaceAfter=No|Translit=phisajla
 16	)	)	PUNCT	_	_	15	punct	_	Translit=)
 17	1992	1992	NUM	_	_	18	nummod	_	Translit=1992
-18	मायथाइनि	मायथाइ	NOUN	_	Case=Gen	22	nmod	_	LTranslit=maitai|Translit=maitaini
-19	मोनसे	मोनसे	NUM	_	_	22	nummod	_	LTranslit=mwnse|Translit=mwnse
-20	भारतारि	भारतारी	ADJ	_	_	22	amod	_	LTranslit=barotari|NewLemma=Yes|Translit=bhartari
-21	हिन्दी	हिन्दी	NOUN	_	_	22	compound	_	LTranslit=hindi|Translit=hindi
+18	मायथाइनि	मायथाइ	NOUN	_	Case=Gen	23	nmod	_	LTranslit=maitai|Translit=maitaini
+19	मोनसे	मोनसे	NUM	_	_	23	nummod	_	LTranslit=mwnse|Translit=mwnse
+20	भारतारि	भारतारी	ADJ	_	_	23	amod	_	LTranslit=barotari|NewLemma=Yes|Translit=bhartari
+21	हिन्दी	हिन्दी	NOUN	_	_	23	compound	_	LTranslit=hindi|Translit=hindi
 22	थुनफावथाइ	थुनफावथाय	NOUN	_	_	23	compound	_	LTranslit=tunpaotai|Translit=thunphawthaï
 23	सावथुनमोन	सावथुन	NOUN	_	Tense=Past	0	root	_	LTranslit=saotun|SpaceAfter=No|Translit=sawthunmwn
 24	।	।	PUNCT	_	_	23	punct	_	Translit=।
@@ -29042,7 +29042,7 @@
 # domain = entertainment
 # source = wiki
 1	बेनि	बे	PRON	_	Case=Gen|PronType=Dem	2	nmod	_	LTranslit=be|Translit=beni
-2	जाफुंसारनायनि	जाफुं	VERB	_	Case=Gen|VerbForm=Vnoun	9	obl	_	LTranslit=japung|Translit=jjhhaapphhungsarnaini
+2	जाफुंसारनायनि	जाफुंसार	VERB	_	Case=Gen|VerbForm=Vnoun	9	obl	_	LTranslit=japungsar|Translit=jjhhaapphhungsarnaini
 3	उनाव	उनाव	ADP	_	_	2	case	_	LTranslit=unao|SpaceAfter=No|Translit=unao
 4	,	,	PUNCT	_	_	2	punct	_	Translit=,
 5	सावथुनखौ	सावथुन	NOUN	_	Case=Acc	9	obj	_	LTranslit=saotun|Translit=ssaotunkou
@@ -29109,7 +29109,7 @@
 9	गंसे	गंसे	NUM	_	_	12	nummod	_	LTranslit=gongse|Translit=gongse
 10	अरायथा	अरायथा	ADJ	_	_	11	xcomp	_	LTranslit=oraita|Translit=oraita
 11	नङि	नं	VERB	_	Polarity=Neg|VerbForm=Part	12	acl	_	LTranslit=nong|Translit=nngi
-12	स्टुदिअ	स्टुडिअ	NOUN	_	_	13	nsubj:pass	_	LTranslit=studio|Translit=studio
+12	स्टुदिअ	स्टुडिअ	NOUN	_	_	13	obj	_	LTranslit=studio|Translit=studio
 13	बानायजादोंमोन	बानाय	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	LTranslit=banai|SpaceAfter=No|Translit=banayjadwngmwn
 14	,	,	PUNCT	_	_	21	punct	_	Translit=,
 15	आरो	आरो	CCONJ	_	_	21	cc	_	LTranslit=arw|Translit=arw
@@ -29248,7 +29248,7 @@
 3	फिल्मफेयार	फिल्मफेयार	PROPN	_	_	4	compound	_	Translit=philmpheyar
 4	बान्था	बान्था	NOUN	_	_	5	xcomp	_	LTranslit=banta|Translit=banta
 5	सान्नाय	सान	VERB	_	VerbForm=Vnoun	11	advcl	_	LTranslit=san|Translit=sannay
-6	जायोब्लाबो	जा	AUX	_	Clitic=Bw|Mood=Cnd|Tense=Pres|VerbForm=Fin	5	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jaywblabw
+6	जायोब्लाबो	जा	AUX	_	Clitic=Bw|Mood=Cnd|Tense=Pres|VerbForm=Conv	5	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jaywblabw
 7	,	,	PUNCT	_	_	5	punct	_	Translit=,
 8	बिथाङा	बि	PRON	_	Case=Nom|Number=Sing|Person=3|Polite=Elev|PronType=Prs	11	nsubj	_	LTranslit=bi|Translit=bithanga
 9	मोनसे	मोनसे	NUM	_	_	10	nummod	_	LTranslit=mwnse|Translit=mwnse
@@ -29366,8 +29366,8 @@
 4	सानो	सान	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=san
 5	दि	दि	SCONJ	_	_	7	mark	_	LTranslit=di
 6	निकिताया	निकिता	PROPN	_	Case=Nom	7	nsubj	_	Translit=nikitaya
-7	थैबाय	थै	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	4	ccomp	_	LTranslit=twi|Translit=twibai
-8	होन्ना	होन	VERB	_	VerbForm=Conv	7	advcl	_	LTranslit=hwn|Translit=hwnna
+7	थैबाय	थै	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	8	ccomp	_	LTranslit=twi|Translit=twibai
+8	होन्ना	होन	VERB	_	VerbForm=Conv	4	advcl	_	LTranslit=hwn|Translit=hwnna
 9	आरो	आरो	CCONJ	_	_	11	cc	_	LTranslit=arw|Translit=arw
 10	निकिताया	निकिता	PROPN	_	Case=Nom	11	nsubj	_	Translit=nikitaya
 11-12	बुजिबायदि	_	_	_	_	_	_	_	Translit=bujibaydi
@@ -29389,8 +29389,8 @@
 # text_en = Shubhra Gupta of The Indian Express gave the film 2.5 out of 5, complimenting the lead performers who "play well together" but are forced to "boost a limp story."
 # domain = entertainment
 # source = wiki
-1	इन्दियान	इन्डियान	PROPN	_	_	2	compound	_	LTranslit=indian|Translit=indian
-2	एक्सप्रेसनि	एक्सप्रेस	PROPN	_	Case=Gen	3	nmod	_	LTranslit=express|Translit=expressni
+1	इन्दियान	इन्डियान	PROPN	_	_	3	nmod	_	LTranslit=indian|Translit=indian
+2	एक्सप्रेसनि	एक्सप्रेस	PROPN	_	Case=Gen	1	flat	_	LTranslit=express|Translit=expressni
 3	शुभ्र	शुभ्र	PROPN	_	_	10	nsubj	_	Translit=shubhr
 4	गुप्ताया	गुप्ता	PROPN	_	Case=Nom	3	flat	_	LTranslit=gupta|Translit=guptaya
 5	सावथुनखौ	सावथुन	NOUN	_	Case=Acc	10	iobj	_	LTranslit=saotun|Translit=ssaotunkou
@@ -29405,7 +29405,7 @@
 14	बाख्नायनानै	बाखनाय	VERB	_	VerbForm=Conv	10	advcl	_	LTranslit=baknai|Translit=bakhnaynanwi
 15	"	"	PUNCT	_	_	18	punct	_	SpaceAfter=No|Translit="
 16	जयै	जयै	ADV	_	_	18	advmod	_	Translit=jywi
-17	मोजां	मोजां	ADJ	_	_	18	xcomp	_	LTranslit=mwjang|Translit=mwjang
+17	मोजां	मोजां	ADV	_	_	18	advmod	_	LTranslit=mwjang|Translit=mwjang
 18	दिन्थिफुङो	दिन्थिफुं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	14	ccomp	_	LTranslit=dintipung|SpaceAfter=No|Translit=dinthiphungw
 19	"	"	PUNCT	_	_	18	punct	_	Translit="
 20	नाथाय	नाथाय	CCONJ	_	_	28	cc	_	LTranslit=natai|Translit=natai
@@ -29430,7 +29430,7 @@
 3	बायदि	बायदि	ADP	_	_	2	case	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
 4	,	,	PUNCT	_	_	2	punct	_	Translit=,
 5	बे	बे	DET	_	PronType=Dem	6	det	_	LTranslit=be|Translit=be
-6	सुजुनायखौबो	सुजु	VERB	_	Case=Acc|Clitic=Bw|VerbForm=Vnoun	10	obj	_	LTranslit=suju|Translit=sujunaykhoubw
+6	सुजुनायखौबो	सुजुनाय	NOUN	_	Case=Acc|Clitic=Bw	10	obj	_	LTranslit=sujunai|Translit=sujunaykhoubw
 7	मोनसे	मोनसे	NUM	_	_	9	nummod	_	LTranslit=mwnse|Translit=mwnse
 8	हाइब्रिड	हाइब्रिद	ADJ	_	_	9	amod	_	Translit=haïbrid
 9	महरआव	महर	NOUN	_	Case=Loc	10	obl	_	LTranslit=mohor|Translit=mhraw
@@ -29441,7 +29441,7 @@
 14	अनलाइन	अनलाइन	NOUN	_	_	19	obl	_	LTranslit=online|Translit=online
 15	आरो	आरो	CCONJ	_	_	16	cc	_	LTranslit=arw|Translit=arw
 16	मोखांजों	मोखां	NOUN	_	Case=Ins	14	conj	_	LTranslit=mwkang|Translit=mwkhangjwng
-17	मोखां	मोखां	NOUN	_	_	16	compound	_	LTranslit=mwkang|Translit=mwkang
+17	मोखां	मोखां	NOUN	_	_	16	compound:redup	_	LTranslit=mwkang|Translit=mwkang
 18	बाहागो	बाहागो	NOUN	_	_	19	compound:lvc	_	LTranslit=bahagw|Translit=bahagw
 19	लानायखौ	ला	VERB	_	Case=Acc|VerbForm=Vnoun	21	obj	_	LTranslit=la|Translit=lanaikou
 20	जʼ	जʼ	ADV	_	_	21	advmod	_	LTranslit=jo|Translit=jo
@@ -29554,7 +29554,7 @@
 2	गावसोरनि	गाव	PRON	_	Case=Gen|Number=Plur|PronType=Prs|Reflex=Yes	3	nmod	_	LTranslit=gao|Translit=gawswrni
 3	गारियाव	गारि	NOUN	_	Case=Loc	5	obl	_	LTranslit=gari|Translit=gariao
 4	गावजोंगाव	गावजोंगाव	PRON	_	Case=Ins|Number=Sing|PronType=Prs|Reflex=Yes	5	obl	_	Translit=gawjwnggaw
-5	उनसंलायोब्ला	उनसं	VERB	_	Mood=Cnd|Tense=Pres|VerbForm=Fin|Voice=Rcp	10	advcl	_	LTranslit=unsong|SpaceAfter=No|Translit=unsonglaywbla
+5	उनसंलायोब्ला	उनसं	VERB	_	Mood=Cnd|Tense=Pres|VerbForm=Conv|Voice=Rcp	10	advcl	_	LTranslit=unsong|SpaceAfter=No|Translit=unsonglaywbla
 6	,	,	PUNCT	_	_	5	punct	_	Translit=,
 7	राजआ	राज	PROPN	_	Case=Nom	10	nsubj	_	LTranslit=raj|Translit=raja
 8	मीराखौ	मिरा	PROPN	_	Case=Acc	10	obj	_	LTranslit=mira|Translit=mirakhou
@@ -29610,7 +29610,7 @@
 32	गैयै	गैयै	ADJ	_	_	38	amod	_	LTranslit=gwiywi|SpaceAfter=No|Translit=gwiywi
 33	,	,	PUNCT	_	_	36	punct	_	Translit=,
 34	आरो	आरो	CCONJ	_	_	36	cc	_	LTranslit=arw|Translit=arw
-35	गोसो	गोसो	NOUN	_	_	36	obj	_	LTranslit=gwsw|Translit=gwsw
+35	गोसो	गोसो	NOUN	_	_	36	obl	_	LTranslit=gwsw|Translit=gwsw
 36	हमथा-हायि	हमथा-हायि	ADJ	_	_	32	conj	_	Translit=hmtha-hayi
 37	अनलायनायनि	अनलाय	VERB	_	Case=Gen|VerbForm=Vnoun	38	nmod	_	LTranslit=onlai|Translit=onlainaini
 38	खन्थाइ	खन्थाइ	NOUN	_	_	40	obl	_	LTranslit=kontai|Translit=kontai
@@ -29720,7 +29720,7 @@
 12	गारनानै	गार	VERB	_	VerbForm=Conv	16	advcl	_	LTranslit=gar|SpaceAfter=No|Translit=garnanwi
 13	)	)	PUNCT	_	_	12	punct	_	Translit=)
 14	आरो	आरो	CCONJ	_	_	15	cc	_	LTranslit=arw|Translit=arw
-15	गमआव	गम	NOUN	_	Case=Loc	16	obl	_	LTranslit=gom|Translit=gmaw
+15	गमआव	गम	NOUN	_	Case=Loc	3	conj	_	LTranslit=gom|Translit=gmaw
 16	गावनो-थोजासेब्लाबो	गावनो-थोजासे	ADJ	_	Clitic=Bw|Mood=Cnd	33	advcl	_	SpaceAfter=No|Translit=gawnw-thwjaseblabw
 17	,	,	PUNCT	_	_	16	punct	_	Translit=,
 18	बे	बे	DET	_	PronType=Dem	19	det	_	LTranslit=be|Translit=be
@@ -29732,9 +29732,9 @@
 24	जाग्रा	जाग्रा	NOUN	_	_	25	compound	_	LTranslit=jagra|Translit=jagra
 25	आबादफोर	आबाद	NOUN	_	Number=Plur	21	conj	_	LTranslit=abad|Translit=abadfwr
 26	गावनि	गाव	PRON	_	Case=Gen|Number=Sing|PronType=Prs|Reflex=Yes	27	nmod	_	LTranslit=gao|Translit=gaoni
-27	नांगौथिनि	नांगौथि	NOUN	_	Case=Gen	29	nmod	_	LTranslit=nangouti|Translit=nnggoutini
-28	50%	50%	NUM	_	_	29	nummod	_	Translit=50%
-29	सोखौ	सो	NOUN	_	Case=Acc	33	obj	_	LTranslit=sw|Translit=swkhou
+27	नांगौथिनि	नांगौथि	NOUN	_	Case=Gen	28	nmod	_	LTranslit=nangouti|Translit=nnggoutini
+28	50%	50%	NUM	_	_	33	obj	_	Translit=50%
+29	सोखौ	सो	PART	_	_	28	case	_	LTranslit=sw|Translit=swkhou
 30	बायजो	बायजो	NOUN	_	_	33	obl	_	LTranslit=baijw|Translit=baijw
 31	आरो	आरो	CCONJ	_	_	32	cc	_	LTranslit=arw|Translit=arw
 32	हादोरनिफ्राय	हादोर	NOUN	_	Case=Abl	30	conj	_	LTranslit=hadwr|Translit=hadwrniprai
@@ -29744,7 +29744,7 @@
 36	बेलायाव	बेला	NOUN	_	Case=Loc	38	obl	_	LTranslit=bela|Translit=belayao
 37	गावनि	गाव	PRON	_	Case=Gen|Number=Sing|PronType=Prs|Reflex=Yes	38	nmod	_	LTranslit=gao|Translit=gaoni
 38	जगायनायनि	जगाय	VERB	_	Case=Gen|VerbForm=Vnoun	39	nmod	_	LTranslit=jogai|Translit=jogainaini
-39	खावसेखौ	खावसे	PRON	_	Case=Acc|PronType=Dem	44	obj	_	LTranslit=kaose|Translit=kkaosekou
+39	खावसेखौ	खावसे	NOUN	_	Case=Acc	44	obj	_	LTranslit=kaose|Translit=kkaosekou
 40	बायजो	बायजो	NOUN	_	_	43	obl	_	LTranslit=baijw|Translit=baijw
 41	आरो	आरो	CCONJ	_	_	42	cc	_	LTranslit=arw|Translit=arw
 42	हादोरनिफ्राय	हादोर	NOUN	_	Case=Abl	40	conj	_	LTranslit=hadwr|Translit=hadwrniprai
@@ -29860,7 +29860,7 @@
 8	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	7	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 9	,	,	PUNCT	_	_	14	punct	_	Translit=,
 10	जरखायै	जरʼखायै	ADV	_	_	14	advmod	_	Translit=jrkhaywi
-11	1,000-2,500	1,000-2,500	NUM	_	_	13	nummod	_	Translit=1,000-2,500
+11	1,000-2,500	1,000-2,500	NUM	_	_	12	nummod	_	Translit=1,000-2,500
 12	फुट	फुट	NOUN	_	_	13	nmod	_	LTranslit=fut|Translit=phut
 13	जौथायनि	जौथाय	NOUN	_	Case=Gen	14	nmod	_	LTranslit=joutai|Translit=joutaini
 14	गेजेराव	गेजेर	NOUN	_	Case=Loc	7	obl	_	LTranslit=gejer|SpaceAfter=No|Translit=gejerao
@@ -29881,7 +29881,7 @@
 7	थाखाय	थाखाय	ADP	_	_	6	mark	_	LTranslit=takai|Translit=takai
 8	लोंजाथाव	लों	VERB	_	Mood=Pot|VerbForm=Part|Voice=Pass	9	acl	_	LTranslit=lwng|Translit=lwngjathaw
 9	दैखौ	दै	NOUN	_	Case=Acc	13	obj	_	LTranslit=dwi|Translit=dwikou
-10	मोननै	मोननै	NUM	_	_	11	nummod	_	LTranslit=mwnnwi|Translit=mwnnwi
+10	मोननै	मोननै	NUM	_	_	12	nummod	_	LTranslit=mwnnwi|Translit=mwnnwi
 11	गुदि	गुदि	ADJ	_	_	12	amod	_	LTranslit=gudi|Translit=gudi
 12	फुंखाफोरनिफ्राय	फुंखा	NOUN	_	Case=Abl|Number=Plur	13	obl	_	LTranslit=pungka|Translit=phungkhaphwrniphray
 13	मोनो	मोन	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=mwn|SpaceAfter=No|Translit=mwnw
@@ -29939,7 +29939,7 @@
 # source = wiki
 1	गोथां	गोथां	ADJ	_	_	2	amod	_	LTranslit=gwtang|Translit=gwtang
 2	नाखौ	ना	NOUN	_	Case=Acc	14	obj	_	LTranslit=na|Translit=nakou
-3	फ्रान्सआव	फ्रान्स	PROPN	_	Case=Loc	2	nmod	_	LTranslit=france|Translit=phransaw
+3	फ्रान्सआव	फ्रान्स	PROPN	_	Case=Loc	14	obl	_	LTranslit=france|Translit=phransaw
 4	आरो	आरो	CCONJ	_	_	10	cc	_	LTranslit=arw|Translit=arw
 5	गोरान	गोरान	ADJ	_	_	10	amod	_	LTranslit=gwran|Translit=gwran
 6	आरो	आरो	CCONJ	_	_	9	cc	_	LTranslit=arw|Translit=arw
@@ -30008,7 +30008,7 @@
 12	आरो	आरो	CCONJ	_	_	14	cc	_	LTranslit=arw|Translit=arw
 13	बिदुं	बिदुं	NOUN	_	_	14	obj	_	LTranslit=bidung|Translit=bidung
 14	सामलायनाय	सामलाय	VERB	_	VerbForm=Vnoun	11	conj	_	LTranslit=samlai|Translit=samlaynay
-15	बायदि	बायदि	ADP	_	_	14	case	_	LTranslit=baidi|Translit=baidi
+15	बायदि	बायदि	ADP	_	_	11	case	_	LTranslit=baidi|Translit=baidi
 16	गुनफोराव	गुन	NOUN	_	Case=Loc|Number=Plur	17	nmod	_	LTranslit=gun|Translit=gunphwraw
 17	फारागथिजों	फारागथि	NOUN	_	Case=Ins	23	obl	_	LTranslit=paragti|Translit=pharagthijwng
 18	खुननि	खुन	NOUN	_	Case=Gen	19	nmod	_	LTranslit=kun|Translit=kunni
@@ -30176,7 +30176,7 @@
 14	आसि	आसि	NOUN	_	_	15	compound	_	LTranslit=asi|Translit=asi
 15	मिलेट	मिलेट	NOUN	_	_	12	appos	_	SpaceAfter=No|Translit=milet
 16	)	)	PUNCT	_	_	15	punct	_	Translit=)
-17	आरो	आरो	CCONJ	_	_	19	cc	_	LTranslit=arw|Translit=arw
+17	आरो	आरो	CCONJ	_	_	20	cc	_	LTranslit=arw|Translit=arw
 18	गुबुन	गुबुन	ADJ	_	_	19	amod	_	LTranslit=gubun|Translit=gubun
 19	आदारनि	आदार	NOUN	_	Case=Gen	20	nmod	_	LTranslit=adar|Translit=adarni
 20	आबादफोरखौबो	आबाद	NOUN	_	Case=Acc|Clitic=Bw|Number=Plur	6	conj	_	LTranslit=abad|Translit=abadphwrkhoubw
@@ -30221,7 +30221,7 @@
 29	रोजा	रोजा	NUM	_	_	28	compound:redup	_	LTranslit=rwja|Translit=rwja
 30	भारतारिफोरखौ	भारतारि	NOUN	_	Case=Acc|Number=Plur	31	obj	_	Translit=bhartariphwrkhou
 31	बुथारनो	बुथार	VERB	_	VerbForm=Inf	32	xcomp	_	LTranslit=buthar|Translit=butharnw
-32	हागौ	हा	VERB	_	Mood=Cnd|VerbForm=Fin	25	advcl	_	LTranslit=ha|SpaceAfter=No|Translit=hagou
+32	हागौ	हा	VERB	_	Mood=Cnd|VerbForm=Fin	25	parataxis	_	LTranslit=ha|SpaceAfter=No|Translit=hagou
 33	।	।	PUNCT	_	_	4	punct	_	Translit=।
 
 # sent_id = gen-0698
@@ -30256,7 +30256,7 @@
 24	हारजों	हार	NOUN	_	Case=Ins	20	conj	_	LTranslit=har|Translit=harjwng
 25	जोबोदैनो	जोबोदै	ADV	_	Clitic=Nw	27	advmod	_	Translit=jwbwdwinw
 26	गोहोम	गोहोम	NOUN	_	_	27	compound:lvc	_	LTranslit=gwhwm|Translit=gwhwm
-27	खोख्लैजानाय	खोख्लै	VERB	_	VerbForm=Part|Voice=Pass	9	acl:relcl	_	LTranslit=kwklwi|SpaceAfter=No|Translit=khwkhlwijanay
+27	खोख्लैजानाय	खोख्लै	VERB	_	VerbForm=Vnoun|Voice=Pass	9	acl:relcl	_	LTranslit=kwklwi|SpaceAfter=No|Translit=khwkhlwijanay
 28	।	।	PUNCT	_	_	10	punct	_	Translit=।
 
 # sent_id = gen-0700
@@ -30484,17 +30484,17 @@
 18	गाहायसिनाव	गाहाय	ADJ	_	Case=Loc|Degree=Cmp	20	nmod	_	LTranslit=gahai|Translit=gahaisinao
 19	43°-46°	43°-46°	NUM	_	_	20	nummod	_	Translit=43°-46°
 20	फारेनहाइट	फारेनहाइट	NOUN	_	_	11	conj	_	Translit=pharenhaït
-21	एबा	एबा	CCONJ	_	_	22	cc	_	LTranslit=eba|Translit=eba
+21	एबा	एबा	CCONJ	_	_	23	cc	_	LTranslit=eba|Translit=eba
 22	6°-8°	6°-8°	NUM	_	_	23	nummod	_	Translit=6°-8°
 23	सेन्टिग्रेड	सेन्टिग्रेड	NOUN	_	_	20	conj	_	SpaceAfter=No|Translit=sentigred
 24	)	)	PUNCT	_	_	11	punct	_	Translit=)
 25	आरो	आरो	CCONJ	_	_	32	cc	_	LTranslit=arw|Translit=arw
 26	रोजा	रोजा	ADJ	_	_	27	amod	_	LTranslit=rwja|Translit=rwja
-27	अखा	अखा	NOUN	_	_	32	obj	_	LTranslit=oka|Translit=oka
-28	आरो	आरो	CCONJ	_	_	31	cc	_	LTranslit=arw|Translit=arw
+27	अखा	अखा	NOUN	_	_	31	nmod	_	LTranslit=oka|Translit=oka
+28	आरो	आरो	CCONJ	_	_	30	cc	_	LTranslit=arw|Translit=arw
 29	गोबां	गोबां	ADJ	_	_	30	amod	_	LTranslit=gwbang|Translit=gwbang
-30	सिदोबथिनि	सिदोबथि	NOUN	_	Case=Gen	31	nmod	_	LTranslit=sidwbti|Translit=sidwbtini
-31	मोनदांथि	मोनदांथि	NOUN	_	_	27	conj	_	LTranslit=mwndangti|Translit=mwndangti
+30	सिदोबथिनि	सिदोबथि	NOUN	_	Case=Gen	27	conj	_	LTranslit=sidwbti|Translit=sidwbtini
+31	मोनदांथि	मोनदांथि	NOUN	_	_	32	compound:lvc	_	LTranslit=mwndangti|Translit=mwndangti
 32	मोनो	मोन	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	5	conj	_	LTranslit=mwn|SpaceAfter=No|Translit=mwnw
 33	।	।	PUNCT	_	_	5	punct	_	Translit=।
 
@@ -30518,7 +30518,7 @@
 12	बांसिन	बांसिन	ADJ	_	_	5	conj	_	LTranslit=bangsin|Translit=bangsin
 13	अखा	अखा	NOUN	_	_	14	nsubj	_	LTranslit=oka|Translit=oka
 14	हानाया	हा	VERB	_	Case=Nom|VerbForm=Vnoun	23	csubj	_	LTranslit=ha|Translit=hanaya
-15	बांग्रिं	बांग्रिं	NOUN	_	_	16	obj	_	LTranslit=bangring|Translit=bangring
+15	बांग्रिं	बांग्रिं	NOUN	_	_	16	nsubj	_	LTranslit=bangring|Translit=bangring
 16	मावनाय	माव	VERB	_	VerbForm=Vnoun	20	obj	_	LTranslit=mao|Translit=maonai
 17	आरो	आरो	CCONJ	_	_	19	cc	_	LTranslit=arw|Translit=arw
 18	दैबाना	दैबाना	NOUN	_	_	19	xcomp	_	LTranslit=dwibana|Translit=dwibana
@@ -30564,7 +30564,7 @@
 27	सायखʼजानाय	सायखʼ	VERB	_	VerbForm=Vnoun|Voice=Pass	12	parataxis	_	LTranslit=saiko|Translit=saykhojanay
 28	आरो	आरो	CCONJ	_	_	34	cc	_	LTranslit=arw|Translit=arw
 29	मोन	मोन	NOUN	_	_	33	clf	_	LTranslit=mwn|Translit=mwn
-30	8	8	NUM	_	_	31	nummod	_	Translit=8
+30	8	8	NUM	_	_	33	nummod	_	Translit=8
 31	जुथाइ	जुथाइ	NOUN	_	_	32	compound	_	LTranslit=jutai|Translit=jutai
 32	हायुं	हायुं	NOUN	_	_	33	compound	_	LTranslit=haiung|Translit=haiung
 33	आवथा	आवथा	NOUN	_	_	34	nsubj	_	LTranslit=aota|Translit=aota
@@ -30627,17 +30627,17 @@
 # domain = governments
 # source = wiki
 1	माद्रासनि	माद्रास	PROPN	_	Case=Gen	2	nmod	_	LTranslit=madras|Translit=madrasni
-2	उखिल	उकील	NOUN	_	_	5	nmod	_	LTranslit=ukil|Translit=ukhil
-3	टि	टि	PROPN	_	Abbr=Yes	5	compound	_	LTranslit=tea|SpaceAfter=No|Translit=te
+2	उखिल	उकील	NOUN	_	_	3	compound	_	LTranslit=ukil|Translit=ukhil
+3	टि	टि	PROPN	_	Abbr=Yes	6	nmod	_	LTranslit=tea|SpaceAfter=No|Translit=te
 4	.	.	PUNCT	_	_	3	punct	_	Translit=.
-5	रांगाचारिनि	रांगाचारि	PROPN	_	Case=Gen	6	nmod	_	Translit=ranggasarini
+5	रांगाचारिनि	रांगाचारि	PROPN	_	Case=Gen	3	flat	_	Translit=ranggasarini
 6	दैदेन्नायाव	दैदेन	VERB	_	Case=Loc|VerbForm=Vnoun	13	obl	_	LTranslit=dwiden|Translit=dwidennayaw
 7	आइ.सि.सि.आव	आइ.सि.सि.	PROPN	_	Abbr=Yes|Case=Loc	13	obl	_	LTranslit=ai.si.si.|Translit=ai.si.si.aw
 8	साथाम	साथाम	NUM	_	_	9	nummod	_	LTranslit=satam|Translit=satam
 9	इंराज	इंराज	NOUN	_	_	13	nsubj	_	LTranslit=ingraj|Translit=ingraj
 10	आरो	आरो	CCONJ	_	_	12	cc	_	LTranslit=arw|Translit=arw
 11	साथाम	साथाम	NUM	_	_	12	nummod	_	LTranslit=satam|Translit=satam
-12	भारतारि	भारतारी	ADJ	_	_	9	conj	_	LTranslit=barotari|NewLemma=Yes|Translit=bhartari
+12	भारतारि	भारतारी	NOUN	_	_	9	conj	_	LTranslit=barotari|NewLemma=Yes|Translit=bhartari
 13	दंमोन	दं	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dongmwn
 14	।	।	PUNCT	_	_	13	punct	_	Translit=।
 
@@ -30703,7 +30703,7 @@
 10	,	,	PUNCT	_	_	18	punct	_	Translit=,
 11	मानोना	मानोना	SCONJ	_	_	18	mark	_	LTranslit=manwna|Translit=manwna
 12	बिथांमोननि	बि	PRON	_	Case=Gen|Number=Plur|Person=3|Polite=Elev|PronType=Prs	13	nmod	_	LTranslit=bi|Translit=bbitangmwnni
-13	नोगोरारि	नोगोरारि	NOUN	_	_	14	xcomp	_	LTranslit=nwgwrari|Translit=nwgwrari
+13	नोगोरारि	नोगोरारि	NOUN	_	_	14	obj	_	LTranslit=nwgwrari|Translit=nwgwrari
 14	मोननो	मोन	VERB	_	VerbForm=Inf	16	advcl	_	LTranslit=mwn|Translit=mwnnw
 15	थाखाय	थाखाय	ADP	_	_	14	mark	_	LTranslit=takai|Translit=takai
 16	थाखानाय	थाखा	VERB	_	VerbForm=Part	17	acl	_	LTranslit=taka|Translit=takanai
@@ -30903,7 +30903,7 @@
 1	बांसिन	बांसिन	ADJ	_	_	3	amod	_	LTranslit=bangsin|Translit=bangsin
 2	भारतारि	भारतारि	ADJ	_	_	3	amod	_	LTranslit=bharatari|NewLemma=Yes|Translit=bhartari
 3	रायजोफोरा	राइजो	NOUN	_	Case=Nom|Number=Plur	13	nsubj	_	LTranslit=raijw|Translit=rayjwphwra
-4	सि.बि.आइ.खौ	सि.बि.आइ.	PROPN	_	Abbr=Yes|Case=Acc	13	iobj	_	Translit=si.bi.ai.khou
+4	सि.बि.आइ.खौ	सि.बि.आइ.	PROPN	_	Abbr=Yes|Case=Acc	13	obj	_	Translit=si.bi.ai.khou
 5	गावसिनि	गाव	PRON	_	Case=Gen|Number=Plur|PronType=Prs|Reflex=Yes	6	nmod	_	LTranslit=gao|Translit=gawsini
 6	ओनसोलनि	ओनसोल	NOUN	_	Case=Gen	7	nmod	_	LTranslit=wnswl|Translit=wnswlni
 7	सिङाव	सिं	NOUN	_	Case=Loc	9	obl	_	LTranslit=sing|Translit=singao
@@ -30911,7 +30911,7 @@
 9	नायबिजिरनो	नायबिजिर	VERB	_	VerbForm=Inf	13	advcl	_	LTranslit=naibijir|Translit=naybijirnw
 10	थाखाय	थाखाय	ADP	_	_	9	mark	_	LTranslit=takai|Translit=takai
 11	सरासनस्रा	सरासनस्रा	ADJ	_	_	12	amod	_	LTranslit=sorasonsra|Translit=sorasonsra
-12	गनायथि	गनायथि	NOUN	_	_	13	obj	_	LTranslit=gonaiti|Translit=gonaiti
+12	गनायथि	गनायथि	NOUN	_	_	13	compound:lvc	_	LTranslit=gonaiti|Translit=gonaiti
 13	होदोंमोन	हो	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=hw|SpaceAfter=No|Translit=hwdwngmwn
 14	।	।	PUNCT	_	_	13	punct	_	Translit=।
 
@@ -31035,10 +31035,10 @@
 18	आरो	आरो	CCONJ	_	_	19	cc	_	LTranslit=arw|Translit=arw
 19	हादोरफोरनि	हादोर	NOUN	_	Case=Gen|Number=Plur	17	conj	_	LTranslit=hadwr|Translit=hadwrfwrni
 20	गेजेराव	गेजेर	NOUN	_	Case=Loc	28	obl	_	LTranslit=gejer|Translit=gejerao
-21	खौसेथि	खौसेथि	NOUN	_	_	24	nmod	_	LTranslit=kouseti|Translit=kouseti
-22	आरो	आरो	CCONJ	_	_	23	cc	_	LTranslit=arw|Translit=arw
-23	एसियाननि	एसियान	NOUN	_	Case=Gen	21	conj	_	LTranslit=asian|Translit=asianni
-24	सुबंफोरा	सुबुं	NOUN	_	Case=Nom|Number=Plur|Typo=Yes	28	nsubj	_	LTranslit=subung|Translit=subongphwra
+21	खौसेथि	खौसेथि	NOUN	_	_	28	nsubj	_	LTranslit=kouseti|Translit=kouseti
+22	आरो	आरो	CCONJ	_	_	24	cc	_	LTranslit=arw|Translit=arw
+23	एसियाननि	एसियान	PROPN	_	Case=Gen	24	nmod	_	LTranslit=asian|Translit=asianni
+24	सुबंफोरा	सुबुं	NOUN	_	Case=Nom|Number=Plur|Typo=Yes	21	conj	_	LTranslit=subung|Translit=subongphwra
 25	मोनसे	मोनसे	NUM	_	_	27	nummod	_	LTranslit=mwnse|Translit=mwnse
 26	सरासनस्रा	सरासनस्रा	ADJ	_	_	27	amod	_	LTranslit=sorasonsra|Translit=sorasonsra
 27	सिनायथि	सिनायथि	NOUN	_	_	28	obj	_	LTranslit=sinaiti|Translit=sinaiti
@@ -31085,7 +31085,7 @@
 7	बि.आर.ए.आइ	बि.आर.ए.आइ	PROPN	_	Abbr=Yes	1	appos	_	SpaceAfter=No|Translit=bi.ar.e.ai
 8	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No|Translit=.
 9	)	)	PUNCT	_	_	7	punct	_	Translit=)
-10	फोलेरफारियारि	फोलेरफारियारि	ADJ	_	_	12	amod	_	Translit=phwlerphariyari
+10	फोलेरफारियारि	फोलेरफारियारि	ADJ	_	_	11	amod	_	Translit=phwlerphariyari
 11	महर	महर	NOUN	_	_	12	obj	_	LTranslit=mohor|Translit=mohor
 12	सोलायनाय	सोलाय	VERB	_	VerbForm=Part	13	acl	_	LTranslit=swlai|Translit=swlainai
 13	जिबफोरजों	जिब	NOUN	_	Case=Ins|Number=Plur	28	obl	_	LTranslit=jib|Translit=jibphwrjwng
@@ -31150,7 +31150,7 @@
 12	रजनिकान्त	रजनिकान्त	PROPN	_	_	0	root	_	LTranslit=rajinikanth|Translit=rjnikant
 13	सिंह	सिंह	PROPN	_	_	12	flat	_	LTranslit=singh|SpaceAfter=No|Translit=singh
 14	,	,	PUNCT	_	_	22	punct	_	Translit=,
-15	जाय	जाय	PRON	_	PronType=Rel	22	obj	_	LTranslit=jai|Translit=jai
+15	जाय	जाय	PRON	_	PronType=Rel	22	nsubj:pass	_	LTranslit=jai|Translit=jai
 16	2019	2019	NUM	_	_	17	nummod	_	Translit=2019
 17	मायथाइनि	मायथाइ	NOUN	_	Case=Gen	21	nmod	_	LTranslit=maitai|Translit=maitaini
 18	अडिशा	अडिशा	PROPN	_	_	20	compound	_	LTranslit=odisha|Translit=odisha
@@ -31165,7 +31165,7 @@
 27	आयेन	आयेन	NOUN	_	_	28	compound	_	LTranslit=ayen|Translit=ayen
 28	आफादनि	आफाद	NOUN	_	Case=Gen	30	nmod	_	LTranslit=apad|Translit=apadni
 29	लेङाइ	लेङाइ	NOUN	_	_	30	compound	_	LTranslit=lengai|Translit=lengai
-30	बुंथिगिरि	बुंथिगिरि	NOUN	_	_	31	obj	_	LTranslit=bungtigiri|Translit=bungtigiri
+30	बुंथिगिरि	बुंथिगिरि	NOUN	_	_	31	xcomp	_	LTranslit=bungtigiri|Translit=bungtigiri
 31	सायखʼजादोंमोन	सायखʼ	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	22	conj	_	LTranslit=saiko|SpaceAfter=No|Translit=saykhojadwngmwn
 32	।	।	PUNCT	_	_	12	punct	_	Translit=।
 
@@ -31196,7 +31196,7 @@
 19	इउ.आइ.आइ.टि.एस.एल	इउ.आइ.आइ.टि.एस.एल	PROPN	_	Abbr=Yes	13	appos	_	SpaceAfter=No|Translit=iu.ai.ai.ti.es.el
 20	.	.	PUNCT	_	_	19	punct	_	SpaceAfter=No|Translit=.
 21	)	)	PUNCT	_	_	19	punct	_	Translit=)
-22	बायदि	बायदि	ADP	_	_	13	case	_	LTranslit=baidi|Translit=baidi
+22	बायदि	बायदि	ADP	_	_	1	case	_	LTranslit=baidi|Translit=baidi
 23	मानगोनां	मानगोनां	ADJ	_	_	24	amod	_	Translit=mangwnang
 24	फसंथानफोरखौ	फसंथान	NOUN	_	Case=Acc|Number=Plur	46	obj	_	LTranslit=posongtan|Translit=phsongthanphwrkhou
 25	इनकाम	इनकाम	NOUN	_	_	26	compound	_	LTranslit=income|Translit=income
@@ -31215,7 +31215,7 @@
 38	खाख्रिफोरखौ	खाख्रि	NOUN	_	Case=Acc|Number=Plur	40	obj	_	LTranslit=kakri|Translit=kkhhhkrifwrkou
 39	फोरमान	फोरमान	NOUN	_	_	40	compound:lvc	_	LTranslit=pwrman|Translit=pwrman
 40	खालामनो	खालाम	VERB	_	VerbForm=Inf	30	conj	_	LTranslit=kalam|Translit=khalamnw
-41	थाखाय	थाखाय	ADP	_	_	40	mark	_	LTranslit=takai|Translit=takai
+41	थाखाय	थाखाय	ADP	_	_	30	mark	_	LTranslit=takai|Translit=takai
 42	मेनेज	मेनेज	NOUN	_	_	44	compound	_	LTranslit=manage|Translit=manage
 43	सार्भिस	सार्भिस	NOUN	_	_	44	compound	_	LTranslit=service|Translit=cerbis
 44	प्रभाइदार	प्रभाइदार	NOUN	_	_	46	obl	_	Translit=prbhaïdar
@@ -31360,7 +31360,7 @@
 18	1971-1976	1971-1976	NUM	_	_	19	nummod	_	Translit=1971-1976
 19	मायथाइनि	मायथाइ	NOUN	_	Case=Gen	20	nmod	_	LTranslit=maitai|Translit=maitaini
 20	समफारिखौ	समफारि	NOUN	_	Case=Acc	21	obj	_	Translit=smpharikhou
-21	गारनानै	गार	VERB	_	VerbForm=Conv	8	advcl	_	LTranslit=gar|Translit=garnanwi
+21	गारनानै	गार	VERB	_	VerbForm=Conv	16	advcl	_	LTranslit=gar|Translit=garnanwi
 22	जेब्ला	जेब्ला	SCONJ	_	_	32	mark	_	LTranslit=jebla|Translit=jebla
 23	प्रग्रेसिभ	प्रग्रेसिभ	PROPN	_	_	32	nsubj	_	Translit=prgresibh
 24	लेबार	लेबर	PROPN	_	_	23	flat	_	LTranslit=labour|Translit=lebar
@@ -31398,7 +31398,7 @@
 16	आरो	आरो	CCONJ	_	_	17	cc	_	LTranslit=arw|Translit=arw
 17	गेजेरारि	गेजेरारि	ADJ	_	_	18	amod	_	LTranslit=gejerari|Translit=gejerari
 18	थाखोनि	थाखो	NOUN	_	Case=Gen	15	conj	_	LTranslit=takw|Translit=takwni
-19	बिथिगिरिफोर	बिथिगिरि	NOUN	_	Number=Plur	40	nsubj	_	Translit=bithigiriphwr
+19	बिथिगिरिफोर	बिथिगिरि	NOUN	_	Number=Plur	24	nmod	_	Translit=bithigiriphwr
 20	आरो	आरो	CCONJ	_	_	23	cc	_	LTranslit=arw|Translit=arw
 21	बेसोरनि	बे	PRON	_	Case=Gen|Number=Plur|PronType=Dem	23	nmod	_	LTranslit=be|Translit=beswrni
 22	नोगोरारि	नोगोरारि	ADJ	_	_	23	amod	_	LTranslit=nwgwrari|Translit=nwgwrari
@@ -31408,7 +31408,7 @@
 26	गाव	गाव	PRON	_	Case=Nom|Number=Sing|PronType=Prs|Reflex=Yes	25	compound:redup	_	LTranslit=gao|Translit=gao
 27	जुजिलायनायनि	जुजि	VERB	_	Case=Gen|VerbForm=Vnoun|Voice=Rcp	40	obl	_	LTranslit=juji|Translit=jujilaynayni
 28	अनगायैबो	अनगायै	ADP	_	Clitic=Bw	27	case	_	LTranslit=ongaywi|Translit=ongaywibw
-29	गोहो	गोहो	NOUN	_	_	36	nmod	_	LTranslit=gwhw|Translit=gwhw
+29	गोहो	गोहो	NOUN	_	_	36	obl	_	LTranslit=gwhw|Translit=gwhw
 30	आरो	आरो	CCONJ	_	_	31	cc	_	LTranslit=arw|Translit=arw
 31	मुलाम्फानि	मुलामफा	NOUN	_	Case=Gen	29	conj	_	LTranslit=mulampa|Translit=mulamphani
 32	थाखाय	थाखाय	ADP	_	_	29	case	_	LTranslit=takai|Translit=takai
@@ -31447,7 +31447,7 @@
 17	गुबुन	गुबुन	ADJ	_	_	20	amod	_	LTranslit=gubun|Translit=gubun
 18	गुबुन	गुबुन	ADJ	_	_	17	compound:redup	_	LTranslit=gubun|Translit=gubun
 19	नोगोर	नोगोर	NOUN	_	_	20	compound	_	LTranslit=nwgwr|Translit=nwgwr
-20	खुंथाइ	खुंथाइ	NOUN	_	_	45	nmod	_	LTranslit=kungtai|SpaceAfter=No|Translit=kungtai
+20	खुंथाइ	खुंथाइ	NOUN	_	_	43	nmod	_	LTranslit=kungtai|SpaceAfter=No|Translit=kungtai
 21	,	,	PUNCT	_	_	24	punct	_	Translit=,
 22	थिजानाय	थि	VERB	_	VerbForm=Part|Voice=Pass	23	acl	_	LTranslit=ti|Translit=thijanay
 23	ओनसोल	ओनसोल	NOUN	_	_	24	compound	_	LTranslit=wnswl|Translit=wnswl
@@ -31469,8 +31469,8 @@
 39	गुबुन	गुबुन	ADJ	_	_	38	compound:redup	_	LTranslit=gubun|Translit=gubun
 40	रायजोआरि	राइजोआरि	ADJ	_	_	42	amod	_	LTranslit=raijwari|Translit=rayjwari
 41	नेहाथारि	नेहाथारि	NOUN	_	_	42	compound	_	LTranslit=nehatari|Translit=nehatari
-42	मावखʼगिरिनि	मावखगिरि	NOUN	_	Case=Gen	43	nmod	_	LTranslit=maokgiri|Translit=mawkhogirini
-43	सिङाव	सिं	NOUN	_	Case=Loc	20	conj	_	LTranslit=sing|Translit=singao
+42	मावखʼगिरिनि	मावखगिरि	NOUN	_	Case=Gen	20	conj	_	LTranslit=maokgiri|Translit=mawkhogirini
+43	सिङाव	सिं	NOUN	_	Case=Loc	45	nmod	_	LTranslit=sing|Translit=singao
 44	वार्ड	वार्ड	NOUN	_	_	45	compound	_	LTranslit=ward|Translit=ward
 45	मावखʼगिरि	मावखगिरि	NOUN	_	_	12	conj	_	LTranslit=maokgiri|Translit=mawkhogiri
 46	महरै	महरै	ADP	_	_	12	case	_	Translit=mhrwi
@@ -31601,7 +31601,7 @@
 5	रोगायो	रोगा	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	23	advcl	_	LTranslit=rwga|Translit=rwgayw
 6	आरो	आरो	CCONJ	_	_	8	cc	_	LTranslit=arw|Translit=arw
 7	मोन्दाङारि	मोन्दाङारि	ADJ	_	_	8	amod	_	Translit=mwndangari
-8	रोदाफोर	रोदा	NOUN	_	Number=Plur	5	conj	_	LTranslit=rwda|SpaceAfter=No|Translit=rwdapwr
+8	रोदाफोर	रोदा	NOUN	_	Number=Plur	4	conj	_	LTranslit=rwda|SpaceAfter=No|Translit=rwdapwr
 9	,	,	PUNCT	_	_	13	punct	_	Translit=,
 10	जायफ्रा	जाय	PRON	_	Case=Nom|Number=Plur|PronType=Rel	13	nsubj	_	LTranslit=jai|Translit=jayphra
 11	पेल्बिक	पेल्बिक	ADJ	_	_	12	amod	_	Translit=pelbik
@@ -31635,9 +31635,9 @@
 8	गुदुं	गुदुं	NOUN	_	_	11	obl	_	LTranslit=gudung|Translit=gudung
 9	आरो	आरो	CCONJ	_	_	10	cc	_	LTranslit=arw|Translit=arw
 10	गुसुजों	गुसु	NOUN	_	Case=Ins	8	conj	_	LTranslit=gusu|Translit=gusujwng
-11	मोनदांथिगोनां	मोनदांथिगोनां	ADJ	_	_	12	amod	_	Translit=mwndangthigwnang
-12	बिसोम	बिसोम	NOUN	_	_	13	obj	_	LTranslit=biswm|Translit=biswm
-13	जोबनायफोरखौ	जोब	VERB	_	Case=Acc|Number=Plur|VerbForm=Vnoun	15	obj	_	LTranslit=jwb|Translit=jjhhwbhhnyfwrkou
+11	मोनदांथिगोनां	मोनदांथिगोनां	ADJ	_	_	13	amod	_	Translit=mwndangthigwnang
+12	बिसोम	बिसोम	NOUN	_	_	13	compound	_	LTranslit=biswm|Translit=biswm
+13	जोबनायफोरखौ	जोबनाय	NOUN	_	Case=Acc|Number=Plur	15	obj	_	LTranslit=jwbnai|Translit=jjhhwbhhnyfwrkou
 14	थुलुंगा	थुलुंगा	NOUN	_	_	15	compound:lvc	_	LTranslit=tulunga|Translit=tulunga
 15	होयो	हो	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	4	parataxis	_	LTranslit=hw|SpaceAfter=No|Translit=hww
 16	,	,	PUNCT	_	_	27	punct	_	Translit=,
@@ -31647,13 +31647,13 @@
 20	बेरेखा	बेरेखा	NOUN	_	_	22	obl	_	LTranslit=bereka|Translit=bereka
 21	महरै	महरै	ADP	_	_	20	case	_	Translit=mhrwi
 22	दिन्थिनायजों	दिन्थि	VERB	_	Case=Ins|VerbForm=Vnoun	27	obl	_	LTranslit=dinti|Translit=dinthinayjwng
-23	गोख्रै	गोख्रै	ADJ	_	_	24	xcomp	_	LTranslit=gwkrwi|Translit=gwkrwi
+23	गोख्रै	गोख्रै	ADV	_	_	24	advmod	_	LTranslit=gwkrwi|Translit=gwkrwi
 24	फुनब्ला	फुन	VERB	_	Mood=Cnd|VerbForm=Conv	27	advcl	_	LTranslit=pun|Translit=phunbla
 25	दुंब्रुद	दुंब्रुद	ADJ	_	_	26	amod	_	Translit=dungbrud
 26	मोनदांथि	मोनदांथि	NOUN	_	_	27	obj	_	LTranslit=mwndangti|Translit=mwndangti
 27	सोमजिहोयो	सोमजि	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Cau	4	parataxis	_	LTranslit=swmji|Translit=swmjihwyw
 28	एबा	एबा	CCONJ	_	_	34	cc	_	LTranslit=eba|Translit=eba
-29	लासै	लासै	ADJ	_	_	30	xcomp	_	LTranslit=laswi|Translit=laswi
+29	लासै	लासै	ADV	_	_	30	advmod	_	LTranslit=laswi|Translit=laswi
 30	फुनब्ला	फुन	VERB	_	Mood=Cnd|VerbForm=Conv	34	advcl	_	LTranslit=pun|Translit=phunbla
 31	मोनसे	मोनसे	NUM	_	_	33	nummod	_	LTranslit=mwnse|Translit=mwnse
 32	गुसु	गुसु	ADJ	_	_	33	amod	_	LTranslit=gusu|Translit=gusu
@@ -31988,8 +31988,8 @@
 10	लोगो-लोगो	लोगो-लोगो	ADP	_	_	9	case	_	SpaceAfter=No|Translit=lwgw-lwgw
 11	,	,	PUNCT	_	_	22	punct	_	Translit=,
 12	बियो	बि	PRON	_	Case=Nom|Number=Sing|Person=3|PronType=Prs	22	nsubj	_	LTranslit=bi|Translit=biyw
-13	खौरां	खौरां	NOUN	_	_	14	compound	_	LTranslit=kourang|Translit=kourang
-14	दैथाइ	दैथाइ	NOUN	_	_	15	nmod	_	Translit=dwithaï
+13	खौरां	खौरां	NOUN	_	_	14	obj	_	LTranslit=kourang|Translit=kourang
+14	दैथाइ	दैथाइ	VERB	_	_	15	compound	_	Translit=dwithaï
 15	हरग्रा	हरग्रा	ADJ	_	_	16	amod	_	LTranslit=horgra|Translit=horgra
 16	आर.एन.ए.	आर.एन.ए.	NOUN	_	Abbr=Yes	21	compound	_	Translit=ar.en.e.
 17	(	(	PUNCT	_	_	18	punct	_	SpaceAfter=No|Translit=(
@@ -32017,7 +32017,7 @@
 2	जाहोनफोरनि	जाहोन	NOUN	_	Case=Gen|Number=Plur	12	obl	_	LTranslit=jahwn|Translit=jahwnfwrni
 3	थाखाय	थाखाय	ADP	_	_	2	case	_	LTranslit=takai|SpaceAfter=No|Translit=takai
 4	,	,	PUNCT	_	_	2	punct	_	Translit=,
-5	आथोन	आथोन	NOUN	_	_	6	obl	_	LTranslit=atwn|Translit=atwn
+5	आथोन	आथोन	NOUN	_	_	6	obj	_	LTranslit=atwn|Translit=atwn
 6	गोरोबफेरैखौ	गोरोब	VERB	_	Case=Acc|Polarity=Neg|VerbForm=Vnoun	11	obj	_	LTranslit=gwrwb|Translit=gwrwbpherwikhou
 7	हाइमेन	हाइमेन	NOUN	_	_	9	obj	_	Translit=haïmen
 8	आनजाद	आन्जाद	NOUN	_	_	9	compound:lvc	_	LTranslit=anjad|Translit=anjad
@@ -32063,7 +32063,7 @@
 # domain = health
 # source = wiki
 1	माखासे	माखासे	DET	_	PronType=Ind	2	det	_	LTranslit=makase|Translit=makase
-2	फरायसंनायफोरा	फरायसं	VERB	_	Case=Nom|Number=Plur|VerbForm=Vnoun	3	nsubj	_	Translit=phraysongnayphwra
+2	फरायसंनायफोरा	फराय	VERB	_	Case=Nom|Number=Plur|VerbForm=Vnoun	3	nsubj	_	Translit=phraysongnayphwra
 3	दिन्थिबाय	दिन्थि	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=dinti|Translit=dintibai
 4	दि	दि	SCONJ	_	_	15	mark	_	LTranslit=di|Translit=di
 5	बांनाय	बां	VERB	_	VerbForm=Part	8	acl	_	LTranslit=bang|Translit=bangnai
@@ -32086,20 +32086,20 @@
 # domain = health
 # source = wiki
 1	बे	बे	DET	_	PronType=Dem	2	det	_	LTranslit=be|Translit=be
-2	भेक्सिनफोरा	भेकसिन	NOUN	_	Case=Nom|Number=Plur	10	nsubj	_	LTranslit=vaccine|Translit=bheksinphwra
+2	भेक्सिनफोरा	भेकसिन	NOUN	_	Case=Nom|Number=Plur	10	obl	_	LTranslit=vaccine|Translit=bheksinphwra
 3	एक्टिभेट	एक्टिभेट	NOUN	_	_	4	compound:lvc	_	LTranslit=activate|Translit=activate
 4	खालामजायि	खालाम	VERB	_	Polarity=Neg|VerbForm=Part|Voice=Pass	9	acl	_	LTranslit=kalam|Translit=khalamjayi
 5	(	(	PUNCT	_	_	6	punct	_	SpaceAfter=No|Translit=(
 6	बुथारजानाय	बुथार	VERB	_	VerbForm=Part|Voice=Pass	4	appos	_	LTranslit=buthar|SpaceAfter=No|Translit=butharjanay
 7	)	)	PUNCT	_	_	6	punct	_	Translit=)
 8	इनफ्लुयेन्जा	इनफ्लुयेन्जा	NOUN	_	_	9	compound	_	Translit=inphluyenja
-9	भायरास	भाइरास	NOUN	_	_	10	obj	_	LTranslit=virus|Translit=bhayras
+9	भायरास	भाइरास	NOUN	_	_	10	nsubj	_	LTranslit=virus|Translit=bhayras
 10	थायो	था	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=ta|Translit=thayw
 11	एबा	एबा	CCONJ	_	_	15	cc	_	LTranslit=eba|Translit=eba
 12	लोरबां	लोरबां	ADJ	_	_	13	xcomp	_	LTranslit=lwrbang|Translit=lwrbang
 13	खालामजानाय	खालाम	VERB	_	VerbForm=Part|Voice=Pass	15	acl	_	LTranslit=kalam|Translit=khalamjanay
 14	गोथां	गोथां	ADJ	_	_	15	amod	_	LTranslit=gwtang|Translit=gwtang
-15	भायरासफोर	भाइरास	NOUN	_	Number=Plur	10	conj	_	LTranslit=virus|SpaceAfter=No|Translit=bhayrasphwr
+15	भायरासफोर	भाइरास	NOUN	_	Number=Plur	9	conj	_	LTranslit=virus|SpaceAfter=No|Translit=bhayrasphwr
 16	,	,	PUNCT	_	_	21	punct	_	Translit=,
 17	जाय	जाय	PRON	_	PronType=Rel	21	nsubj	_	LTranslit=jai|Translit=jai
 18	इनफ्लुयेनजाखौ	इनफ्लुयेनजा	NOUN	_	Case=Acc	20	obj	_	Translit=inphluyenjakhou
@@ -32121,7 +32121,7 @@
 5	900सो	900	NUM	_	Clitic=Sw	8	nummod	_	LTranslit=900|Translit=900सो
 6	हादोरारि	हादोरारि	ADJ	_	_	8	amod	_	LTranslit=hadwrari|NewLemma=Yes|Translit=hadwrari
 7	सोद्रोमा	सोद्रोमा	NOUN	_	_	8	compound	_	LTranslit=swdrwma|Translit=swdrwma
-8	आफादफोरखौ	आफाद	NOUN	_	Case=Acc|Number=Plur	11	obj	_	LTranslit=apad|Translit=aaffadfwrkou
+8	आफादफोरखौ	आफाद	NOUN	_	Case=Acc|Number=Plur	14	obj	_	LTranslit=apad|Translit=aaffadfwrkou
 9	बारस्लायै	बारस्लाय	VERB	_	Polarity=Neg|VerbForm=Part	10	acl	_	LTranslit=barslai|Translit=barslaywi
 10	बेरामजों	बेराम	NOUN	_	Case=Ins	11	obl	_	LTranslit=beram|Translit=beramjwng
 11	जुजिनो	जुजि	VERB	_	VerbForm=Inf	14	advcl	_	LTranslit=juji|Translit=jujinw
@@ -32225,8 +32225,8 @@
 4	थाखाय	थाखाय	ADP	_	_	3	case	_	LTranslit=takai|Translit=takai
 5	साखियाव	साखि	NOUN	_	Case=Loc	7	obl	_	LTranslit=saki|Translit=sakiao
 6	बिथा	बिथा	NOUN	_	_	7	compound:lvc	_	LTranslit=bita|Translit=bita
-7	खालामनाय	खालाम	VERB	_	VerbForm=Part	9	acl	_	LTranslit=kalam|Translit=kalamnai
-8	गोसो-बिजिरनायारि	गोसो-बिजिरनायारि	ADJ	_	_	9	amod	_	Translit=gwsw-bijirnayari
+7	खालामनाय	खालाम	VERB	_	VerbForm=Part	10	acl	_	LTranslit=kalam|Translit=kalamnai
+8	गोसो-बिजिरनायारि	गोसो-बिजिरनायारि	ADJ	_	_	10	amod	_	Translit=gwsw-bijirnayari
 9	बेराम	बेमार	NOUN	_	_	10	obj	_	LTranslit=bemar|Translit=beram
 10	फाहामनायफोराव	फाहाम	VERB	_	Case=Loc|Number=Plur|VerbForm=Vnoun	30	obl	_	LTranslit=paham|SpaceAfter=No|Translit=phahamnayphwraw
 11	,	,	PUNCT	_	_	22	punct	_	Translit=,
@@ -32238,13 +32238,13 @@
 17	थाखाय	थाखाय	ADP	_	_	16	case	_	LTranslit=takai|Translit=takai
 18	गाव	गाव	PRON	_	Case=Nom|Number=Sing|PronType=Prs|Reflex=Yes	19	obj	_	LTranslit=gao|Translit=gao
 19	मोनदांनाय	मोन्दां	VERB	_	VerbForm=Part	22	acl	_	LTranslit=mwndang|Translit=mwndangnay
-20	आखुथाइयारि	आखुथाइयारि	ADJ	_	_	21	amod	_	LTranslit=akutaiari|NewLemma=Yes|Translit=akhuthaïyari
+20	आखुथाइयारि	आखुथाइयारि	ADJ	_	_	22	amod	_	LTranslit=akutaiari|NewLemma=Yes|Translit=akhuthaïyari
 21	बेराम	बेमार	NOUN	_	_	22	obj	_	LTranslit=bemar|Translit=beram
-22	फाहामनाय	फाहाम	VERB	_	VerbForm=Vnoun	30	nsubj	_	LTranslit=paham|Translit=pahamnai
+22	फाहामनाय	फाहाम	VERB	_	VerbForm=Vnoun	30	csubj	_	LTranslit=paham|Translit=pahamnai
 23	आरो	आरो	CCONJ	_	_	28	cc	_	LTranslit=arw|Translit=arw
 24	सानस्रि	सानस्रि	NOUN	_	_	25	compound	_	LTranslit=sansri|Translit=sansri
 25	सावरायथाइ	सावरायथाइ	NOUN	_	_	27	compound	_	Translit=sawraythaï
-26	आखुथाइयारि	आखुथाइयारि	ADJ	_	_	27	amod	_	LTranslit=akutaiari|NewLemma=Yes|Translit=akhuthaïyari
+26	आखुथाइयारि	आखुथाइयारि	ADJ	_	_	28	amod	_	LTranslit=akutaiari|NewLemma=Yes|Translit=akhuthaïyari
 27	बेराम	बेमार	NOUN	_	_	28	obj	_	LTranslit=bemar|Translit=beram
 28	फाहामनाय	फाहाम	VERB	_	VerbForm=Vnoun	22	conj	_	LTranslit=paham|Translit=pahamnai
 29	लोगोसे	लोगोसे	ADV	_	_	30	advmod	_	LTranslit=lwgwse|Translit=lwgwse
@@ -32508,13 +32508,13 @@
 13	जायनि	जाय	PRON	_	Case=Gen|PronType=Rel	15	nmod	_	LTranslit=jai|Translit=jaini
 14	गासै	गासै	DET	_	PronType=Tot	15	det	_	LTranslit=gaswi|Translit=gaswi
 15	थाव	थाव	NOUN	_	_	16	obj	_	LTranslit=tao|Translit=tao
-16	बाहायनाया	बाहाय	VERB	_	Case=Nom|VerbForm=Vnoun	19	nsubj	_	LTranslit=bahai|Translit=bahaynaya
+16	बाहायनाया	बाहाय	VERB	_	Case=Nom|VerbForm=Vnoun	19	csubj	_	LTranslit=bahai|Translit=bahaynaya
 17	20%	20%	NUM	_	_	19	obl	_	Translit=20%
 18	नि	नि	ADP	_	_	17	case	_	LTranslit=knee|Translit=ni
 19	बांसिन	बांसिन	ADJ	_	_	11	acl:relcl	_	LTranslit=bangsin|Translit=bangsin
 20	आरो	आरो	CCONJ	_	_	29	cc	_	LTranslit=arw|Translit=arw
 21	आफ्रिकायाव	आफ्रिका	PROPN	_	Case=Loc	29	obl	_	LTranslit=africa|Translit=aphrikayaw
-22	गासै	गासै	DET	_	PronType=Tot	23	det	_	LTranslit=gaswi|Translit=gaswi
+22	गासै	गासै	DET	_	PronType=Tot	25	det	_	LTranslit=gaswi|Translit=gaswi
 23	गोरान	गोरान	ADJ	_	_	25	amod	_	LTranslit=gwran|Translit=gwran
 24	मिथिंगायारि	मिथिंगायारि	ADJ	_	_	25	amod	_	LTranslit=mitingayari|Translit=mitingayari
 25	गेस	गेस	NOUN	_	_	26	obj	_	LTranslit=ges|Translit=ges
@@ -32582,7 +32582,7 @@
 50	2016	2016	NUM	_	_	49	nummod	_	Translit=2016
 51	आव	आव	ADP	_	_	49	case	_	LTranslit=ao|Translit=ao
 52	बिथांखिआरि	बिथांखिआरि	ADJ	_	_	53	amod	_	LTranslit=bitangkiari|NewLemma=Yes|Translit=bithangkhiari
-53	गनायथि	गनायथि	NOUN	_	_	54	obj	_	LTranslit=gonaiti|Translit=gonaiti
+53	गनायथि	गनायथि	NOUN	_	_	54	compound:lvc	_	LTranslit=gonaiti|Translit=gonaiti
 54	होजादोंमोन	हो	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	LTranslit=hw|SpaceAfter=No|Translit=hwjadwngmwn
 55	।	।	PUNCT	_	_	54	punct	_	Translit=।
 
@@ -32757,7 +32757,7 @@
 3	1984	1984	NUM	_	_	12	obl	_	Translit=1984
 4	आव	आव	ADP	_	_	3	case	_	LTranslit=ao|Translit=ao
 5	मोनसे	मोनसे	NUM	_	_	6	nummod	_	LTranslit=mwnse|Translit=mwnse
-6	पेटेन्ट	पेटेन्ट	NOUN	_	_	12	nsubj:pass	_	LTranslit=patent|SpaceAfter=No|Translit=patent
+6	पेटेन्ट	पेटेन्ट	NOUN	_	_	12	obj	_	LTranslit=patent|SpaceAfter=No|Translit=patent
 7	,	,	PUNCT	_	_	8	punct	_	Translit=,
 8	इउ.एस.4575330	इउ.एस.4575330	NOUN	_	Abbr=Yes	6	appos	_	SpaceAfter=No|Translit=iu.es.4575330
 9	,	,	PUNCT	_	_	8	punct	_	Translit=,
@@ -33059,7 +33059,7 @@
 3	मायथाइयाव	मायथाइ	NOUN	_	Case=Loc	32	obl	_	LTranslit=maitai|Translit=maitaiao
 4	बारनि	बार	NOUN	_	Case=Gen	5	nmod	_	LTranslit=bar|Translit=barni
 5	गोहो	गोहो	NOUN	_	_	6	compound	_	LTranslit=gwhw|Translit=gwhw
-6	मावथांखिफोरनि	मावथांखि	NOUN	_	Case=Gen|Number=Plur	8	nmod	_	LTranslit=maotangki|Translit=mmaootthhangkifwrni
+6	मावथांखिफोरनि	मावथांखि	NOUN	_	Case=Gen|Number=Plur	7	nmod	_	LTranslit=maotangki|Translit=mmaootthhangkifwrni
 7	निलामनि	इलाम	NOUN	_	Case=Gen	8	nmod	_	LTranslit=ilam|Translit=nilamni
 8	समाव	सम	NOUN	_	Case=Loc	32	obl	_	LTranslit=som|Translit=somao
 9	बारनि	बार	NOUN	_	Case=Gen	10	nmod	_	LTranslit=bar|Translit=barni
@@ -33078,13 +33078,13 @@
 22	थोंजोङै	थोंजोङै	ADV	_	_	28	advmod	_	LTranslit=twngjwngwi|Translit=twngjwngwi
 23	एबा	एबा	CCONJ	_	_	24	cc	_	LTranslit=eba|Translit=eba
 24	खेंसालियायै	खेंसालियायै	ADV	_	_	22	conj	_	Translit=khengsaliyaywi
-25	जेबो	जेबो	DET	_	PronType=Ind	26	det	_	LTranslit=jebw|Translit=jebw
-26	सोरखारनि	सरकार	NOUN	_	Case=Gen	28	nmod	_	LTranslit=sarkar|Translit=swrkharni
+25	जेबो	जेबो	DET	_	PronType=Ind	27	det	_	LTranslit=jebw|Translit=jebw
+26	सोरखारनि	सरकार	NOUN	_	Case=Gen	27	nmod	_	LTranslit=sarkar|Translit=swrkharni
 27	मदद	मदद	NOUN	_	_	28	nsubj	_	LTranslit=modod|Translit=modod
 28	गैयाजासे	गैया	VERB	_	Polarity=Neg|VerbForm=Conv	32	advcl	_	LTranslit=gwiya|SpaceAfter=No|Translit=gwiyajase
 29	)	)	PUNCT	_	_	28	punct	_	Translit=)
 30	रेकर्डआ	रेकर्ड	NOUN	_	Case=Nom	31	nmod	_	LTranslit=recordfwrkwo|Translit=rekrda
-31	गाहायसिनथाराव	गाहायसिनथार	ADJ	_	Case=Loc	32	obl	_	LTranslit=gahaisintar|Translit=gahaysintharaw
+31	गाहायसिनथाराव	गाहाय	ADJ	_	Case=Loc|Degree=Cmp	32	obl	_	LTranslit=gahai|Translit=gahaysintharaw
 32	सौहैदोंमोन	सौहै	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=souhwi|SpaceAfter=No|Translit=souhwidwngmwn
 33	।	।	PUNCT	_	_	32	punct	_	Translit=।
 
@@ -33184,7 +33184,7 @@
 # domain = legal
 # source = wiki
 1	बेंगुरानि	बेंगुरा	NOUN	_	Case=Gen	2	nmod	_	LTranslit=bengura|Translit=bengurani
-2	सायाव	सा	NOUN	_	Case=Loc	3	nmod	_	LTranslit=sa|Translit=sayao
+2	सायाव	सा	NOUN	_	Case=Loc	3	obl	_	LTranslit=sa|Translit=sayao
 3	नासयनायखौ	नासय	VERB	_	Case=Acc|VerbForm=Vnoun	4	obj	_	LTranslit=nasoi|Translit=nnasoinykou
 4	होबथानो	होबथा	VERB	_	VerbForm=Inf	7	advcl	_	LTranslit=hwbta|Translit=hwbthanw
 5	थाखाय	थाखाय	ADP	_	_	4	mark	_	LTranslit=takai|Translit=takai
@@ -33220,13 +33220,13 @@
 5	फेब्रुवारिनि	फेब्रुवारि	PROPN	_	Case=Gen	6	nmod	_	LTranslit=february|Translit=phebruwarini
 6	गेजेराव	गेजेर	NOUN	_	Case=Loc	11	obl	_	LTranslit=gejer|Translit=gejerao
 7	मोनसे	मोनसे	NUM	_	_	10	nummod	_	LTranslit=mwnse|Translit=mwnse
-8	हरखाब	हरखाब	ADV	_	_	10	advmod	_	LTranslit=horkab|Translit=horkab
+8	हरखाब	हरखाब	ADJ	_	_	10	amod	_	LTranslit=horkab|Translit=horkab
 9	खुंथायारि	खुंथायारि	ADJ	_	_	10	amod	_	LTranslit=kungtayari|Translit=kungtayari
-10	बिथोन	बिथोन	NOUN	_	_	11	nsubj	_	LTranslit=bitwn|Translit=bitwn
+10	बिथोन	बिथोन	NOUN	_	_	11	obj	_	LTranslit=bitwn|Translit=bitwn
 11	मोनगोन	मोन	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=mwn|SpaceAfter=No|Translit=mwngn
 12	,	,	PUNCT	_	_	20	punct	_	Translit=,
 13	जाय	जाय	PRON	_	PronType=Rel	20	nsubj	_	LTranslit=jai|Translit=jai
-14	पुलिसखौ	पुलिस	NOUN	_	Case=Acc	15	obj	_	LTranslit=police|Translit=ppolicekou
+14	पुलिसखौ	पुलिस	NOUN	_	Case=Acc	20	obj	_	LTranslit=police|Translit=ppolicekou
 15	हमथानाय	हमथा	VERB	_	VerbForm=Vnoun	20	obl	_	LTranslit=homta|Translit=homtanai
 16	आरो	आरो	CCONJ	_	_	19	cc	_	LTranslit=arw|Translit=arw
 17	जाहोन	जाहोन	NOUN	_	_	18	nsubj	_	LTranslit=jahwn|Translit=jahwn
@@ -33278,7 +33278,7 @@
 1	गुबुनजों	गुबुन	ADJ	_	Case=Ins	4	obl	_	LTranslit=gubun|Translit=gubunjwng
 2	आथोनारि	आथोनारि	ADJ	_	_	3	amod	_	LTranslit=atwnari|Translit=atwnari
 3	सोमोन्दो	सोमोन्दो	NOUN	_	_	4	compound:lvc	_	LTranslit=swmwndw|Translit=swmwndw
-4	लाखिनाया	लाखि	VERB	_	Case=Nom|VerbForm=Vnoun	14	nsubj:pass	_	LTranslit=laki|Translit=lakhinaya
+4	लाखिनाया	लाखि	VERB	_	Case=Nom|VerbForm=Vnoun	14	csubj:pass	_	LTranslit=laki|Translit=lakhinaya
 5	फोथायलानाय	फोथाय	VERB	_	VerbForm=Vnoun	12	obj	_	LTranslit=pwtai|Translit=phwthaylanay
 6	आरो	आरो	CCONJ	_	_	11	cc	_	LTranslit=arw|Translit=arw
 7	हाबा	हाबा	NOUN	_	_	8	compound:lvc	_	LTranslit=haba|Translit=haba
@@ -33342,8 +33342,8 @@
 26	फरायसालिमाफोरनि	फरायसालिमा	NOUN	_	Case=Gen|Number=Plur	24	conj	_	LTranslit=poraisalima|Translit=phraysalimaphwrni
 27	बायजोआव	बायजो	NOUN	_	Case=Loc	33	obl	_	LTranslit=baijw|Translit=baijwao
 28	गां	गां	NOUN	_	_	29	clf	_	LTranslit=gang|Translit=gang
-29	500	500	NUM	_	_	30	nummod	_	Translit=500
-30	आखाइनि	आखाइ	NOUN	_	Case=Gen	32	nmod	_	LTranslit=akai|Translit=akaini
+29	500	500	NUM	_	_	31	nummod	_	Translit=500
+30	आखाइनि	आखाइ	NOUN	_	Case=Gen	31	nmod	_	LTranslit=akai|Translit=akaini
 31	बिल	बिल	NOUN	_	_	33	obj	_	LTranslit=bill|Translit=bill
 32	लायमोनफोरनो	लाइमोन	NOUN	_	Case=Dat|Number=Plur	33	obl	_	LTranslit=laimwn|Translit=laymwnphwrnw
 33	रानहोनो	रान	VERB	_	VerbForm=Inf|Voice=Cau	35	xcomp	_	LTranslit=ran|Translit=ranhwnw
@@ -33662,7 +33662,7 @@
 13	थाखाय	थाखाय	ADP	_	_	12	case	_	LTranslit=takai|Translit=takai
 14	गांनै	गांनै	NUM	_	_	15	nummod	_	LTranslit=gangnwi|Translit=gangnwi
 15	आरजलाइ	आरजलाइ	NOUN	_	_	16	obj	_	LTranslit=arojlai|Translit=arojlai
-16	मावफुं	मावफुं	VERB	_	_	17	xcomp	_	LTranslit=maopung|Translit=maopung
+16	मावफुं	मावफुं	VERB	_	_	17	compound	_	LTranslit=maopung|Translit=maopung
 17	नांगौ	नां	VERB	_	Mood=Cnd|VerbForm=Fin	0	root	_	LTranslit=nang|SpaceAfter=No|Translit=nangou
 18	,	,	PUNCT	_	_	19	punct	_	Translit=,
 19	आइ.एन.सि-3	आइ.एन.सि-3	PROPN	_	Abbr=Yes	17	parataxis	_	Translit=ai.en.si-3
@@ -33807,7 +33807,7 @@
 21	आथोनारि	आथोनारि	ADJ	_	_	22	amod	_	LTranslit=atwnari|Translit=atwnari
 22	सुबुंनि	सुबुं	NOUN	_	Case=Gen	24	nmod	_	LTranslit=subung|Translit=subungni
 23	आथोन	आथोन	NOUN	_	_	24	obj	_	LTranslit=atwn|Translit=atwn
-24	गोरोबलायनाया	गोरोब	VERB	_	Case=Nom|VerbForm=Vnoun|Voice=Rcp	41	nsubj	_	LTranslit=gwrwb|Translit=gwrwblaynaya
+24	गोरोबलायनाया	गोरोब	VERB	_	Case=Nom|VerbForm=Vnoun|Voice=Rcp	41	csubj	_	LTranslit=gwrwb|Translit=gwrwblaynaya
 25	150	150	NUM	_	_	26	nummod	_	Translit=150
 26	बोसोरनि	बोसोर	NOUN	_	Case=Gen	29	nmod	_	LTranslit=bwswr|Translit=bwswrni
 27	भारतारि	भारतारि	ADJ	_	_	29	amod	_	LTranslit=bharatari|NewLemma=Yes|Translit=bhartari
@@ -33885,7 +33885,7 @@
 12	आरो	आरो	CCONJ	_	_	18	cc	_	LTranslit=arw|Translit=arw
 13	बेखौ	बे	PRON	_	Case=Acc|PronType=Dem	14	obj	_	LTranslit=be|Translit=bekou
 14	मावफुंनो	मावफुं	VERB	_	VerbForm=Inf	17	advcl	_	LTranslit=maopung|Translit=mawphungnw
-15	थाखाय	थाखाय	ADP	_	_	14	case	_	LTranslit=takai|Translit=takai
+15	थाखाय	थाखाय	ADP	_	_	14	mark	_	LTranslit=takai|Translit=takai
 16	बिफानारिफ्रा	बिफानारि	NOUN	_	Case=Nom|Number=Plur	17	nsubj	_	LTranslit=biphanari|Translit=biphanariphra
 17	लानाय	ला	VERB	_	VerbForm=Part	18	acl	_	LTranslit=la|Translit=lanai
 18	मावथांखिफोरखौ	मावथांखि	NOUN	_	Case=Acc|Number=Plur	9	conj	_	LTranslit=maotangki|Translit=mawthangkhiphwrkhou
@@ -33943,7 +33943,7 @@
 1	माखासे	माखासे	DET	_	PronType=Ind	4	det	_	LTranslit=makase|Translit=makase
 2	आद्रा	आद्रा	ADJ	_	_	3	xcomp	_	LTranslit=adra|Translit=adra
 3	थानाय	था	VERB	_	VerbForm=Part	4	acl	_	LTranslit=ta|Translit=tanai
-4	रांखफोरा	रांख	NOUN	_	Case=Nom|Number=Plur	7	nsubj	_	Translit=rangkhphwra
+4	रांखफोरा	रांख	NOUN	_	Case=Nom|Number=Plur	9	nsubj	_	Translit=rangkhphwra
 5	खुस्रा	खुस्रा	ADJ	_	_	7	amod	_	LTranslit=kusra|Translit=kusra
 6	खुलिग्रा	खुलिग्रा	ADJ	_	_	7	amod	_	LTranslit=kuligra|Translit=kuligra
 7	समफोरखौ	सम	NOUN	_	Case=Acc|Number=Plur	9	obj	_	LTranslit=som|Translit=sommfwrkou
@@ -34028,7 +34028,7 @@
 # source = wiki
 1	लेखा	लेखा	NOUN	_	_	2	compound	_	LTranslit=leka|Translit=leka
 2	रोंथायनि	रोंथाइ	NOUN	_	Case=Gen	3	nmod	_	LTranslit=rwngtai|Translit=rwngthayni
-3	हारआ	हार	NOUN	_	Case=Nom	13	nsubj	_	LTranslit=har|Translit=hara
+3	हारआ	हार	NOUN	_	Case=Nom	17	nsubj	_	LTranslit=har|Translit=hara
 4	1991	1991	NUM	_	_	5	nummod	_	Translit=1991
 5	मायथाइयाव	मायथाइ	NOUN	_	Case=Loc	8	obl	_	LTranslit=maitai|Translit=maitaiao
 6	39%	39%	NUM	_	_	8	obl	_	Translit=39%
@@ -34074,7 +34074,7 @@
 21	होनो	हो	VERB	_	VerbForm=Inf	23	xcomp	_	LTranslit=hw|Translit=hwnw
 22	थांखि	थांखि	NOUN	_	_	23	compound:lvc	_	LTranslit=tangki|Translit=tangki
 23	लादोंमोन	ला	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=la|Translit=ladwngmwn
-24	आरो	आरो	CCONJ	_	_	25	cc	_	LTranslit=arw|Translit=arw
+24	आरो	आरो	CCONJ	_	_	41	cc	_	LTranslit=arw|Translit=arw
 25	मकवानपुर	मकवानपुर	PROPN	_	_	39	obl	_	Translit=mkwanpur
 26	1	1	NUM	_	_	25	nummod	_	Translit=1
 27	आव	आव	ADP	_	_	25	case	_	LTranslit=ao|Translit=ao
@@ -34227,7 +34227,7 @@
 46	उननि	उननि	ADJ	_	_	47	amod	_	LTranslit=unni|Translit=unni
 47	सिनायथिनि	सिनायथि	NOUN	_	Case=Gen	48	nmod	_	LTranslit=sinaiti|Translit=sinaitini
 48	आंखाल"खौ	आंखाल	NOUN	_	Case=Acc	31	conj	_	LTranslit=angkal|Translit=angkhal"khou
-49	बुंफोरनायजों	बुंफोर	VERB	_	Case=Ins|VerbForm=Vnoun	52	obl	_	LTranslit=bung|Translit=bungphwrnayjwng
+49	बुंफोरनायजों	बुं	VERB	_	Case=Ins|VerbForm=Vnoun	52	obl	_	LTranslit=bung|Translit=bungphwrnayjwng
 50	मोनसे	मोनसे	NUM	_	_	51	nummod	_	LTranslit=mwnse|Translit=mwnse
 51	रायथाइ	रायथाइ	NOUN	_	_	52	obj	_	LTranslit=raitai|Translit=raitai
 52	सेबखाङो	सेबखां	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=sebkang|SpaceAfter=No|Translit=sebkhangw
@@ -34273,8 +34273,8 @@
 32	,	,	PUNCT	_	_	43	punct	_	Translit=,
 33	आसट्राजेनेकानि	आसट्राजेनेका	PROPN	_	Case=Gen	34	nmod	_	Translit=astrajenekani
 34	बिगियानारिफोरा	बिगियानारि	NOUN	_	Case=Nom|Number=Plur	43	nsubj	_	LTranslit=bigianari|Translit=bigiyanariphwra
-35	ड्रागनि	ड्राग	NOUN	_	Case=Gen	36	nmod	_	Translit=dragni
-36	खामानि	खामानि	NOUN	_	_	37	obj	_	LTranslit=kamani|Translit=kamani
+35	ड्रागनि	ड्राग	NOUN	_	Case=Gen	37	nmod	_	Translit=dragni
+36	खामानि	खामानि	NOUN	_	_	37	compound:lvc	_	LTranslit=kamani|Translit=kamani
 37	होनायनि	हो	VERB	_	Case=Gen|VerbForm=Vnoun	38	nmod	_	LTranslit=hw|Translit=hwnaini
 38	सायाव	सा	NOUN	_	Case=Loc	43	obl	_	LTranslit=sa|Translit=sayao
 39	गावसोरनि	गाव	PRON	_	Case=Gen|Number=Plur|PronType=Prs|Reflex=Yes	40	nmod	_	LTranslit=gao|Translit=gawswrni
@@ -34337,7 +34337,7 @@
 20	,	,	PUNCT	_	_	19	punct	_	Translit=,
 21	मार्चनि	मार्च	PROPN	_	Case=Gen	22	nmod	_	LTranslit=march|Translit=marsni
 22	जागायजेन्नायाव	जागायजेन	VERB	_	Case=Loc|VerbForm=Vnoun	30	obl	_	LTranslit=jagaijen|Translit=jagayjennayaw
-23	पि.डि.आर.एम.	पि.डि.आर.एम.	PROPN	_	Abbr=Yes	30	obl	_	Translit=pi.di.ar.em.
+23	पि.डि.आर.एम.	पि.डि.आर.एम.	PROPN	_	Abbr=Yes	27	nmod	_	Translit=pi.di.ar.em.
 24	एफ.सि.नि	एफ.सि.	PROPN	_	Abbr=Yes|Case=Gen	23	flat	_	Translit=eph.si.ni
 25	हेंथायै	हेंथायै	ADP	_	_	23	case	_	Translit=hengthaywi
 26	मोनसे	मोनसे	NUM	_	_	27	nummod	_	LTranslit=mwnse|Translit=mwnse
@@ -34409,11 +34409,11 @@
 11	खुबैहरजेनो	खुबै	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=kubwi|Translit=khubwihrjenw
 12	आरो	आरो	CCONJ	_	_	24	cc	_	LTranslit=arw|Translit=arw
 13	ब्राजगि-कुनिकानि	ब्राजगि-कुनिका	PROPN	_	Case=Gen	17	nmod	_	Translit=brajgi-kunikani
-14	दासानदि	दासान्दि	ADV	_	_	16	advmod	_	LTranslit=dasandi|Translit=dasandi
-15	बन्द	बन्द	NOUN	_	_	16	nmod	_	LTranslit=band (closed)|Translit=bnd
+14	दासानदि	दासान्दि	ADV	_	_	15	advmod	_	LTranslit=dasandi|Translit=dasandi
+15	बन्द	बन्द	NOUN	_	_	17	compound	_	LTranslit=band (closed)|Translit=bnd
 16	नायग्रोमग्रा	नायग्रोमग्रा	ADJ	_	_	17	amod	_	Translit=naygrwmgra
 17	बिन्दोआव	बिन्दो	NOUN	_	Case=Loc	20	obl	_	LTranslit=bindw|Translit=bindwao
-18	सिमनाखौ	सिमना	NOUN	_	Case=Acc	20	obj	_	Translit=simnakhou
+18	सिमनाखौ	सिमना	NOUN	_	Case=Acc	19	obj	_	Translit=simnakhou
 19	हाबखावनो	हाबखाव	VERB	_	VerbForm=Inf	20	xcomp	_	LTranslit=hab|Translit=habkhawnw
 20	नागिरनायाव	नागिर	VERB	_	Case=Loc|VerbForm=Vnoun	23	obl	_	LTranslit=nagir|Translit=nagirnayaw
 21	सिमनानि	सिमना	NOUN	_	Case=Gen	22	nmod	_	Translit=simnani
@@ -34544,7 +34544,7 @@
 # text_en = Tatmadaw soldiers captured 12 suspected resistance fighters, including 3 injured fighters, after several bombs exploded by accident in Yangon's Hlaing Thar Yar Township.
 # domain = news
 # source = wiki
-1	यांगुननि	यांगुन	PROPN	_	Case=Gen	2	nmod	_	Translit=yanggunni
+1	यांगुननि	यांगुन	PROPN	_	Case=Gen	5	nmod	_	Translit=yanggunni
 2	ह्लाइं	ह्लाइं	PROPN	_	_	5	compound	_	Translit=hlaïng
 3	थार	थार	PROPN	_	_	2	flat	_	LTranslit=tar|Translit=tar
 4	यार	यार	PROPN	_	_	2	flat	_	LTranslit=yer|Translit=yer
@@ -34557,7 +34557,7 @@
 11	उनाव	उनाव	ADP	_	_	10	case	_	LTranslit=unao|Translit=unao
 12	तातमादा	तातमादा	PROPN	_	_	13	compound	_	Translit=tatmada
 13	फाइखिफोरा	फाइखि	NOUN	_	Case=Nom|Number=Plur	25	nsubj	_	Translit=phaïkhiphwra
-14	सा	सा	NOUN	_	_	15	clf	_	LTranslit=sa|Translit=sa
+14	सा	सा	NOUN	_	_	18	clf	_	LTranslit=sa|Translit=sa
 15	3	3	NUM	_	_	18	nummod	_	Translit=3
 16	जखम	जोखोम	NOUN	_	_	17	compound:lvc	_	LTranslit=jwkwm|Translit=jokom
 17	जानाय	जा	VERB	_	VerbForm=Part	18	acl	_	LTranslit=ja|Translit=janai
@@ -34597,7 +34597,7 @@
 18	चेनेल	चेनेल	NOUN	_	_	21	obl	_	LTranslit=channel|Translit=chenel
 19	महरै	महरै	ADP	_	_	18	case	_	Translit=mhrwi
 20	फोसावनायखौ	फोसाव	VERB	_	Case=Acc|VerbForm=Vnoun	21	obj	_	LTranslit=pwsao|Translit=fwsaonykou
-21	नागारदोंमोन	नागार	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	8	advcl	_	LTranslit=nagar|Translit=nagardwngmwn
+21	नागारदोंमोन	नागार	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	8	parataxis	_	LTranslit=nagar|Translit=nagardwngmwn
 22	आरो	आरो	CCONJ	_	_	27	cc	_	LTranslit=arw|Translit=arw
 23	फेब्रुआरि	फेब्रुआरि	PROPN	_	_	25	nmod	_	Translit=phebruari
 24	2022	2022	NUM	_	_	25	nummod	_	Translit=2022
@@ -34608,12 +34608,12 @@
 29	हारिमुआरि	हारिमुआरि	ADJ	_	_	32	amod	_	LTranslit=harimuari|NewLemma=Yes|Translit=harimuari
 30	आरो	आरो	CCONJ	_	_	31	cc	_	LTranslit=arw|Translit=arw
 31	मोखथाङारि	मोगथाङारि	ADJ	_	_	29	conj	_	LTranslit=mwgtangari|Translit=mwkhthangari
-32	चेनेल	चेनेल	NOUN	_	_	8	conj	_	LTranslit=channel|Translit=chenel
+32	चेनेल	चेनेल	NOUN	_	_	4	conj	_	LTranslit=channel|Translit=chenel
 33	बि.बि.सि.	बि.बि.सि.	PROPN	_	Abbr=Yes	32	appos	_	Translit=bi.bi.si.
 34	फʼर	फʼर	PROPN	_	_	33	flat	_	SpaceAfter=No|Translit=phor
 35	,	,	PUNCT	_	_	37	punct	_	Translit=,
 36	रादाब	रादाब	NOUN	_	_	37	compound	_	LTranslit=radab|Translit=radab
-37	चेनेलफोर	चेनेल	NOUN	_	Number=Plur	32	conj	_	LTranslit=channel|Translit=chenelfwr
+37	चेनेलफोर	चेनेल	NOUN	_	Number=Plur	4	conj	_	LTranslit=channel|Translit=chenelfwr
 38	बि.बि.सि.	बि.बि.सि.	PROPN	_	Abbr=Yes	37	appos	_	Translit=bi.bi.si.
 39	निउस	निउज	PROPN	_	_	38	flat	_	LTranslit=news|Translit=nius
 40	आरो	आरो	CCONJ	_	_	41	cc	_	LTranslit=arw|Translit=arw
@@ -34622,14 +34622,14 @@
 43	निउस	निउज	PROPN	_	_	41	flat	_	LTranslit=news|SpaceAfter=No|Translit=nius
 44	,	,	PUNCT	_	_	46	punct	_	Translit=,
 45	पार्लियामेन्टारि	पारलियामेन्टारि	ADJ	_	_	46	amod	_	LTranslit=parliamentary|Translit=parliyamentari
-46	चेनेल	चेनेल	NOUN	_	_	32	conj	_	LTranslit=channel|Translit=chenel
+46	चेनेल	चेनेल	NOUN	_	_	4	conj	_	LTranslit=channel|Translit=chenel
 47	बि.बि.सि.	बि.बि.सि.	PROPN	_	Abbr=Yes	46	appos	_	Translit=bi.bi.si.
 48	पार्लियामेन्ट	पारलियामेन्ट	PROPN	_	_	47	flat	_	LTranslit=parliament|SpaceAfter=No|Translit=parliyament
 49	,	,	PUNCT	_	_	53	punct	_	Translit=,
 50	आरो	आरो	CCONJ	_	_	53	cc	_	LTranslit=arw|Translit=arw
 51	मोननै	मोननै	NUM	_	_	53	nummod	_	LTranslit=mwnnwi|Translit=mwnnwi
 52	गथʼसाफोरनि	गथʼसा	NOUN	_	Case=Gen|Number=Plur	53	nmod	_	LTranslit=gotosa|Translit=gthosaphwrni
-53	चेनेल	चेनेल	NOUN	_	_	32	conj	_	LTranslit=channel|Translit=chenel
+53	चेनेल	चेनेल	NOUN	_	_	4	conj	_	LTranslit=channel|Translit=chenel
 54	सि.बि.बि.सि.	सि.बि.बि.सि.	PROPN	_	Abbr=Yes	53	appos	_	Translit=si.bi.bi.si.
 55	आरो	आरो	CCONJ	_	_	56	cc	_	LTranslit=arw|Translit=arw
 56	सि.बिबिस	सि.बिबिस	PROPN	_	Abbr=Yes	54	conj	_	SpaceAfter=No|Translit=si.bibis
@@ -34707,7 +34707,7 @@
 11	,	,	PUNCT	_	_	12	punct	_	Translit=,
 12	आलि	आलि	PROPN	_	_	10	appos	_	LTranslit=ali|Translit=ali
 13	खामेनेईनि	खामेनेई	PROPN	_	Case=Gen	12	flat	_	Translit=khameneini
-14	खुंथाइखौ	खुंथाइ	NOUN	_	Case=Acc	16	obj	_	LTranslit=kungtai|Translit=kkhhuungtaikou
+14	खुंथाइखौ	खुंथाइ	NOUN	_	Case=Acc	16	obl	_	LTranslit=kungtai|Translit=kkhhuungtaikou
 15	हेंथा	हेंथा	NOUN	_	_	16	compound	_	LTranslit=hengta|Translit=hengta
 16	होग्रा	होग्रा	ADJ	_	_	7	conj	_	LTranslit=hwgra|Translit=hwgra
 17	ईराननि	ईरान	PROPN	_	Case=Gen	18	nmod	_	LTranslit=iran|Translit=iranni
@@ -34844,14 +34844,14 @@
 # source = wiki
 1	बिथांहा	बि	PRON	_	Case=Com|Number=Sing|Person=3|Polite=Elev|PronType=Prs	13	obl	_	LTranslit=bi|Translit=bithangha
 2	गासै	गासै	DET	_	PronType=Tot	3	det	_	LTranslit=gaswi|Translit=gaswi
-3	भारत	भारत	PROPN	_	_	10	nmod	_	LTranslit=bharat|SpaceAfter=No|Translit=bhart
+3	भारत	भारत	PROPN	_	_	13	obl	_	LTranslit=bharat|SpaceAfter=No|Translit=bhart
 4	,	,	PUNCT	_	_	5	punct	_	Translit=,
 5	पाकिस्तान	पाकिस्तान	PROPN	_	_	3	conj	_	LTranslit=pakistan|SpaceAfter=No|Translit=pakistan
 6	,	,	PUNCT	_	_	8	punct	_	Translit=,
 7	आरो	आरो	CCONJ	_	_	8	cc	_	LTranslit=arw|Translit=arw
 8	आमेरिका	आमेरिका	PROPN	_	_	3	conj	_	LTranslit=america|Translit=amerika
 9	जुथाय	जुथाय	PROPN	_	_	8	flat	_	LTranslit=jutai|Translit=jutai
-10	हादोराव	हादोर	NOUN	_	Case=Loc	13	obl	_	LTranslit=hadwr|Translit=hadwraw
+10	हादोराव	हादोर	PROPN	_	Case=Loc	8	flat	_	LTranslit=hadwr|Translit=hadwraw
 11	रोजा-रोजा	रोजा-रोजा	NUM	_	_	12	nummod	_	Translit=rwja-rwja
 12	सोलोंसा	सोलोंसा	NOUN	_	_	13	nsubj	_	LTranslit=swlwngsa|Translit=swlwngsa
 13	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|Translit=dong
@@ -34874,11 +34874,11 @@
 2	दिन्थियो	दिन्थि	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dinti|Translit=dintiw
 3	दि	दि	SCONJ	_	_	18	mark	_	LTranslit=di|Translit=di
 4	मिथिंगानि	मिथिंगा	NOUN	_	Case=Gen	5	nmod	_	LTranslit=mitinga|Translit=mithinggani
-5	सोमोनांथावफोर	सोमोनांथाव	NOUN	_	Number=Plur	9	nmod	_	LTranslit=swmwnangtao|Translit=swmwnangthawphwr
-6	एबा	एबा	CCONJ	_	_	7	cc	_	LTranslit=eba|Translit=eba
-7	मुलुगमानि	मुलुगमा	NOUN	_	Case=Gen	5	conj	_	LTranslit=mulugma|Translit=mulugmani
+5	सोमोनांथावफोर	सोमोनांथाव	NOUN	_	Number=Plur	13	obl	_	LTranslit=swmwnangtao|Translit=swmwnangthawphwr
+6	एबा	एबा	CCONJ	_	_	9	cc	_	LTranslit=eba|Translit=eba
+7	मुलुगमानि	मुलुगमा	NOUN	_	Case=Gen	9	nmod	_	LTranslit=mulugma|Translit=mulugmani
 8	रोखा	रोखा	ADJ	_	_	9	amod	_	LTranslit=rwka|Translit=rwka
-9	नेमखान्थिनिफ्राय	नेमखान्थि	NOUN	_	Case=Abl	13	obl	_	LTranslit=nemkanti|Translit=nnemmkhantiniprai
+9	नेमखान्थिनिफ्राय	नेमखान्थि	NOUN	_	Case=Abl	5	conj	_	LTranslit=nemkanti|Translit=nnemmkhantiniprai
 10	इसोरखौ	इसोर	NOUN	_	Case=Acc	12	obj	_	LTranslit=iswr|Translit=iswrkou
 11	फोरमान	फोरमान	NOUN	_	_	12	compound:lvc	_	LTranslit=pwrman|Translit=pwrman
 12	खालामनो	खालाम	VERB	_	VerbForm=Inf	13	xcomp	_	LTranslit=kalam|Translit=khalamnw
@@ -35004,7 +35004,7 @@
 33	,	,	PUNCT	_	_	34	punct	_	Translit=,
 34	नाजाथाबनाय	नाजाथाब	VERB	_	VerbForm=Vnoun	30	parataxis	_	LTranslit=najatab|Translit=najatabny
 35	आरो	आरो	CCONJ	_	_	36	cc	_	LTranslit=arw|Translit=arw
-36	नाजानाय	नाजा	VERB	_	VerbForm=Vnoun	34	conj	_	LTranslit=naja|SpaceAfter=No|Translit=najanai
+36	नाजानाय	नाजानाय	NOUN	_	_	34	conj	_	LTranslit=najanai|SpaceAfter=No|Translit=najanai
 37	,	,	PUNCT	_	_	55	punct	_	Translit=,
 38	अद्वैत	अद्वैत	PROPN	_	_	39	compound	_	LTranslit=odoito|Translit=odoito
 39	आसार-खान्थियाबो	आसार-खान्थि	NOUN	_	Case=Nom|Clitic=Bw	55	nsubj	_	Translit=asar-khanthiyabw
@@ -35096,7 +35096,7 @@
 12	सुबुरुन	सुबुरुन	NOUN	_	_	13	compound:lvc	_	LTranslit=suburun|Translit=suburun
 13	होजादोंमोन	हो	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	7	conj	_	LTranslit=hw|Translit=hwjadwngmwn
 14	आरो	आरो	CCONJ	_	_	21	cc	_	LTranslit=arw|Translit=arw
-15	दान्थे	दानथे	NOUN	_	_	20	compound	_	LTranslit=dante|Translit=danthe
+15	दान्थे	दानथे	NOUN	_	_	16	compound	_	LTranslit=dante|Translit=danthe
 16	बिदान्थेआरि	बिदान्थेआरि	ADJ	_	_	20	amod	_	LTranslit=bidantheari|NewLemma=Yes|Translit=bidantheari
 17	आरो	आरो	CCONJ	_	_	19	cc	_	LTranslit=arw|Translit=arw
 18	सिनायनो	सिनाय	VERB	_	VerbForm=Inf	19	xcomp	_	LTranslit=sinai|Translit=sinainw
@@ -35154,10 +35154,10 @@
 26	आरो	आरो	CCONJ	_	_	29	cc	_	LTranslit=arw|Translit=arw
 27	गुनारि	गुनारि	ADJ	_	_	28	amod	_	LTranslit=gunari|NewLemma=Yes|Translit=gunari
 28	नोजोरथि	नोजोरथि	NOUN	_	_	29	nsubj	_	Translit=nwjwrthi
-29	गैयिआवबो	गैया	VERB	_	Case=Loc|Clitic=Bw|Polarity=Neg|VerbForm=Vnoun	25	obl	_	LTranslit=gwiya|Translit=gwiyiawbw
-30	आरो	आरो	CCONJ	_	_	46	cc	_	LTranslit=arw|Translit=arw
+29	गैयिआवबो	गैया	VERB	_	Case=Loc|Clitic=Bw|Polarity=Neg|VerbForm=Vnoun	23	conj	_	LTranslit=gwiya|Translit=gwiyiawbw
+30	आरो	आरो	CCONJ	_	_	32	cc	_	LTranslit=arw|Translit=arw
 31	दोरोङारि	दोरोङारि	ADJ	_	_	32	amod	_	LTranslit=dwrwngari|Translit=dwrwngari
-32	कनफुसियानारिनिफ्रायबो	कनफुसियानारि	NOUN	_	Case=Abl|Clitic=Bw	46	obl	_	Translit=knphusiyanariniphraybw
+32	कनफुसियानारिनिफ्रायबो	कनफुसियानारि	NOUN	_	Case=Abl|Clitic=Bw	15	conj	_	Translit=knphusiyanariniphraybw
 33	जायनि	जाय	PRON	_	Case=Gen|PronType=Rel	46	obl	_	LTranslit=jai|Translit=jaini
 34	थाखाय	थाखाय	ADP	_	_	33	case	_	LTranslit=takai|Translit=takai
 35	ट्सेंआ	ट्सें	PROPN	_	Case=Nom	46	nsubj	_	Translit=tsenga
@@ -35171,7 +35171,7 @@
 43	थाखोनि	थाखो	NOUN	_	Case=Gen	44	nmod	_	LTranslit=takw|Translit=takwni
 44	सुबुंफोरनिफ्रायबो	सुबुं	NOUN	_	Case=Abl|Clitic=Bw|Number=Plur	38	conj	_	LTranslit=subung|Translit=subungphwrniphraybw
 45	खुफुं	खुफुं	NOUN	_	_	46	compound:lvc	_	LTranslit=khuphung|Translit=khuphung
-46	मोन्दों	मोन	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin	25	conj	_	LTranslit=mwn|Translit=mwndwng
+46	मोन्दों	मोन	VERB	_	Aspect=Prog|Mood=Ind|VerbForm=Fin	32	acl:relcl	_	LTranslit=mwn|Translit=mwndwng
 47	।	।	PUNCT	_	_	16	punct	_	Translit=।
 
 # sent_id = gen-0925
@@ -35206,7 +35206,7 @@
 # text_en = And if some (were) intemperate, they have ceased from their intemperance as was in their power; and obedient to their father and mother and to the elders, in opposition to the past also in the future, by so acting on every occasion, they will live better and more happily.
 # domain = religion
 # source = wiki
-1	आरो	आरो	CCONJ	_	_	42	cc	_	LTranslit=arw|Translit=arw
+1	आरो	आरो	CCONJ	_	_	14	cc	_	LTranslit=arw|Translit=arw
 2	माखासेआ	माखासे	PRON	_	Case=Nom|PronType=Ind	3	nsubj	_	LTranslit=makase|Translit=makhasea
 3	बाराद्रायब्ला	बाराद्राय	ADJ	_	Mood=Cnd	14	advcl	_	LTranslit=baradrai|Translit=baradraybla
 4	(	(	PUNCT	_	_	5	punct	_	SpaceAfter=No|Translit=(
@@ -35219,10 +35219,10 @@
 11	गोहो	गोहो	NOUN	_	_	14	obl	_	LTranslit=gwhw|Translit=gwhw
 12	बायदि	बायदि	ADP	_	_	11	case	_	LTranslit=baidi|Translit=baidi
 13	बाराद्रायखौबो	बाराद्राय	NOUN	_	Case=Acc|Clitic=Bw	14	obj	_	LTranslit=baradrai|Translit=baradraykhoubw
-14	फोजोबदोंमोन	फोजोब	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	42	parataxis	_	LTranslit=pwjwb|Translit=phwjwbdwngmwn
-15	आरो	आरो	CCONJ	_	_	23	cc	_	LTranslit=arw|Translit=arw
+14	फोजोबदोंमोन	फोजोब	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	0	root	_	LTranslit=pwjwb|Translit=phwjwbdwngmwn
+15	आरो	आरो	CCONJ	_	_	42	cc	_	LTranslit=arw|Translit=arw
 16	गावसोरनि	गाव	PRON	_	Case=Gen|Number=Plur|PronType=Prs|Reflex=Yes	17	nmod	_	LTranslit=gao|Translit=gawswrni
-17	बिमा	बिमा	NOUN	_	_	22	nmod	_	LTranslit=bima|Translit=bima
+17	बिमा	बिमा	NOUN	_	_	22	obl	_	LTranslit=bima|Translit=bima
 18	आरो	आरो	CCONJ	_	_	19	cc	_	LTranslit=arw|Translit=arw
 19	बिफा	बिफा	NOUN	_	_	17	conj	_	LTranslit=bipa|Translit=bipa
 20	आरो	आरो	CCONJ	_	_	21	cc	_	LTranslit=arw|Translit=arw
@@ -35247,8 +35247,8 @@
 39	आरो	आरो	CCONJ	_	_	41	cc	_	LTranslit=arw|Translit=arw
 40	बांसिन	बांसिन	ADV	_	_	41	advmod	_	LTranslit=bangsin|Translit=bangsin
 41	खुसियै	खुसियै	ADV	_	_	38	conj	_	LTranslit=kusiwi|Translit=kusiwi
-42	थागोन	था	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	0	root	_	LTranslit=ta|SpaceAfter=No|Translit=thagwn
-43	।	।	PUNCT	_	_	42	punct	_	Translit=।
+42	थागोन	था	VERB	_	Mood=Ind|Tense=Fut|VerbForm=Fin	14	conj	_	LTranslit=ta|SpaceAfter=No|Translit=thagwn
+43	।	।	PUNCT	_	_	14	punct	_	Translit=।
 
 # sent_id = gen-0927
 # text = गुरु ग्रन्थ साहिबआ जापजि साहिबजों जागायो आरो दसम ग्रन्थआ जाप साहिबजों जागायो, जायखौ जापु साहिबबो बुंनाय जायो।
@@ -35272,7 +35272,7 @@
 14	जायखौ	जाय	PRON	_	Case=Acc|PronType=Rel	17	obj	_	LTranslit=jai|Translit=jaikou
 15	जापु	जापु	PROPN	_	_	17	xcomp	_	Translit=japu
 16	साहिबबो	साहिब	PROPN	_	Clitic=Bw	15	flat	_	LTranslit=sahib|Translit=sahibbw
-17	बुंनाय	बुं	VERB	_	VerbForm=Vnoun	12	advcl	_	LTranslit=bung|Translit=bungnai
+17	बुंनाय	बुं	VERB	_	VerbForm=Vnoun	12	parataxis	_	LTranslit=bung|Translit=bungnai
 18	जायो	जा	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	17	aux:pass	_	LTranslit=ja|SpaceAfter=No|Translit=jayw
 19	।	।	PUNCT	_	_	6	punct	_	Translit=।
 
@@ -35301,7 +35301,7 @@
 # text_en = The theological basis of non-violence as the highest religious duty has been interpreted by some Jain scholars not to "be driven by merit from giving or compassion to other creatures, nor a duty to rescue all creatures," but to result from "continual self-discipline," a cleansing of the soul that leads to one's own spiritual development, which ultimately affects one's salvation and release from rebirths.
 # domain = religion
 # source = wiki
-1	जौसिन	जौसिन	ADJ	_	_	2	amod	_	LTranslit=jousin|Translit=jousin
+1	जौसिन	जौसिन	ADJ	_	_	4	amod	_	LTranslit=jousin|Translit=jousin
 2	धोरोमारि	धोरोमारि	ADJ	_	_	4	amod	_	LTranslit=dhwrwmari|NewLemma=Yes|Translit=dhwrwmari
 3	मावनांगौ	माव	VERB	_	Mood=Cnd,Nec|VerbForm=Fin	4	acl	_	LTranslit=mao|Translit=mawnanggou
 4	हाबा	हाबा	NOUN	_	_	34	obl	_	LTranslit=haba|Translit=haba
@@ -35314,7 +35314,7 @@
 11	जिबफोरनो	जिब	NOUN	_	Case=Dat|Number=Plur	12	obl	_	LTranslit=jib|Translit=jibfwrnw
 12	होनाय	हो	VERB	_	VerbForm=Vnoun	15	obj	_	LTranslit=hw|Translit=hwnai
 13	एबा	एबा	CCONJ	_	_	14	cc	_	LTranslit=eba|Translit=eba
-14	अन्नाय	अन	VERB	_	VerbForm=Vnoun	12	conj	_	LTranslit=on|Translit=onnay
+14	अन्नाय	अननाय	NOUN	_	_	12	conj	_	LTranslit=onnai|Translit=onnay
 15	होनो	हो	VERB	_	VerbForm=Inf	16	xcomp	_	LTranslit=hw|Translit=hwnw
 16	हानायजों	हा	VERB	_	Case=Ins|VerbForm=Vnoun	18	obl	_	LTranslit=ha|Translit=hanayjwng
 17	थुलुंगा	थुलुंगा	ADJ	_	_	18	xcomp	_	LTranslit=tulunga|Translit=tulunga
@@ -35483,7 +35483,7 @@
 13	बे	बे	PRON	_	PronType=Dem	21	nsubj	_	LTranslit=be|Translit=be
 14	मोनसे	मोनसे	NUM	_	_	20	nummod	_	LTranslit=mwnse|Translit=mwnse
 15	बुद्धनि	बुद्ध	PROPN	_	Case=Gen	16	nmod	_	LTranslit=buddha|Translit=buddhani
-16	फोरोंनायखौ	फोरों	VERB	_	Case=Acc|VerbForm=Vnoun	17	obj	_	LTranslit=pwrwng|Translit=phwrwngnaykhou
+16	फोरोंनायखौ	फोरोंनाय	NOUN	_	Case=Acc	17	obj	_	LTranslit=pwrwngnai|Translit=phwrwngnaykhou
 17	फोरमायनायनि	फोरमाय	VERB	_	Case=Gen|VerbForm=Vnoun	20	nmod	_	LTranslit=pwrmai|Translit=phwrmaynayni
 18	जुनिया	जुनिया	ADJ	_	_	20	amod	_	LTranslit=junia|Translit=junia
 19	खुंथाय	खुंथाय	NOUN	_	_	20	compound	_	Translit=khungthay
@@ -35563,7 +35563,7 @@
 20	आरो	आरो	CCONJ	_	_	23	cc	_	LTranslit=arw|Translit=arw
 21	"	"	PUNCT	_	_	23	punct	_	SpaceAfter=No|Translit="
 22	सोलिनायनि	सोलि	VERB	_	Case=Gen|VerbForm=Vnoun	23	nmod	_	LTranslit=swli|Translit=swlinaini
-23	एलावेन्सफोर	एलावेन्स	NOUN	_	Number=Plur	19	conj	_	SpaceAfter=No|Translit=elawensphwr
+23	एलावेन्सफोर	एलावेन्स	NOUN	_	Number=Plur	15	conj	_	SpaceAfter=No|Translit=elawensphwr
 24	"	"	PUNCT	_	_	23	punct	_	Translit="
 25	जायफोरा	जाय	PRON	_	Case=Nom|Number=Plur|PronType=Rel	27	nsubj	_	LTranslit=jai|Translit=jayphwra
 26	बोसोरारि	बोसोरारि	ADJ	_	_	27	amod	_	LTranslit=bwswrari|Translit=bwswrari
@@ -35632,7 +35632,7 @@
 2	संसार	संसार	NOUN	_	_	3	compound	_	LTranslit=songsar|Translit=songsar
 3	जिउ	जिउ	NOUN	_	_	4	obj	_	LTranslit=jiu|Translit=jiu
 4	खांनायनि	खां	VERB	_	Case=Gen|VerbForm=Vnoun	5	nmod	_	LTranslit=kang|Translit=kangnaini
-5	गियानखौ	गियान	NOUN	_	Case=Acc	6	obj	_	LTranslit=gian|Translit=giankou
+5	गियानखौ	गियान	NOUN	_	Case=Acc	6	obl	_	LTranslit=gian|Translit=giankou
 6	सिबिग्रा	सिबिग्रा	ADJ	_	_	15	ccomp	_	LTranslit=sibigra|Translit=sibigra
 7	आरो	आरो	CCONJ	_	_	8	cc	_	LTranslit=arw|Translit=arw
 8	फुजिग्रा	फुजिग्रा	ADJ	_	_	6	conj	_	SpaceAfter=No|Translit=phujigra
@@ -35646,7 +35646,7 @@
 16	,	,	PUNCT	_	_	25	punct	_	Translit=,
 17	"	"	PUNCT	_	_	25	punct	_	SpaceAfter=No|Translit="
 18	नाथाय	नाथाय	CCONJ	_	_	25	cc	_	LTranslit=natai|Translit=natai
-19	ब्राह्मननि	ब्राह्मन	NOUN	_	Case=Gen	21	nmod	_	Translit=brahmnni
+19	ब्राह्मननि	ब्राह्मन	NOUN	_	Case=Gen	20	nmod	_	Translit=brahmnni
 20	मुं	मुं	NOUN	_	_	21	nsubj	_	LTranslit=mung|Translit=mung
 21	थानाय	था	VERB	_	VerbForm=Part	23	acl	_	LTranslit=ta|Translit=tanai
 22	गासैबो	गासै	DET	_	Clitic=Bw|PronType=Tot	23	det	_	LTranslit=gaswi|Translit=gaswibw
@@ -35854,7 +35854,7 @@
 # source = wiki
 1	जुवान	जुवान	PROPN	_	_	11	nsubj	_	LTranslit=juan|Translit=juan
 2	मेनुयेल	मेनुयेल	PROPN	_	_	1	flat	_	LTranslit=manual|Translit=manual
-3	फांगियआ	फांगि	PROPN	_	Case=Nom	1	flat	_	LTranslit=pangi|Translit=phanggiya
+3	फांगियआ	फांगिय	PROPN	_	Case=Nom	1	flat	_	LTranslit=pangiyo|Translit=phanggiya
 4	बायदि	बायदि	ADJ	_	_	5	amod	_	LTranslit=baidi|Translit=baidi
 5	दोलोफोरनि	दोलो	NOUN	_	Case=Gen|Number=Plur	11	obl	_	LTranslit=dwlw|Translit=dwlwphwrni
 6	जानानै	जानानै	ADP	_	_	5	case	_	LTranslit=jananwi|Translit=jananwi
@@ -35862,7 +35862,7 @@
 8	फरमुला	फरमुला	PROPN	_	Foreign=Yes	10	compound	_	LTranslit=formula|Translit=phrmula
 9	वान	वान	PROPN	_	Foreign=Yes	8	flat	_	LTranslit=one|Translit=one
 10	बुहुम	बुहुम	NOUN	_	_	11	compound	_	LTranslit=buhum|Translit=buhum
-11	देरहासार	देरहासार	ADJ	_	_	0	root	_	LTranslit=derhasar|SpaceAfter=No|Translit=derhasar
+11	देरहासार	देरहासार	NOUN	_	_	0	root	_	LTranslit=derhasar|SpaceAfter=No|Translit=derhasar
 12	,	,	PUNCT	_	_	19	punct	_	Translit=,
 13	खन	खन	NOUN	_	_	15	clf	_	LTranslit=kon|Translit=kon
 14	184	184	NUM	_	_	15	nummod	_	Translit=184
@@ -35920,8 +35920,8 @@
 11	कापआव	काप	PROPN	_	Case=Loc	10	flat	_	LTranslit=cup|Translit=kapaw
 12	हारसिं	हारसिं	ADJ	_	_	13	amod	_	LTranslit=harsing|Translit=harsing
 13	थाखोआव	थाखो	NOUN	_	Case=Loc	18	obl	_	LTranslit=takw|Translit=takwao
-14	गावनि	गाव	PRON	_	Case=Gen|Number=Sing|PronType=Prs|Reflex=Yes	16	nmod	_	LTranslit=gao|Translit=gaoni
-15	गिबिसिन	गिबि	ADJ	_	Degree=Cmp	16	amod	_	LTranslit=gibi|Translit=gibisin
+14	गावनि	गाव	PRON	_	Case=Gen|Number=Sing|PronType=Prs|Reflex=Yes	17	nmod	_	LTranslit=gao|Translit=gaoni
+15	गिबिसिन	गिबि	ADJ	_	Degree=Cmp	17	amod	_	LTranslit=gibi|Translit=gibisin
 16	सनानि	सना	NOUN	_	Case=Gen	17	nmod	_	LTranslit=sona|Translit=sonani
 17	मेडेलखौ	मेदेल	NOUN	_	Case=Acc	18	obj	_	LTranslit=medel|Translit=medelkhou
 18	देरहानो	देरहा	VERB	_	VerbForm=Inf	19	xcomp	_	LTranslit=derha|Translit=derhanw
@@ -35949,7 +35949,7 @@
 13	गेलेमुफोरनि	गेलेमु	NOUN	_	Case=Gen|Number=Plur	17	obl	_	LTranslit=gelemu|Translit=gaylemufwrni
 14	थाखाय	थाखाय	ADP	_	_	13	case	_	LTranslit=takai|Translit=takai
 15	बिबानारिफोरजों	बिबानारि	NOUN	_	Case=Ins|Number=Plur	17	obl	_	Translit=bibanariphwrjwng
-16	बन्दबो	बन्द	NOUN	_	Clitic=Bw	17	nsubj:pass	_	LTranslit=band (closed)|Translit=bndbw
+16	बन्दबो	बन्द	NOUN	_	Clitic=Bw	17	obj	_	LTranslit=band (closed)|Translit=bndbw
 17	होजायाखैमोन	हो	VERB	_	Mood=Ind|Polarity=Neg|Tense=Pqp|VerbForm=Fin|Voice=Pass	10	conj	_	LTranslit=hw|SpaceAfter=No|Translit=hwjayakhwimwn
 18	।	।	PUNCT	_	_	10	punct	_	Translit=।
 
@@ -36122,7 +36122,7 @@
 7	एप्रिल	एप्रिल	PROPN	_	_	9	nmod	_	LTranslit=april|Translit=april
 8	2001	2001	NUM	_	_	9	nummod	_	Translit=2001
 9	मायथाइआव	मायथाइ	NOUN	_	Case=Loc	15	obl	_	LTranslit=maitai|Translit=maythaïaw
-10	आइ.टि.एफ.	आइ.टि.एफ.	NOUN	_	Abbr=Yes	11	compound	_	Translit=ai.ti.eph.
+10	आइ.टि.एफ.	आइ.टि.एफ.	PROPN	_	Abbr=Yes	11	compound	_	Translit=ai.ti.eph.
 11	सार्किटआव	सार्किट	NOUN	_	Case=Loc	15	obl	_	LTranslit=circuit|Translit=sarkitaw
 12	15	15	NUM	_	_	13	nummod	_	Translit=15
 13	बोसोर	बोसोर	NOUN	_	_	14	compound	_	LTranslit=bwswr|Translit=bwswr
@@ -36142,7 +36142,7 @@
 4	सान्नाय	सान	VERB	_	VerbForm=Vnoun	0	root	_	LTranslit=san|Translit=sannay
 5	जादोंमोन	जा	AUX	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	4	aux:pass	_	LTranslit=ja|Translit=jadwngmwn
 6	दि	दि	SCONJ	_	_	20	mark	_	LTranslit=di|Translit=di
-7	नैथि	नैथि	ADJ	_	NumType=Ord	8	amod	_	LTranslit=nwiti|Translit=nwiti
+7	नैथि	नैथि	ADJ	_	NumType=Ord	9	amod	_	LTranslit=nwiti|Translit=nwiti
 8	सि.डब्लिउ.सि.	सि.डब्लिउ.सि.	PROPN	_	Abbr=Yes	9	compound	_	Translit=si.dbliu.si.
 9	लिगआव	लिग	NOUN	_	Case=Loc	12	nmod	_	LTranslit=lig|Translit=ligaw
 10	गोजौसिन	गोजौ	ADJ	_	Degree=Cmp	11	amod	_	LTranslit=gwjou|Translit=gwjousin
@@ -36315,7 +36315,7 @@
 27	अवेन्डेन	अवेन्डेन	PROPN	_	_	26	flat	_	Translit=owenden
 28	आरो	आरो	CCONJ	_	_	29	cc	_	LTranslit=arw|Translit=arw
 29	निक	निक	PROPN	_	_	8	conj	_	Translit=nik
-30	ग्रिनमोना	ग्रिन	PROPN	_	Case=Nom	29	flat	_	LTranslit=green|Translit=grinmwna
+30	ग्रिनमोना	ग्रिन	PROPN	_	Case=Nom|Number=Plur	29	flat	_	LTranslit=green|Translit=grinmwna
 31	अलिम्पिक	अलिम्पिक	NOUN	_	_	32	compound	_	LTranslit=olympic|Translit=olympic
 32	फिरफिलाखौ	फिरफिला	NOUN	_	Case=Acc	35	obj	_	LTranslit=pirpila|Translit=phirphilakhou
 33	फोथारनि	फोथार	NOUN	_	Case=Gen	35	obl	_	LTranslit=pwtar|Translit=phwtharni
@@ -36368,7 +36368,7 @@
 37	जाय	जाय	PRON	_	PronType=Rel	40	nsubj	_	LTranslit=jai|Translit=jai
 38	रुफानि	रुफा	NOUN	_	Case=Gen	39	nmod	_	LTranslit=rupa|Translit=rupani
 39	मेडेल	मेदेल	NOUN	_	_	40	obj	_	LTranslit=medel|Translit=medel
-40	देरहादोंमोन	देरहा	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	35	advcl	_	LTranslit=derha|SpaceAfter=No|Translit=derhadwngmwn
+40	देरहादोंमोन	देरहा	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	35	parataxis	_	LTranslit=derha|SpaceAfter=No|Translit=derhadwngmwn
 41	।	।	PUNCT	_	_	13	punct	_	Translit=।
 
 # sent_id = gen-0979
@@ -36413,7 +36413,7 @@
 19	बैसोआव	बैसो	NOUN	_	Case=Loc	22	obl	_	LTranslit=bwisw|Translit=bwiswao
 20	सेप्टिक	सेप्टिक	ADJ	_	_	21	amod	_	Translit=septik
 21	टेंकआव	टेंक	NOUN	_	Case=Loc	22	obl	_	Translit=tengkaw
-22	गाफ्लांदोंमोन	गाफ्लां	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	13	advcl	_	LTranslit=ga|SpaceAfter=No|Translit=gaphlangdwngmwn
+22	गाफ्लांदोंमोन	गा	VERB	_	Aspect=Prog|Mood=Ind|Tense=Past|VerbForm=Fin	13	advcl	_	LTranslit=ga|SpaceAfter=No|Translit=gaphlangdwngmwn
 23	।	।	PUNCT	_	_	13	punct	_	Translit=।
 
 # sent_id = gen-0981
@@ -36433,7 +36433,7 @@
 9	,	,	PUNCT	_	_	12	punct	_	Translit=,
 10	जाय	जाय	PRON	_	PronType=Rel	12	nsubj	_	LTranslit=jai|Translit=jai
 11	दिनैसिमबो	दिनै	ADV	_	Case=Ter|Clitic=Bw	12	advmod	_	LTranslit=dinwi|Translit=dinwisimbw
-12	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	7	advcl	_	LTranslit=dong|SpaceAfter=No|Translit=dong
+12	दं	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	7	parataxis	_	LTranslit=dong|SpaceAfter=No|Translit=dong
 13	,	,	PUNCT	_	_	18	punct	_	Translit=,
 14	उइंफिल्ड	उइंफिल्ड	PROPN	_	_	16	obl	_	Translit=uingphild
 15	बायदि	बायदि	ADP	_	_	14	case	_	LTranslit=baidi|Translit=baidi
@@ -36603,7 +36603,7 @@
 10	बेनिखायनो	बेनिखाय	ADV	_	Clitic=Nw	17	advmod	_	LTranslit=benikai|SpaceAfter=No|Translit=benikainw
 11	,	,	PUNCT	_	_	10	punct	_	Translit=,
 12	दावबायथायारि	दावबायथायारि	ADJ	_	_	13	amod	_	LTranslit=daobaitaiari|NewLemma=Yes|Translit=dawbaythayari
-13	सेक्टराबो	सेक्टर	NOUN	_	Clitic=Bw	17	nsubj	_	LTranslit=sector|Translit=sektrabw
+13	सेक्टराबो	सेक्टर	NOUN	_	Case=Nom|Clitic=Bw	17	nsubj	_	LTranslit=sector|Translit=sektrabw
 14	नोगोरमानि	नोगोरमा	NOUN	_	Case=Gen	15	nmod	_	LTranslit=nwgwrma|Translit=nwgwrmani
 15	रांखान्थियाव	रांखान्थि	NOUN	_	Case=Loc	17	obl	_	LTranslit=rangkanti|Translit=ragkantiao
 16	गोहोम	गोहोम	NOUN	_	_	17	compound:lvc	_	LTranslit=gwhwm|Translit=gwhwm
@@ -36660,7 +36660,7 @@
 18	ओंथि	ओंथि	NOUN	_	_	19	obl	_	LTranslit=wngti|Translit=wngti
 19	गोनां	गोनां	ADJ	_	_	20	amod	_	LTranslit=gwnang|Translit=gwnang
 20	गोहोम	गोहोम	NOUN	_	_	21	nsubj	_	LTranslit=gwhwm|Translit=gwhwm
-21	गोग्लैनायफोर	गोग्लै	VERB	_	Number=Plur|VerbForm=Vnoun	22	nsubj	_	LTranslit=gwglwi|Translit=gghhwglwinyfwr
+21	गोग्लैनायफोर	गोग्लै	VERB	_	Number=Plur|VerbForm=Vnoun	22	csubj	_	LTranslit=gwglwi|Translit=gghhwglwinyfwr
 22	दङ	दं	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	LTranslit=dong|SpaceAfter=No|Translit=dongo
 23	।	।	PUNCT	_	_	22	punct	_	Translit=।
 
@@ -36715,7 +36715,7 @@
 # domain = tourism
 # source = wiki
 1	बे	बे	DET	_	PronType=Dem	2	det	_	LTranslit=be|Translit=be
-2	नोगोरमानि	नोगोरमा	NOUN	_	Case=Gen	3	nmod	_	LTranslit=nwgwrma|Translit=nwgwrmani
+2	नोगोरमानि	नोगोरमा	NOUN	_	Case=Gen	5	nmod	_	LTranslit=nwgwrma|Translit=nwgwrmani
 3	धोनि	धोनि	ADJ	_	_	5	amod	_	LTranslit=dhwni|Translit=dhwni
 4	थुनलाइयारि	थुनलाइयारि	ADJ	_	_	5	amod	_	LTranslit=tunlaiari|NewLemma=Yes|Translit=thunlaïyari
 5	दोरोंफोरा	दोरों	NOUN	_	Case=Nom|Number=Plur	18	nsubj:pass	_	LTranslit=dwrwng|Translit=dwrwngphwra
@@ -36941,7 +36941,7 @@
 3	खान्थियाव	खान्थि	NOUN	_	Case=Loc	7	obl	_	LTranslit=kanti|SpaceAfter=No|Translit=kantiao
 4	,	,	PUNCT	_	_	3	punct	_	Translit=,
 5	इंराजियानो	इंराजी	NOUN	_	Case=Nom|Clitic=Nw	7	nsubj	_	LTranslit=ingraji|Translit=ingrajiyanw
-6	फोरोंनायनि	फोरों	VERB	_	Case=Gen|VerbForm=Vnoun	7	nmod	_	LTranslit=pwrwng|Translit=phwrwngnayni
+6	फोरोंनायनि	फोरोंनाय	NOUN	_	Case=Gen	7	nmod	_	LTranslit=pwrwngnai|Translit=phwrwngnayni
 7	बिजों	बिजों	NOUN	_	_	0	root	_	LTranslit=bijwng|SpaceAfter=No|Translit=bijwng
 8	,	,	PUNCT	_	_	14	punct	_	Translit=,
 9	फारसेथिं	फारसे	NOUN	_	Case=Lat	14	obl	_	LTranslit=parse|Translit=pharsething
@@ -37027,11 +37027,11 @@
 26	भारतारि	भारतारी	ADJ	_	_	28	amod	_	LTranslit=barotari|NewLemma=Yes|Translit=bhartari
 27	अन्थाइ-दानखनाय	अन्थाइ-दानखनाय	ADJ	_	_	28	amod	_	Translit=onthaï-dankhnay
 28	बुमिनसारखौ	बुमिनसार	NOUN	_	Case=Acc	29	obj	_	Translit=buminsarkhou
-29	दिन्थिनाय	दिन्थि	VERB	_	VerbForm=Part	30	acl	_	LTranslit=dinti|Translit=dintinai
+29	दिन्थिनाय	दिन्थि	VERB	_	VerbForm=Part	31	acl	_	LTranslit=dinti|Translit=dintinai
 30	उन्डाबल्लि	उन्डाबल्लि	PROPN	_	_	31	compound	_	Translit=undablli
 31	दन्दर	दन्दर	NOUN	_	_	23	conj	_	LTranslit=dondor|Translit=dondor
 32	आरो	आरो	CCONJ	_	_	37	cc	_	LTranslit=arw|Translit=arw
-33	हादोरनि	हादोर	NOUN	_	Case=Gen	34	nmod	_	LTranslit=hadwr|Translit=hadwrni
+33	हादोरनि	हादोर	NOUN	_	Case=Gen	37	nmod	_	LTranslit=hadwr|Translit=hadwrni
 34	नैथि	नैथि	ADJ	_	NumType=Ord	37	amod	_	LTranslit=nwiti|Translit=nwiti
 35	बयनिख्रुइ	बय	PRON	_	Case=Cmp|PronType=Tot	36	obl	_	LTranslit=boi|Translit=boinikrui
 36	गोलावसिन	गोलाव	ADJ	_	Degree=Cmp	37	amod	_	LTranslit=gwlao|Translit=gwlaosin
