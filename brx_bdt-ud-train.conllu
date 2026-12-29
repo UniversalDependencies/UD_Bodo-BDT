@@ -23735,7 +23735,7 @@
 16	बिसोरहा	बि	PRON	_	Case=Com|Number=Plur|Person=3|PronType=Prs	20	obl	_	LTranslit=bi|Translit=biswrha
 17	गासैबो	गासै	PRON	_	Clitic=Bw|PronType=Tot	20	nsubj	_	LTranslit=gaswi|Translit=gaswibw
 18	नांगौनि	नांगौ	NOUN	_	Case=Gen	19	obl	_	LTranslit=nangou|Translit=nangouni
-19	बारा	बारा	ADV	_	_	20	advmod	_	LTranslit=bara|Translit=bara
+19	बारा	बारा	ADJ	_	_	20	xcomp	_	LTranslit=bara|Translit=bara
 20	दंखायोमोन	दं	VERB	_	Aspect=Hab|Mood=Ind|Tense=Past|VerbForm=Fin	13	advcl	_	LTranslit=dong|Translit=dongkhaywmwn
 21	आरो	आरो	CCONJ	_	_	24	cc	_	LTranslit=arw|Translit=arw
 22	जेथिंबो	जेथिं	ADV	_	Clitic=Bw	24	advmod	_	LTranslit=jetingbw|Translit=jetingbw
@@ -31643,8 +31643,8 @@
 16	,	,	PUNCT	_	_	27	punct	_	Translit=,
 17	गावनि	गाव	PRON	_	Case=Gen|Number=Sing|PronType=Prs|Reflex=Yes	18	nmod	_	LTranslit=gao|Translit=gaoni
 18	गुनफोरखौ	गुन	NOUN	_	Case=Acc|Number=Plur	19	obj	_	LTranslit=gun|Translit=gghhunfwrkou
-19	मानखांहोनायनि	मान	VERB	_	Case=Gen|VerbForm=Vnoun|Voice=Cau	20	nmod	_	LTranslit=man|Translit=mankhanghwnayni
-20	बेरेखा	बेरेखा	NOUN	_	_	22	obl	_	LTranslit=bereka|Translit=bereka
+19	मानखांहोनायनि	मान	VERB	_	Case=Gen|VerbForm=Vnoun|Voice=Cau	20	obl	_	LTranslit=man|Translit=mankhanghwnayni
+20	बेरेखा	बेरेखा	ADJ	_	_	22	obl	_	LTranslit=bereka|Translit=bereka
 21	महरै	महरै	ADP	_	_	20	case	_	Translit=mhrwi
 22	दिन्थिनायजों	दिन्थि	VERB	_	Case=Ins|VerbForm=Vnoun	27	obl	_	LTranslit=dinti|Translit=dinthinayjwng
 23	गोख्रै	गोख्रै	ADV	_	_	24	advmod	_	LTranslit=gwkrwi|Translit=gwkrwi
