@@ -427,8 +427,8 @@
 1	औ	औ	INTJ	_	_	12	discourse	_	LTranslit=ou|SpaceAfter=No|Translit=ou
 2	,	,	PUNCT	_	_	12	punct	_	Translit=,
 3	बा	बा	NUM	_	_	4	nummod	_	LTranslit=ba|Translit=ba
-4	बोसोरसो	बोसोर	NOUN	_	Clitic=Sw	5	nmod	_	LTranslit=bwswr|Translit=bwswrsw
-5	सिगां	सिगां	NOUN	_	_	12	obl	_	LTranslit=sigang|Translit=sigang
+4	बोसोरसो	बोसोर	NOUN	_	Clitic=Sw	5	obl	_	LTranslit=bwswr|Translit=bwswrsw
+5	सिगां	सिगां	ADV	_	_	12	advmod	_	LTranslit=sigang|Translit=sigang
 6	आंनि	आं	PRON	_	Case=Gen|Number=Sing|Person=1|PronType=Prs	8	nmod	_	LTranslit=ang|Translit=angni
 7	सासे	सासे	NUM	_	_	8	nummod	_	LTranslit=sase|Translit=sase
 8	लोगोआ	लोगो	NOUN	_	Case=Nom	12	nsubj	_	LTranslit=lwgw|Translit=lwgwa
@@ -6873,8 +6873,8 @@
 28	,	,	PUNCT	_	_	29	punct	_	Translit=,
 29	सेन	सेन	NOUN	_	_	12	conj	_	LTranslit=sen|SpaceAfter=No|Translit=sen
 30	,	,	PUNCT	_	_	31	punct	_	Translit=,
-31	बायदि	बायदि	ADJ	_	_	12	conj	_	LTranslit=baidi|Translit=baidi
-32	बायदि	बायदि	ADJ	_	_	31	compound:redup	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
+31	बायदि	बायदि	NOUN	_	_	12	conj	_	LTranslit=baidi|Translit=baidi
+32	बायदि	बायदि	NOUN	_	_	31	compound:redup	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
 33	।	।	PUNCT	_	_	8	punct	_	Translit=।
 
 # sent_id = gen-0004
@@ -7568,8 +7568,8 @@
 29	,	,	PUNCT	_	_	30	punct	_	Translit=,
 30	आइ.एफ.एस.सि	आइ.एफ.एस.सि	NOUN	_	Abbr=Yes	25	conj	_	SpaceAfter=No|Translit=ai.eph.es.si
 31	,	,	PUNCT	_	_	32	punct	_	Translit=,
-32	बायदि	बायदि	ADJ	_	_	25	conj	_	LTranslit=baidi|Translit=baidi
-33	बायदि)फोरखौ	बायदि	ADJ	_	Case=Acc|Number=Plur	32	compound:redup	_	LTranslit=baidi|Translit=baydi)phwrkhou
+32	बायदि	बायदि	NOUN	_	_	25	conj	_	LTranslit=baidi|Translit=baidi
+33	बायदि)फोरखौ	बायदि	NOUN	_	Case=Acc|Number=Plur	32	compound:redup	_	LTranslit=baidi|Translit=baydi)phwrkhou
 34	होनानै	हो	VERB	_	VerbForm=Conv	49	advcl	_	LTranslit=hw|Translit=hwnanwi
 35	बीमा	बीमा	NOUN	_	_	36	compound:lvc	_	LTranslit=bima|Translit=bima
 36	खालाम	खालाम	VERB	_	_	38	acl	_	LTranslit=kalam|Translit=kalam
@@ -7832,8 +7832,8 @@
 24	मावजियाव	मावजि	NOUN	_	Case=Loc	23	orphan	_	LTranslit=maoji|SpaceAfter=No|Translit=maojiao
 25	,	,	PUNCT	_	_	27	punct	_	Translit=,
 26	आरो	आरो	CCONJ	_	_	27	cc	_	LTranslit=arw|Translit=arw
-27	बायदि	बायदि	ADJ	_	_	4	conj	_	LTranslit=baidi|Translit=baidi
-28	बायदि	बायदि	ADJ	_	_	27	compound:redup	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
+27	बायदि	बायदि	NOUN	_	_	4	conj	_	LTranslit=baidi|Translit=baidi
+28	बायदि	बायदि	NOUN	_	_	27	compound:redup	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
 29	।	।	PUNCT	_	_	5	punct	_	Translit=।
 
 # sent_id = gen-0123
@@ -9585,8 +9585,8 @@
 13	स्लʼगान	स्लगान	NOUN	_	_	5	conj	_	LTranslit=slogan|SpaceAfter=No|Translit=slogan
 14	,	,	PUNCT	_	_	15	punct	_	Translit=,
 15	लेबेल	लेबेल	NOUN	_	_	5	conj	_	LTranslit=label|Translit=label
-16	बायदि	बायदि	ADJ	_	_	5	conj	_	LTranslit=baidi|Translit=baidi
-17	बायदि	बायदि	ADJ	_	_	16	compound:redup	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
+16	बायदि	बायदि	NOUN	_	_	5	conj	_	LTranslit=baidi|Translit=baidi
+17	बायदि	बायदि	NOUN	_	_	16	compound:redup	_	LTranslit=baidi|SpaceAfter=No|Translit=baidi
 18	,	,	PUNCT	_	_	33	punct	_	Translit=,
 19	जाय	जाय	PRON	_	PronType=Rel	33	nsubj	_	LTranslit=jai|Translit=jai
 20	मोनसे	मोनसे	NUM	_	_	21	nummod	_	LTranslit=mwnse|Translit=mwnse

@@ -770,8 +770,8 @@
 5	,	,	PUNCT	_	_	6	punct	_	Translit=,
 6	क्रिकेट	क्रिकेट	NOUN	_	_	2	conj	_	LTranslit=cricket|SpaceAfter=No|Translit=cricket
 7	,	,	PUNCT	_	_	8	punct	_	Translit=,
-8	बायदि	बायदि	ADJ	_	_	2	conj	_	LTranslit=baidi|Translit=baidi
-9	बायदिफोरा	बायदि	ADJ	_	Case=Nom|Number=Plur	8	compound:redup	_	LTranslit=baidi|Translit=baydiphwra
+8	बायदि	बायदि	NOUN	_	_	2	conj	_	LTranslit=baidi|Translit=baidi
+9	बायदिफोरा	बायदि	NOUN	_	Case=Nom|Number=Plur	8	compound:redup	_	LTranslit=baidi|Translit=baydiphwra
 10	माखासे	माखासे	DET	_	PronType=Ind	12	det	_	LTranslit=makase|Translit=makase
 11	मोजां	मोजां	ADJ	_	_	12	amod	_	LTranslit=mwjang|Translit=mwjang
 12	स्पर्टसफोर	स्पर्टस	NOUN	_	Number=Plur	0	root	_	LTranslit=sports|Translit=sportsfwr
