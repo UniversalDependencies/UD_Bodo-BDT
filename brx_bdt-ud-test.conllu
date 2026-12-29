@@ -7720,7 +7720,7 @@
 5	नेमखान्थिनि	नेमखान्थि	NOUN	_	Case=Gen	9	obl	_	LTranslit=nemkanti|Translit=nemkantini
 6	बागै	बागै	ADP	_	_	5	case	_	LTranslit=bagwi|Translit=bagwi
 7	माबा	माबा	DET	_	PronType=Ind	8	det	_	LTranslit=maba|Translit=maba
-8	गोनो-गोथोफोर	गोनो-गोथो	NOUN	_	Number=Plur	9	nsubj	_	Translit=gwnw-gwthwphwr
+8	गोनो-गोथोफोर	गोनोगोथो	NOUN	_	Number=Plur	9	nsubj	_	Translit=gwnw-gwthwphwr
 9	दङब्ला	दं	VERB	_	Mood=Cnd|VerbForm=Conv	14	advcl	_	LTranslit=dong|Translit=dngbla
 10	सोंलुफोर	सोंलु	NOUN	_	Number=Plur	11	obj	_	LTranslit=swnglu|Translit=swngluphwr
 11	सोंनो	सों	VERB	_	VerbForm=Inf	14	advcl	_	LTranslit=swng|Translit=swngnw
@@ -14727,7 +14727,7 @@
 1	2009	2009	NUM	_	_	2	nummod	_	Translit=2009
 2	मायथाइयाव	मायथाइ	NOUN	_	Case=Loc	14	obl	_	LTranslit=maitai|Translit=maitaiao
 3	बिथाङा	बि	PRON	_	Case=Nom|Number=Sing|Person=3|Polite=Elev|PronType=Prs	14	nsubj	_	LTranslit=bi|Translit=bithanga
-4	मुलाम्फागोनां	मुलाम्फागोनां	ADJ	_	_	5	amod	_	Translit=mulamphagwnang
+4	मुलाम्फागोनां	मुलामफागोनां	ADJ	_	_	5	amod	_	Translit=mulamphagwnang
 5	गुजरात	गुजरात	PROPN	_	_	13	nmod	_	LTranslit=gujarat|Translit=gujarat
 6	क्रिकेट	क्रिकेट	PROPN	_	_	5	flat	_	LTranslit=cricket|Translit=cricket
 7	एसʼसिएसननि	एसʼसिएसन	PROPN	_	Case=Gen	5	flat	_	LTranslit=association|Translit=esosiesnni
